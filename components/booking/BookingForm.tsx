@@ -6,7 +6,7 @@ import { useCallback, useEffect, useState } from 'react'
 import { useForm, useWatch, type FieldPath } from 'react-hook-form'
 
 import { Icon } from '@/components/icons/Icon'
-import { fill } from '@/lib/content/format'
+import { fill, looseMatch, searchKey } from '@/lib/content/format'
 import type { BookingPage } from '@/lib/content/schemas'
 import { requestAppointment } from '@/lib/requests/actions'
 import {
@@ -46,6 +46,17 @@ export function BookingForm({
   const [step, setStep] = useState(0)
   const [result, setResult] = useState<{ reference: string; phone: string } | null>(null)
   const [serverError, setServerError] = useState('')
+  // "know the doctor's name?" search: picking a result fills speciality + doctor
+  const [doctorQuery, setDoctorQuery] = useState('')
+  const doctorMatches =
+    searchKey(doctorQuery).length >= 2
+      ? doctors.filter((d) => looseMatch(d.name, doctorQuery)).slice(0, 6)
+      : []
+  const pickDoctor = (d: DoctorOption) => {
+    setValue('speciality', d.department)
+    setValue('doctor', d.name)
+    setDoctorQuery('')
+  }
   // after the first step change, each new step's heading takes focus (announced by screen readers)
   const [moved, setMoved] = useState(false)
   // stable callback: a new function each render would re-run on every keystroke
@@ -219,6 +230,37 @@ export function BookingForm({
 
         {step === 0 && (
           <div className="field-grid">
+            <div className="field field--wide doctor-search">
+              <label htmlFor="doctor-search">{t('doctorSearch')}</label>
+              <input
+                id="doctor-search"
+                type="search"
+                autoComplete="off"
+                placeholder={t('doctorSearchPlaceholder', '')}
+                value={doctorQuery}
+                onChange={(e) => setDoctorQuery(e.target.value)}
+                aria-describedby="doctor-search-status"
+              />
+              <p id="doctor-search-status" className="visually-hidden" aria-live="polite">
+                {doctorQuery && `${doctorMatches.length} doctors found`}
+              </p>
+              {doctorMatches.length > 0 && (
+                <ul className="doctor-search__results">
+                  {doctorMatches.map((d) => (
+                    <li key={d.name}>
+                      <button type="button" onClick={() => pickDoctor(d)}>
+                        <strong>{d.name}</strong>
+                        <span>{d.department}</span>
+                      </button>
+                    </li>
+                  ))}
+                </ul>
+              )}
+              {searchKey(doctorQuery).length >= 2 && doctorMatches.length === 0 && (
+                <p className="field__hint">{t('doctorSearchEmpty')}</p>
+              )}
+              <p className="doctor-search__or">{t('doctorSearchOr')}</p>
+            </div>
             <div className="field">
               <label htmlFor="speciality">{t('speciality')}</label>
               <select

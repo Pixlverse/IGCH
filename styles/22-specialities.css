@@ -51,7 +51,7 @@
   display: grid;
   place-items: center;
   flex-shrink: 0;
-  background: var(--ink);
+  background: var(--deep);
   color: var(--white);
   font-weight: 800;
 }
@@ -124,7 +124,7 @@
 .finder {
   padding: 44px 56px 48px;
   border-radius: var(--radius-lg);
-  background: var(--ink);
+  background: var(--deep);
   color: var(--white);
 }
 .finder .eyebrow { color: var(--accent); }
@@ -213,12 +213,12 @@
 .how {
   padding: 48px 56px;
   border-radius: var(--radius-lg);
-  background: var(--ink);
+  background: var(--deep);
   color: var(--white);
 }
 .how .eyebrow { color: var(--accent); }
 .how__steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: var(--gap); margin-top: 28px; }
-.how__steps li { padding: 24px 26px; border-radius: var(--radius); background: #1c3530; }
+.how__steps li { padding: 24px 26px; border-radius: var(--radius); background: var(--deep-card); }
 .how__steps h3 { font-size: 18px; font-weight: 800; color: var(--accent); margin-bottom: 8px; }
 .how__steps p { font-size: 14.5px; line-height: 1.5; color: rgba(255,255,255,.82); }
 
@@ -226,7 +226,7 @@
 .opd__slot { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; min-height: 140px; padding: 28px 30px; border-radius: var(--radius-lg); background: var(--white); }
 .opd__slot h3 { font-size: 18px; font-weight: 800; }
 .opd__slot p { font-size: 14.5px; color: var(--ink-2); }
-.opd__slot--book { justify-content: center; gap: 14px; background: var(--ink); color: var(--white); }
+.opd__slot--book { justify-content: center; gap: 14px; background: var(--deep); color: var(--white); }
 
 .wellness__title { margin-bottom: 20px; }
 .wellness--with-faq { display: grid; grid-template-columns: 1.45fr 1fr; gap: var(--gap); align-items: start; }

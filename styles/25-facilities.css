@@ -7,7 +7,7 @@
   grid-template-columns: .84fr 1fr;
   border-radius: var(--radius-lg);
   overflow: hidden;
-  background: var(--ink);
+  background: var(--deep);
   color: var(--white);
 }
 .fac-ambulance__art { min-height: 380px; }
@@ -127,3 +127,17 @@ a.critical__card:hover .critical__link svg { transform: translateX(4px); }
   .fac-canteen__timings { min-width: 0; width: 100%; }
 }
 .fac-canteen__link { margin-top: 18px; }
+
+/* insurance desk phone box */
+.tpa-desk { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 18px; margin-top: var(--gap); padding: 22px 26px; border-radius: var(--radius); background: var(--deep); color: var(--white); }
+.tpa-desk__icon { display: grid; place-items: center; width: 48px; height: 48px; border-radius: 50%; background: var(--accent); color: var(--ink); }
+.tpa-desk__icon svg { width: 20px; height: 20px; }
+.tpa-desk__text { display: grid; gap: 3px; }
+.tpa-desk__text strong { font-size: 18px; }
+.tpa-desk__text span { font-size: 14.5px; color: rgba(255,255,255,.8); }
+.tpa-desk__number { padding: 12px 20px; border-radius: 999px; background: var(--white); font-size: 18px; font-weight: 800; color: var(--deep); white-space: nowrap; }
+a.tpa-desk__number:hover { background: var(--accent); color: var(--ink); }
+@media (max-width: 640px) {
+  .tpa-desk { grid-template-columns: auto minmax(0, 1fr); }
+  .tpa-desk__number { grid-column: 1 / -1; justify-self: start; }
+}

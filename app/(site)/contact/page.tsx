@@ -17,6 +17,8 @@ export default async function ContactPage() {
   const resolve = (href: string) => {
     if (href === 'emergency')
       return site.emergency.phone.tel ? `tel:${site.emergency.phone.tel}` : ''
+    if (href === 'ambulance')
+      return site.emergency.ambulance.tel ? `tel:${site.emergency.ambulance.tel}` : ''
     if (href === 'booking') return site.booking.href
     return href
   }
@@ -41,7 +43,7 @@ export default async function ContactPage() {
                 </span>
                 <span className="dir-row__value">
                   {isPhone && <Icon name="phone" />}
-                  {card.value}
+                  {card.href === 'ambulance' ? site.emergency.ambulance.display : card.value}
                 </span>
               </>
             )

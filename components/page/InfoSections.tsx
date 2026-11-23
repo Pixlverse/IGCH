@@ -11,6 +11,8 @@ function resolveHref(href: string, site: SiteSettings) {
   if (href === 'booking') return site.booking.href
   if (href === 'emergency')
     return site.emergency.phone.tel ? `tel:${site.emergency.phone.tel}` : '#'
+  if (href === 'ambulance')
+    return site.emergency.ambulance.tel ? `tel:${site.emergency.ambulance.tel}` : '#'
   return href
 }
 

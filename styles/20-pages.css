@@ -416,7 +416,7 @@ a.dept-card:hover .dept-card__link svg { transform: translateX(4px); }
 
 /* ---------- Info sections (components/page/InfoSections.tsx) ---------- */
 .info { display: grid; grid-template-columns: minmax(0, 1fr); gap: 28px; padding: 48px 56px; border-radius: var(--radius-lg); background: var(--white); }
-.info--dark { background: var(--ink); color: var(--white); }
+.info--dark { background: var(--deep); color: var(--white); }
 .info--dark .eyebrow { color: var(--accent); }
 .info__title { display: grid; gap: 10px; align-content: start; }
 .info__body { display: grid; gap: 14px; align-content: start; }
@@ -476,7 +476,7 @@ a.dept-card:hover .dept-card__link svg { transform: translateX(4px); }
 .info-card .btn--light { background: var(--white); color: var(--card-accent); box-shadow: 0 6px 16px -12px rgba(13,31,28,.4); }
 .info-card .btn--light:hover { background: var(--card-accent); color: var(--white); }
 /* dark sections keep a single dark card style */
-.info--dark .info-card { --card-bg: #1c3530; --card-accent: var(--accent); color: var(--white); }
+.info--dark .info-card { --card-bg: var(--deep-card); --card-accent: var(--accent); color: var(--white); }
 .info--dark .info-card p, .info--dark .info-card li, .info--dark .info-card dd { color: rgba(255,255,255,.85); }
 .page-hero__art--peach { background: var(--peach); }
 .info__note { display: flex; gap: 12px; align-items: flex-start; padding: 16px 20px; border-radius: 14px; background: var(--red-soft); font-size: 15px; line-height: 1.55; font-weight: 600; color: #7a1f1b; }
@@ -487,21 +487,21 @@ a.dept-card:hover .dept-card__link svg { transform: translateX(4px); }
 .info__stats li { display: grid; gap: 6px; align-content: start; padding: 24px 26px; border-radius: var(--radius); background: var(--green-soft); }
 .info__stats strong { font-size: clamp(34px, 3.4vw, 48px); line-height: 1; font-weight: 800; letter-spacing: -0.04em; color: var(--green); }
 .info__stats span { font-size: 14.5px; line-height: 1.45; color: var(--ink-2); }
-.info--dark .info__stats li { background: #1c3530; }
+.info--dark .info__stats li { background: var(--deep-card); }
 .info--dark .info__stats strong { color: var(--accent); }
 .info--dark .info__stats span { color: rgba(255,255,255,.82); }
 .info__tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px; }
 .info__tiles li { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border-radius: 14px; background: var(--bg); font-size: 15px; font-weight: 600; line-height: 1.4; color: var(--ink); }
 .info__tick { display: grid; place-items: center; flex-shrink: 0; width: 24px; height: 24px; border-radius: 50%; background: var(--green); color: var(--white); }
 .info__tick svg { width: 13px; height: 13px; }
-.info--dark .info__tiles li { background: #1c3530; color: var(--white); }
+.info--dark .info__tiles li { background: var(--deep-card); color: var(--white); }
 .info--dark .info__tick { background: var(--accent); color: var(--ink); }
 .info__facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 10px; }
 .info__facts div { display: grid; gap: 6px; align-content: start; padding: 18px 20px; border-radius: 16px; background: var(--bg); border-left: 4px solid var(--green); }
 .info__facts dt { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--green); }
 .info__facts dd { margin: 0; font-size: 16px; font-weight: 700; line-height: 1.4; overflow-wrap: anywhere; }
 .info__facts a, .info-card__facts a { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
-.info--dark .info__facts div { background: #1c3530; border-left-color: var(--accent); }
+.info--dark .info__facts div { background: var(--deep-card); border-left-color: var(--accent); }
 .info--dark .info__facts dt { color: var(--accent); }
 .info--dark .info__facts dd { font-size: clamp(20px, 2vw, 28px); }
 .info--dark .info__facts a { color: var(--white); text-decoration: none; }
@@ -550,7 +550,7 @@ a.dept-card:hover .dept-card__link svg { transform: translateX(4px); }
   overflow: hidden;
   padding: 40px 44px;
   border-radius: var(--radius-lg);
-  background: linear-gradient(135deg, var(--ink) 0%, #12463a 100%);
+  background: linear-gradient(135deg, var(--deep) 0%, var(--deep-2) 100%);
   color: var(--white);
   isolation: isolate;
 }

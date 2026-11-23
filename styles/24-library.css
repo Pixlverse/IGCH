@@ -29,7 +29,7 @@
   gap: 18px;
   padding: 40px;
   border-radius: var(--radius-lg);
-  background: var(--ink);
+  background: var(--deep);
   color: var(--white);
 }
 .ask-doctor h2 { font-size: clamp(26px, 2.4vw, 36px); line-height: 1.08; font-weight: 800; letter-spacing: -0.04em; max-width: 15ch; }
@@ -43,3 +43,11 @@
 @media (max-width: 640px) {
   .library-feature__body, .ask-doctor { padding: 28px 24px; }
 }
+
+/* ?doctor= view: whose articles these are */
+.library-doctor { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: var(--gap); padding: 20px 24px; border-radius: var(--radius); background: var(--green-soft); }
+.library-doctor p { display: grid; gap: 4px; }
+.library-doctor strong { font-size: 18px; }
+.library-doctor span { font-size: 14.5px; color: var(--ink-2); }
+.library-doctor .btn { flex-shrink: 0; background: var(--white); cursor: pointer; }
+@media (max-width: 640px) { .library-doctor { flex-direction: column; align-items: flex-start; } }

@@ -119,6 +119,7 @@ const articleSchema = new Schema(
     body: { type: [String], default: [] },
     readTime: { type: String, default: '' },
     reviewedBy: { type: String, default: '' },
+    doctor: { type: String, default: '', trim: true },
     date: { type: Date, required: false },
     image: { type: image, required: false },
     link: { type: String, default: '#' },

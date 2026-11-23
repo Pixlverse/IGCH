@@ -506,6 +506,14 @@ export const RESOURCES: Resource[] = [
         rows: 14,
         help: 'Separate paragraphs with a blank line.',
       },
+      {
+        type: 'text',
+        name: 'doctor',
+        half: true,
+        label: 'Written by (doctor)',
+        placeholder: 'Dr. V.P. Gangadharan',
+        help: 'Optional. The name exactly as under Doctors; the article then appears under "View blogs" on their profile.',
+      },
       { type: 'text', name: 'readTime', half: true, label: 'Read time', placeholder: '5 min read' },
       {
         type: 'text',
@@ -533,6 +541,7 @@ export const RESOURCES: Resource[] = [
       { type: 'checkbox', name: 'published', half: true, label: 'Visible on the website' },
     ],
     schema: z.object({
+      doctor: text(120).default(''),
       title: required('Title', 200),
       slug: slug(),
       category: z.enum(CATEGORIES.map((c) => c.value) as [string, ...string[]]),

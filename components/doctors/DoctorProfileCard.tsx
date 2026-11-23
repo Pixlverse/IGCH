@@ -26,11 +26,14 @@ export function DoctorProfileCard({
   labels,
   bookingHref,
   inToday = false,
+  blogCount = 0,
 }: {
   doctor: Doctor
   labels: DoctorsPage['card']
   bookingHref: string
   inToday?: boolean
+  /** their Wellness Library articles; a "Blogs" link shows when there are any */
+  blogCount?: number
 }) {
   const hasProfile = doctor.href.startsWith('/doctors/')
   // only real OPD days/timings; "call the desk" is said once above the list
@@ -103,6 +106,15 @@ export function DoctorProfileCard({
               aria-label={`${labels.profile}: ${doctor.name}`}
             >
               {labels.profile}
+            </Button>
+          )}
+          {blogCount > 0 && labels.blogs && (
+            <Button
+              href={`/wellness-library?doctor=${encodeURIComponent(doctor.name)}`}
+              variant="light"
+              aria-label={`${labels.blogs}: ${doctor.name}`}
+            >
+              {labels.blogs} ({blogCount})
             </Button>
           )}
         </div>

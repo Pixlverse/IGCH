@@ -69,7 +69,7 @@
 .news-lead:hover img, .news-lead:focus-visible img { transform: scale(1.05); }
 .news-lead:hover .news-lead__more, .news-lead:focus-visible .news-lead__more { opacity: 1; transform: none; }
 /* photo on the right, solid panel on the left so the device stays visible */
-.news-lead--split { background: var(--ink); }
+.news-lead--split { background: var(--deep); }
 .news-lead--split img { left: auto; width: 66%; object-position: 50% 60%; }
 .news-lead--split .news-lead__shade {
   background: linear-gradient(90deg, var(--ink) 0%, var(--ink) 34%, rgba(13,31,28,.6) 46%, rgba(13,31,28,0) 62%);

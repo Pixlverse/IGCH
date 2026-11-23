@@ -45,10 +45,10 @@
         { "label": "How to reach", "href": "/contact#visit" },
         { "label": "Book an appointment", "href": "/book-appointment" },
         { "label": "Insurance & payment", "href": "/facilities/insurance" },
-        { "label": "Hospital facilities", "href": "/facilities" },
-        { "label": "Wellness Library", "href": "/wellness-library" }
+        { "label": "Hospital facilities", "href": "/facilities" }
       ]
     },
+    { "label": "Wellness Library", "href": "/wellness-library", "hasMenu": false },
     { "label": "News & Updates", "href": "/news", "hasMenu": false },
     { "label": "Contact", "href": "/contact", "hasMenu": false }
   ],

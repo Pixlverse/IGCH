@@ -1,6 +1,0 @@
-:HL["/_next/static/chunks/1iyqaj8qdubpn.css","style"]
-:HL["/_next/static/media/PlusJakartaSans_latin_var.p.18rizl4rsrl42.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
-3:[["children",{"s":"__PAGE__","h":49314}]]
-2:[["children",{"s":"facilities","h":49218,"c":"$Q3"}]]
-1:[["children",{"s":"(site)","h":49154,"c":"$Q2"}]]
-0:{"b":"9iRmJZuCzg6RcQdwJ3179","t":{"t":{"s":"","h":49170,"c":"$Q1"}}}

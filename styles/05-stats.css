@@ -22,7 +22,7 @@
 .stat p { font-size: 15px; color: var(--ink-2); max-width: 260px; }
 .stat--green p { max-width: none; }
 /* calm, matching set: deep ink with a marigold figure, white, soft green */
-.stat--green { background: var(--ink); color: var(--white); }
+.stat--green { background: var(--deep); color: var(--white); }
 .stat--green strong { color: var(--accent); }
 .stat--green p { color: rgba(255,255,255,.82); }
 .stat--lime { background: var(--green-soft); }

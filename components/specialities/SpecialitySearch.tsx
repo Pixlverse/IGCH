@@ -7,6 +7,7 @@ import { z } from 'zod'
 
 import { Icon } from '@/components/icons/Icon'
 import { SmartLink } from '@/components/ui/SmartLink'
+import { looseMatch } from '@/lib/content/format'
 
 const SearchSchema = z.object({ q: z.string().trim().max(200) })
 type SearchValues = z.infer<typeof SearchSchema>
@@ -37,17 +38,13 @@ export function SpecialitySearch({
     defaultValues: { q: '' },
   })
 
-  const needle = query?.toLowerCase() ?? ''
-  // name matches first ("cardiology" → the Cardiology department before the
-  // cardiologists who only match on their speciality)
+  const needle = query ?? ''
+  // spaces and dots don't matter ("drnigil", "v.p gangadharan"); name matches come
+  // first ("cardiology" → the department before cardiologists matching on speciality)
   const results = needle
     ? entries
-        .filter((entry) => `${entry.name} ${entry.keywords}`.toLowerCase().includes(needle))
-        .sort(
-          (a, b) =>
-            Number(!a.name.toLowerCase().includes(needle)) -
-            Number(!b.name.toLowerCase().includes(needle)),
-        )
+        .filter((entry) => looseMatch(`${entry.name} ${entry.keywords}`, needle))
+        .sort((a, b) => Number(!looseMatch(a.name, needle)) - Number(!looseMatch(b.name, needle)))
         .slice(0, MAX_RESULTS)
     : []
 

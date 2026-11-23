@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation'
 import { Suspense } from 'react'
 
 import { opdText } from '@/components/doctors/DoctorProfileCard'
+import { ProfileToc } from '@/components/doctors/ProfileToc'
 import { RichBlocks } from '@/components/doctors/RichBlocks'
 import { RevealOnScroll } from '@/components/motion/RevealOnScroll'
 import { Breadcrumbs } from '@/components/page/Breadcrumbs'
@@ -9,7 +10,8 @@ import { CtaBand } from '@/components/page/CtaBand'
 import { Button } from '@/components/ui/Button'
 import { ContentImage } from '@/components/ui/ContentImage'
 import { Initials } from '@/components/ui/Initials'
-import { getDoctor, getDoctorsPage, getSiteSettings } from '@/lib/content'
+import { getDoctor, getDoctorsPage, getLibrary, getSiteSettings } from '@/lib/content'
+import { searchKey } from '@/lib/content/format'
 import { buildPageMetadata } from '@/lib/seo'
 
 type Props = { params: Promise<{ slug: string }> }
@@ -41,12 +43,17 @@ export default function DoctorProfilePage({ params }: Props) {
 
 async function Profile({ params }: Props) {
   const { slug } = await params
-  const [doctor, page, site] = await Promise.all([
+  const [doctor, page, site, library] = await Promise.all([
     getDoctor(slug),
     getDoctorsPage(),
     getSiteSettings(),
+    getLibrary(),
   ])
   if (!doctor) notFound()
+  // their Wellness Library articles ("View blogs")
+  const blogCount = library.articles.filter(
+    (article) => article.doctor && searchKey(article.doctor) === searchKey(doctor.name),
+  ).length
 
   const { card, profile } = page
   const crumbs = [...page.hero.crumbs, { label: doctor.name, href: `/doctors/${slug}` }]
@@ -94,6 +101,15 @@ async function Profile({ params }: Props) {
                 {card.book}
               </Button>
             )}
+            {profile.blogsLabel && (
+              <Button
+                href={`/wellness-library?doctor=${encodeURIComponent(doctor.name)}`}
+                variant="dark"
+              >
+                {profile.blogsLabel}
+                {blogCount > 0 && ` (${blogCount})`}
+              </Button>
+            )}
             {phone.tel && profile.callLabel && (
               <Button href={`tel:${phone.tel}`} variant="light">
                 {profile.callLabel}
@@ -106,16 +122,10 @@ async function Profile({ params }: Props) {
       <section className="section section--tight">
         <div className="profile">
           {sections.length > 1 && (
-            <nav className="profile__toc" aria-label={profile.tocLabel}>
-              <p>{profile.tocLabel}</p>
-              <ol>
-                {sections.map((section) => (
-                  <li key={section.key}>
-                    <a href={`#${section.key}`}>{section.heading}</a>
-                  </li>
-                ))}
-              </ol>
-            </nav>
+            <ProfileToc
+              label={profile.tocLabel}
+              sections={sections.map(({ key, heading }) => ({ key, heading }))}
+            />
           )}
           <div className="profile__body">
             {doctor.intro.length > 0 && (

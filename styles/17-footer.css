@@ -1,7 +1,7 @@
 /* ---------- Footer (Phase 1 design) ---------- */
 
 .footer {
-  background: var(--ink);
+  background: var(--deep);
   color: var(--white);
   border-radius: var(--radius-lg);
   padding: 64px 64px 0;
@@ -33,7 +33,7 @@
   line-height: 1.6;
   color: rgba(255,255,255,.8);
 }
-.footer .unit { max-width: 460px; font-size: 12.5px; line-height: 1.5; color: rgba(255,255,255,.55); margin-top: 12px; }
+.footer .unit { max-width: 460px; font-size: 12.5px; line-height: 1.5; color: rgba(255,255,255,.82); margin-top: 12px; }
 
 .footer__emergency {
   display: flex;
@@ -43,7 +43,8 @@
   gap: 20px 24px;
   padding: 28px 32px;
   border-radius: var(--radius);
-  background: #1c3530;
+  /* a darker inset so marigold labels keep AA contrast on the deep green */
+  background: var(--deep-2);
 }
 .footer__emergency h3 { margin-bottom: 8px; color: var(--accent); font-size: 13px; text-transform: uppercase; letter-spacing: .06em; }
 .footer .phone {
@@ -55,7 +56,7 @@
   transition: color .2s;
 }
 .footer .phone:hover { color: var(--accent); }
-.footer .open { font-size: 14px; color: rgba(255,255,255,.75); margin-top: 8px; }
+.footer .open { font-size: 14px; color: rgba(255,255,255,.9); margin-top: 8px; }
 .footer__ctas { display: flex; flex-wrap: wrap; gap: 10px; }
 .footer__ctas .btn { padding: 11px 20px; font-size: 14.5px; }
 
@@ -67,7 +68,7 @@
 }
 .footer__col h3 { color: var(--white); }
 .footer ul li { margin-bottom: 10px; }
-.footer ul a { font-size: 14.5px; color: rgba(255,255,255,.75); transition: color .2s; }
+.footer ul a { font-size: 14.5px; color: rgba(255,255,255,.88); transition: color .2s; }
 .footer ul a:hover { color: var(--accent); }
 
 .footer__bottom {
@@ -94,7 +95,7 @@
   flex-wrap: wrap;
   gap: 12px 28px;
   font-size: 13.5px;
-  color: rgba(255,255,255,.65);
+  color: rgba(255,255,255,.88);
 }
 .footer__social { display: flex; gap: 20px; }
 .footer__social a { color: rgba(255,255,255,.85); transition: color .2s; }
@@ -113,3 +114,9 @@
   .footer__links { gap: 28px 20px; padding: 36px 0; }
   .footer__bottom { flex-direction: column; align-items: flex-start; }
 }
+
+/* ambulance line under the emergency number */
+.footer__ambulance { display: inline-flex; align-items: baseline; gap: 10px; margin-top: 10px; padding: 6px 14px; border-radius: 999px; background: rgba(0,0,0,.22); transition: background .2s; }
+.footer__ambulance span { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); }
+.footer__ambulance strong { font-size: 16px; color: var(--white); }
+.footer__ambulance:hover { background: rgba(0,0,0,.32); }

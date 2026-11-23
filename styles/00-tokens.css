@@ -13,6 +13,10 @@
   --green: #0e6e58;
   --green-2: #1f7f69;
   --green-soft: #e3efe9;
+  /* deep logo green for dark panels (the logo tile, a shade deeper for contrast) */
+  --deep: #0b5a48;
+  --deep-2: #0a4d3e;
+  --deep-card: rgba(0, 0, 0, .2);
   /* warm marigold accent (was lime #d9f26a) */
   --accent: #f6bf4f;
   --accent-rgb: 246, 191, 79;

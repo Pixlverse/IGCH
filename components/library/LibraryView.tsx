@@ -1,7 +1,7 @@
 'use client'
 
 import { zodResolver } from '@hookform/resolvers/zod'
-import { useState } from 'react'
+import { useState, useSyncExternalStore } from 'react'
 import { useForm } from 'react-hook-form'
 import { z } from 'zod'
 
@@ -12,14 +12,24 @@ import { Pagination } from '@/components/page/Pagination'
 import { ContentImage } from '@/components/ui/ContentImage'
 import { SmartLink } from '@/components/ui/SmartLink'
 import { Tag } from '@/components/ui/Tag'
+import { fill, searchKey } from '@/lib/content/format'
 import { articleCardData } from '@/lib/content/library'
 import type { Library } from '@/lib/content/schemas'
 
 const SearchSchema = z.object({ q: z.string().trim().max(200) })
 type SearchValues = z.infer<typeof SearchSchema>
 
-/** Wellness Library: search + category filter over the article list, paged in the browser. */
+const noSubscribe = () => () => {}
+const readDoctor = () => new URLSearchParams(window.location.search).get('doctor') ?? ''
+
+/**
+ * Wellness Library: search + category filter over the article list, paged in
+ * the browser. `?doctor=<name>` (a doctor's "View blogs") shows their articles.
+ */
 export function LibraryView({ library }: { library: Library }) {
+  const urlDoctor = useSyncExternalStore(noSubscribe, readDoctor, () => '')
+  const [doctorCleared, setDoctorCleared] = useState(false)
+  const doctor = doctorCleared ? '' : urlDoctor
   const [category, setCategory] = useState('')
   const [query, setQuery] = useState('')
   const [pageNo, setPageNo] = useState(1)
@@ -31,7 +41,10 @@ export function LibraryView({ library }: { library: Library }) {
   const { hero } = library
   const needle = query.toLowerCase()
   const labelOf = (key: string) => library.categories.find((c) => c.key === key)?.label ?? ''
-  const matches = library.articles.filter(
+  const byDoctor = doctor
+    ? library.articles.filter((article) => searchKey(article.doctor) === searchKey(doctor))
+    : []
+  const matches = (doctor && byDoctor.length > 0 ? byDoctor : library.articles).filter(
     (article) =>
       (!category || article.category === category) &&
       (!needle ||
@@ -41,7 +54,8 @@ export function LibraryView({ library }: { library: Library }) {
   )
   const pageCount = Math.max(1, Math.ceil(matches.length / library.pageSize))
   const visible = matches.slice((pageNo - 1) * library.pageSize, pageNo * library.pageSize)
-  const featured = !category && !needle ? library.articles.find((a) => a.featured) : undefined
+  const featured =
+    !category && !needle && !doctor ? library.articles.find((a) => a.featured) : undefined
   const featuredCategory = library.categories.find((c) => c.key === featured?.category)
 
   const choose = (key: string) => {
@@ -118,6 +132,17 @@ export function LibraryView({ library }: { library: Library }) {
       )}
 
       <section className="section" aria-live="polite">
+        {doctor && (
+          <div className="library-doctor">
+            <p>
+              <strong>{fill(library.doctorHeading, { doctor })}</strong>
+              {byDoctor.length === 0 && <span>{fill(library.doctorEmpty, { doctor })}</span>}
+            </p>
+            <button type="button" className="btn btn--light" onClick={() => setDoctorCleared(true)}>
+              {library.doctorClear}
+            </button>
+          </div>
+        )}
         <h2 className="h2 library__title">{library.latestHeading}</h2>
         {visible.length > 0 ? (
           <div className="article-grid">

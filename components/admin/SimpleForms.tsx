@@ -126,6 +126,11 @@ export function SettingsForm({ initial }: { initial: Values }) {
           'Phone in international format',
           'For search engines, e.g. +91-484-294-1600',
         )}
+        {f(
+          'ambulanceDisplay',
+          'Ambulance phone',
+          'Shown on the 5G ambulance bar and ambulance call buttons, e.g. +91 94977 11000. Empty uses the emergency phone.',
+        )}
         {f('hours', 'Opening hours line')}
         {f('bookingLabel', 'Booking button text')}
         {f('bookingHref', 'Booking link', 'Online booking page, or a site path.')}

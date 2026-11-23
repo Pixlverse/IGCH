@@ -46,12 +46,14 @@
     "opdFallback": "Call the appointment desk",
     "inToday": "In today",
     "book": "Book appointment",
-    "profile": "View profile"
+    "profile": "View profile",
+    "blogs": "Blogs"
   },
   "profile": {
     "backLabel": "All doctors",
     "designation": "Designation",
     "callLabel": "Call the hospital",
+    "blogsLabel": "View blogs",
     "tocLabel": "On this page",
     "sections": [
       { "key": "overview", "heading": "Professional Overview" },

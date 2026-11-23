@@ -21,7 +21,7 @@ export async function generateMetadata() {
 export default async function FacilitiesPage() {
   const [site, page] = await Promise.all([getSiteSettings(), getFacilitiesPage()])
   const { hero, ambulance, critical, dialysis, insurance, canteen } = page
-  const { phone, callLabel } = site.emergency
+  const { callLabel } = site.emergency
 
   return (
     <main>
@@ -74,9 +74,9 @@ export default async function FacilitiesPage() {
                 </dl>
               )}
               <div className="btn-row">
-                {phone.tel && (
-                  <Button href={`tel:${phone.tel}`} variant="red">
-                    {fill(callLabel, { phone: phone.display })}
+                {site.emergency.ambulance.tel && (
+                  <Button href={`tel:${site.emergency.ambulance.tel}`} variant="red">
+                    {fill(callLabel, { phone: site.emergency.ambulance.display })}
                   </Button>
                 )}
                 {ambulance.link.label && (
@@ -166,6 +166,24 @@ export default async function FacilitiesPage() {
               </li>
             ))}
           </ol>
+          {insurance.desk.label && (
+            <div className="tpa-desk" data-reveal="">
+              <span className="tpa-desk__icon" aria-hidden="true">
+                <Icon name="phone" />
+              </span>
+              <span className="tpa-desk__text">
+                <strong>{insurance.desk.label}</strong>
+                <span>{insurance.desk.body}</span>
+              </span>
+              {insurance.desk.tel ? (
+                <a href={`tel:${insurance.desk.tel}`} className="tpa-desk__number">
+                  {insurance.desk.display}
+                </a>
+              ) : (
+                <span className="tpa-desk__number">{insurance.desk.display}</span>
+              )}
+            </div>
+          )}
           {insurance.note && (
             <p className="tpa-note" data-reveal="">
               {insurance.note}

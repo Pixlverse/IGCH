@@ -25,7 +25,7 @@ type Props = {
 
 export function Facilities({ copy, facilities, site }: Props) {
   const { ambulance } = copy
-  const phone = site.emergency.phone
+  const phone = site.emergency.ambulance
   return (
     <section className="section" id="facilities">
       <SectionHead head={copy.head} />

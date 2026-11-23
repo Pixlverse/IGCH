@@ -30,6 +30,12 @@ export function Footer({ site, nav }: { site: SiteSettings; nav: Navigation }) {
             <a href={`tel:${emergency.phone.tel}`} className="phone">
               {emergency.phone.display}
             </a>
+            {emergency.ambulance.tel && emergency.ambulance.tel !== emergency.phone.tel && (
+              <a href={`tel:${emergency.ambulance.tel}`} className="footer__ambulance">
+                <span>{emergency.ambulance.label}</span>
+                <strong>{emergency.ambulance.display}</strong>
+              </a>
+            )}
             <p className="open">{emergency.hours}</p>
           </div>
           <div className="footer__ctas">

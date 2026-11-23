@@ -18,7 +18,8 @@ export function Hero({
   entries: SearchEntry[]
 }) {
   const { title, fiveG } = hero
-  const phone = site.emergency.phone
+  // the 5G bar calls the ambulance line
+  const phone = site.emergency.ambulance
   return (
     <section className="hero" id="about">
       <div className="hero__main">
@@ -97,7 +98,7 @@ export function Hero({
             <span>
               <small>
                 <span className="dot"></span>
-                {site.emergency.heroLabel}
+                {phone.label}
               </small>
               <b>{phone.display}</b>
             </span>

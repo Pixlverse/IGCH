@@ -149,6 +149,8 @@ export const SiteSettingsSchema = obj({
     callNowLabel: str(),
     /** `{phone}` is replaced with the display number */
     callLabel: str(),
+    /** the ambulance line (5G ambulance bar, ambulance call buttons); falls back to the emergency phone */
+    ambulance: obj({ label: str(), display: str(), tel: str() }),
   }),
   booking: link(),
   languages: list(z.object({ code: z.string().min(1), label: z.string().min(1) })),
@@ -433,6 +435,8 @@ export const ArticleItemSchema = z.object({
   summary: str(),
   body: list(z.string()),
   reviewedBy: str(),
+  /** the doctor who wrote it (name as listed under Doctors); shown on their profile */
+  doctor: str(),
   readTime: str(),
   date: str(),
   href: href(),
@@ -656,11 +660,14 @@ export const DoctorsPageSchema = obj({
     inToday: str(),
     book: str(),
     profile: str(),
+    blogs: str(),
   }),
   profile: obj({
     backLabel: str(),
     designation: str(),
     callLabel: str(),
+    /** "View blogs" (their Wellness Library articles) */
+    blogsLabel: str(),
     tocLabel: str(),
     sections: list(z.object({ key: oneOf(PROFILE_SECTIONS, 'overview'), heading: str() })),
     note: str(),
@@ -842,6 +849,10 @@ export const LibrarySchema = obj({
   featuredLinkLabel: str(),
   latestHeading: str(),
   emptyText: str(),
+  /** `?doctor=` view: `{doctor}` is replaced with the doctor's name */
+  doctorHeading: str(),
+  doctorEmpty: str(),
+  doctorClear: str(),
   pageSize: z.number().int().positive().catch(9),
   articles: list(ArticleItemSchema),
   quickCheck: quickCheck(),
@@ -912,6 +923,8 @@ export const FacilitiesPageSchema = obj({
     partnersLabel: str(),
     partners: list(z.string()),
     badge: str(),
+    /** the insurance desk's phone; `display` may stay a placeholder until known */
+    desk: obj({ label: str(), body: str(), display: str(), tel: str() }),
   }),
   canteen: obj({
     tag: str(),

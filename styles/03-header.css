@@ -180,8 +180,9 @@
 
 .menu-toggle { display: none; }
 
-/* the menu row holds 7 links + 2 buttons: below 1500px the pill shows just the number */
-@media (max-width: 1500px) {
+/* the menu row holds 8 links + 2 buttons: the pill shows just the number
+   (red pill + "Emergency" kept for screen readers) */
+@media (min-width: 0px) {
   .header__cta .ep-label { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 }
 @media (max-width: 1360px) {
@@ -225,4 +226,49 @@
   .emergency-pill .ep-ico { display: grid; }
   /* a11y: visually hidden instead of display:none, so the icon-only pill keeps its text as its name */
   .emergency-pill .ep-text { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
+
+/* ---------- Scrolled: the sticky header turns deep green ---------- */
+
+.header { transition: background .3s, box-shadow .3s; }
+.nav__menu { color: var(--ink); }
+.header.is-scrolled { background: var(--deep); color: var(--white); box-shadow: 0 16px 36px -22px rgba(6,40,32,.7); }
+.header.is-scrolled .header__top { border-bottom-color: rgba(255,255,255,.14); }
+.header.is-scrolled .brand__loc { color: rgba(255,255,255,.7); }
+.header.is-scrolled .lang button { color: rgba(255,255,255,.65); }
+.header.is-scrolled .lang button:hover, .header.is-scrolled .lang button.is-on { color: var(--white); }
+.header.is-scrolled .lang button + button::before { color: rgba(255,255,255,.5); }
+.header.is-scrolled .nav__link:hover { background: rgba(255,255,255,.1); }
+.header.is-scrolled .nav__link.is-current { background: rgba(255,255,255,.14); color: var(--accent); }
+.header.is-scrolled .header__book.btn--dark { background: var(--accent); color: var(--ink); }
+.header.is-scrolled .header__book.btn--dark:hover { background: var(--white); }
+.header.is-scrolled .menu-toggle { background: rgba(255,255,255,.12); color: var(--white); }
+.header.is-scrolled .nav__link:focus-visible { outline-color: var(--accent); }
+
+/* eight menu items + the two buttons on one row, at every desktop width */
+@media (min-width: 961px) {
+  .nav { gap: 0; }
+  .nav__link { gap: 4px; padding: 9px 9px; font-size: 14.5px; }
+  .header__bar { gap: 10px; }
+  .header__cta { gap: 8px; }
+  .header__cta .emergency-pill { padding: 10px 14px; font-size: 14.5px; }
+  .header__book.btn { padding: 10px 16px; font-size: 14.5px; }
+}
+@media (min-width: 961px) and (max-width: 1360px) {
+  .nav__link { padding: 8px 7px; font-size: 14px; }
+  .nav__link svg { width: 11px; height: 11px; }
+  .header__book.btn svg { display: none; }
+  .header__cta .emergency-pill .ep-dot { display: none; }
+}
+
+/* 961-1200px: the emergency button moves up beside the logo to free the menu row */
+@media (min-width: 961px) and (max-width: 1200px) {
+  .header__cta .emergency-pill { display: none; }
+  .header__actions .emergency-pill--mobile { display: inline-flex; }
+  .nav__link { padding: 8px 6px; font-size: 13.5px; }
+}
+@media (min-width: 961px) and (max-width: 1080px) {
+  .nav__link { padding: 8px 5px; font-size: 13px; }
+  .nav__link svg { display: none; }
+  .header__book.btn { padding: 9px 12px; font-size: 13.5px; }
 }

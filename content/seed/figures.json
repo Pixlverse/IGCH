@@ -17,7 +17,7 @@
   },
   {
     "key": "free-dialysis",
-    "value": "7,000+",
+    "value": "10,000+",
     "label": "Free dialysis sessions",
     "note": "Home, About, Facilities, Dialysis, Insurance",
     "order": 3,
@@ -33,7 +33,7 @@
   },
   {
     "key": "departments",
-    "value": "30",
+    "value": "31+",
     "label": "Medical departments",
     "note": "About stats and team intro, Doctors page intro",
     "order": 5,

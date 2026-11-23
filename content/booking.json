@@ -18,6 +18,10 @@
     { "title": "Confirm", "hint": "Review and send" }
   ],
   "labels": {
+    "doctorSearch": "Know the doctor's name?",
+    "doctorSearchPlaceholder": "Type a name, e.g. Gangadharan or Dr. Nigil",
+    "doctorSearchEmpty": "No doctor found by that name. Choose a speciality below instead.",
+    "doctorSearchOr": "Or choose by speciality",
     "speciality": "Speciality",
     "anySpeciality": "Any speciality",
     "doctor": "Doctor",

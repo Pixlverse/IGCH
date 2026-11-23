@@ -82,7 +82,7 @@
       },
       {
         "label": "Ambulance booking",
-        "value": "[Confirm]"
+        "value": "+91 94977 11000"
       }
     ],
     "link": {
@@ -197,6 +197,12 @@
     "partnersLabel": "Empanelled insurers & TPAs",
     "partners": ["[Insurer logo]", "[Insurer logo]", "[Insurer logo]"],
     "badge": "CGHS Empanelled",
+    "desk": {
+      "label": "Insurance desk",
+      "body": "Cashless approvals, CGHS referrals and cost estimates. Call before a planned admission.",
+      "display": "[Insurance desk number]",
+      "tel": ""
+    },
     "note": "Cashless treatment is subject to policy coverage, terms and approval from the insurer or TPA."
   },
   "canteen": {

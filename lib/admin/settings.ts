@@ -30,6 +30,13 @@ const SettingsFormSchema = z.object({
     .trim()
     .regex(/^[0-9 +()-]{6,20}$/, 'Use digits and spaces, e.g. 0484 294 1600'),
   phoneInternational: z.string().trim().max(25),
+  ambulanceDisplay: z.union([
+    z.literal(''),
+    z
+      .string()
+      .trim()
+      .regex(/^[0-9 +()-]{6,20}$/, 'Use digits and spaces, e.g. +91 94977 11000'),
+  ]),
   hours: z.string().trim().max(80),
   bookingLabel: z.string().trim().max(40),
   bookingHref: url('Booking link'),
@@ -60,6 +67,7 @@ export function settingsFormValues(site: SiteSettings): Record<string, string> {
     announcementHref: site.announcement.href,
     phoneDisplay: site.emergency.phone.display,
     phoneInternational: site.emergency.phone.international,
+    ambulanceDisplay: site.emergency.ambulance.display,
     hours: site.emergency.hours,
     bookingLabel: site.booking.label,
     bookingHref: site.booking.href,
@@ -84,6 +92,7 @@ export function settingsFromForm(
     announcementHref: get('announcementHref'),
     phoneDisplay: get('phoneDisplay'),
     phoneInternational: get('phoneInternational'),
+    ambulanceDisplay: get('ambulanceDisplay'),
     hours: get('hours'),
     bookingLabel: get('bookingLabel'),
     bookingHref: get('bookingHref'),
@@ -128,6 +137,11 @@ export function settingsFromForm(
           // tel: links need digits only
           tel: v.phoneDisplay.replace(/[^0-9+]/g, ''),
           international: v.phoneInternational,
+        },
+        ambulance: {
+          ...site.emergency.ambulance,
+          display: v.ambulanceDisplay,
+          tel: v.ambulanceDisplay.replace(/[^0-9+]/g, ''),
         },
       },
       booking: { label: v.bookingLabel, href: v.bookingHref },

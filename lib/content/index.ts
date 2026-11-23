@@ -148,6 +148,13 @@ export async function getSiteSettings() {
   const site = SiteSettingsSchema.parse(await readSetting('site'))
   // settings saved before the booking page existed still point at '#'
   if (site.booking.href === '#') site.booking.href = '/book-appointment'
+  // no separate ambulance line saved yet: use the emergency phone
+  const { ambulance, phone } = site.emergency
+  if (!ambulance.display) {
+    ambulance.display = phone.display
+    ambulance.tel = phone.tel
+  }
+  if (!ambulance.label) ambulance.label = site.emergency.heroLabel
   return site
 }
 

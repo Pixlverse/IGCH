@@ -115,7 +115,7 @@
   right: 16px;
   bottom: 16px;
   z-index: 2;
-  background: var(--ink);
+  background: var(--deep);
   color: var(--white);
   border-radius: 20px;
   padding: 6px;

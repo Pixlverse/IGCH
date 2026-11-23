@@ -81,6 +81,9 @@
   "featuredLinkLabel": "Read the article →",
   "latestHeading": "Recently published",
   "emptyText": "No articles match your search yet.",
+  "doctorHeading": "Articles by {doctor}",
+  "doctorEmpty": "{doctor} hasn't published any articles yet. Browse the rest of the Wellness Library below.",
+  "doctorClear": "Show all articles",
   "pageSize": 9,
   "quickCheck": {
     "eyebrow": "Quick check",

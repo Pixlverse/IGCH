@@ -5,7 +5,7 @@ import { useMemo, useState, useSyncExternalStore } from 'react'
 
 import { Icon } from '@/components/icons/Icon'
 import { SmartLink } from '@/components/ui/SmartLink'
-import { fill } from '@/lib/content/format'
+import { fill, looseMatch, searchKey } from '@/lib/content/format'
 import type { Doctor, DoctorsPage } from '@/lib/content/schemas'
 
 import { DoctorProfileCard } from './DoctorProfileCard'
@@ -30,8 +30,9 @@ const readSpeciality = readParam('speciality')
 
 function matches(doctor: Doctor, filters: Filters, today: string) {
   const dept = doctor.department.toLowerCase()
-  const query = filters.query.trim().toLowerCase()
-  if (query && !doctor.name.toLowerCase().includes(query) && !dept.includes(query)) return false
+  // spaces, dots and titles don't matter: "vpgangadharan" finds Dr. V.P. Gangadharan
+  if (filters.query && !looseMatch(`${doctor.name} ${doctor.department}`, filters.query))
+    return false
   if (filters.quick && !dept.includes(filters.quick.toLowerCase())) return false
   if (filters.speciality && doctor.department !== filters.speciality) return false
   // no OPD days on record means "ask us", so the doctor stays in the list
@@ -49,11 +50,14 @@ export function DoctorDirectory({
   labels,
   doctors,
   bookingHref,
+  blogCounts = {},
 }: {
   copy: DoctorsPage['directory']
   labels: DoctorsPage['card']
   doctors: Doctor[]
   bookingHref: string
+  /** articles per doctor (by search key of the name) */
+  blogCounts?: Record<string, number>
 }) {
   // `null` until the visitor changes it: falls back to `?q=` / `?speciality=` in the URL
   const [state, setFilters] = useState<
@@ -172,6 +176,7 @@ export function DoctorDirectory({
               labels={labels}
               bookingHref={bookingHref}
               inToday={Boolean(today) && doctor.days.includes(today)}
+              blogCount={blogCounts[searchKey(doctor.name)] ?? 0}
             />
           ))}
         </div>

@@ -68,3 +68,24 @@ export function fillFigures<T>(doc: T, figures: Figure[]): T {
 /** A department's own page when it has one, otherwise its doctors in the directory. */
 export const deptHref = (href: string, name: string) =>
   href && href !== '#' ? href : `/doctors?speciality=${encodeURIComponent(name)}`
+
+/**
+ * Loose search key: lower case, accents and everything but letters and digits
+ * removed, so "vpgangadharan", "V.P Gangadharan" and "dr.v.p. gangadharan"
+ * all match "Dr. V.P. Gangadharan".
+ */
+export const searchKey = (text: string) =>
+  text
+    .normalize('NFKD')
+    .toLowerCase()
+    .replace(/[^a-z0-9]/g, '')
+
+/** Drops a leading title so "gangadharan" and "vp gangadharan" still match without "Dr". */
+const TITLES = /^(prof|dr|mr|mrs|ms)+/
+
+/** True when every part of the query is found in the text (spaces and dots ignored). */
+export function looseMatch(text: string, query: string) {
+  const needle = searchKey(query).replace(TITLES, '')
+  if (!needle) return true
+  return searchKey(text).includes(needle)
+}

@@ -33,10 +33,15 @@
     },
     "headerLabel": "Emergency",
     "heroLabel": "Emergency & ambulance · 24/7",
-    "footerLabel": "Emergency & Ambulance",
+    "footerLabel": "Emergency",
     "hours": "Open 24 hours, every day",
     "callNowLabel": "Call now",
-    "callLabel": "Call {phone}"
+    "callLabel": "Call {phone}",
+    "ambulance": {
+      "label": "Ambulance · 24/7",
+      "display": "+91 94977 11000",
+      "tel": "+919497711000"
+    }
   },
   "booking": {
     "label": "Book appointment",

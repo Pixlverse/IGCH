@@ -13,10 +13,18 @@
   },
   "cards": [
     {
-      "title": "Emergency & Ambulance",
-      "body": "24 hours, every day",
+      "title": "Emergency",
+      "body": "Emergency department, 24 hours, every day",
       "value": "0484 294 1600",
       "href": "emergency",
+      "tone": "red",
+      "icon": "phone"
+    },
+    {
+      "title": "Ambulance",
+      "body": "5G Smart Ambulance, 24 hours",
+      "value": "+91 94977 11000",
+      "href": "ambulance",
       "tone": "red",
       "icon": "phone"
     },
