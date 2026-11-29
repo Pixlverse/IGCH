@@ -1,5 +1,6 @@
 import { expect, test, type Page } from '@playwright/test'
 
+import departmentsSeed from '../../content/seed/departments.json'
 import doctorsSeed from '../../content/seed/doctors.json'
 import { PAGES, SITES } from '../support/sites'
 
@@ -69,8 +70,12 @@ test('doctor finder filters by speciality and name', async ({ page }) => {
 
 test('group pages list their own departments and doctors', async ({ page }) => {
   await open(page, '/specialities/broad-specialities')
-  await expect(page.locator('.dept-card')).toHaveCount(14)
-  await expect(page.locator('.count-card strong')).toHaveText('14')
+  // published broad-speciality departments in the department data
+  const broad = departmentsSeed.filter(
+    (d) => d.published !== false && d.group === 'broad-specialities',
+  ).length
+  await expect(page.locator('.dept-card')).toHaveCount(broad)
+  await expect(page.locator('.count-card strong')).toHaveText(String(broad))
   await expect(page.locator('.pills [aria-current=page]')).toHaveText('Broad Specialities')
   // every published doctor listed under this group in the doctor data
   const listed = doctorsSeed.filter(

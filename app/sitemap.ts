@@ -17,6 +17,7 @@ const PAGES = [
   '/news',
   '/wellness-library',
   '/careers',
+  '/faq',
   ...Object.values(SERVICE_PAGES),
 ]
 

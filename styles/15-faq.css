@@ -38,3 +38,5 @@
 .faq details[open] summary::after { transform: rotate(45deg); }
 .faq details p { font-size: 16px; color: var(--ink-2); padding-bottom: 22px; line-height: 1.6; }
 .faq details p:not(:last-child) { padding-bottom: 12px; }
+.faq--page { grid-template-columns: 1fr; max-width: 920px; margin-inline: auto; }
+.faq--page h2 { margin: 0 0 8px; }

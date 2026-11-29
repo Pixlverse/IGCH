@@ -5,9 +5,16 @@
   },
   "hero": {
     "tag": "Kochi's Very Own Hospital. {{years}} Years.",
-    "title": { "line1": "Advanced care.", "accent": "Co-operative", "rest": "at heart." },
+    "title": {
+      "line1": "Advanced care.",
+      "accent": "Co-operative",
+      "rest": "at heart."
+    },
     "lead": "For over 50 years, IGCH has provided specialist healthcare with a people-first approach, guided by its co-operative values. We believe everyone deserves equal respect and care that responds to their individual needs. From heart and cancer care to dialysis and 24/7 emergency services, we strive to make quality healthcare accessible to individuals and families from all walks of life.",
-    "secondaryCta": { "label": "Meet your doctor", "href": "/doctors" },
+    "secondaryCta": {
+      "label": "Meet your doctor",
+      "href": "/doctors"
+    },
     "search": {
       "label": "What do you need today?",
       "placeholder": "A condition, treatment or doctor",
@@ -15,12 +22,30 @@
       "emptyText": "No match yet. Try a speciality such as cardiology or dialysis, or call 0484 294 1600 and we will guide you."
     },
     "chips": [
-      { "label": "Cardiology", "href": "/specialities/karunya-hridayalaya" },
-      { "label": "Cancer care", "href": "/doctors?q=Oncology" },
-      { "label": "Paediatric cancer care", "href": "/doctors?speciality=Paediatric%20Oncology" },
-      { "label": "Dialysis", "href": "/facilities/dialysis" },
-      { "label": "Emergency care", "href": "/facilities#emergency" },
-      { "label": "Psychiatry", "href": "/doctors?speciality=Psychiatry" }
+      {
+        "label": "Cardiology",
+        "href": "/specialities/karunya-hridayalaya"
+      },
+      {
+        "label": "Cancer care",
+        "href": "/doctors?q=Oncology"
+      },
+      {
+        "label": "Paediatric cancer care",
+        "href": "/doctors?speciality=Paediatric%20Oncology"
+      },
+      {
+        "label": "Dialysis",
+        "href": "/facilities/dialysis"
+      },
+      {
+        "label": "Emergency care",
+        "href": "/facilities#emergency"
+      },
+      {
+        "label": "Psychiatry",
+        "href": "/doctors?speciality=Psychiatry"
+      }
     ],
     "image": {
       "src": "/images/igch-building.jpg",
@@ -42,17 +67,20 @@
     "items": [
       {
         "value": "{{years}}",
+        "icon": "heart",
         "caption": "years of healthcare built around people",
         "style": "green"
       },
       {
         "value": "{{haemodialysis-sessions}}",
+        "icon": "pulse",
         "caption": "haemodialysis sessions completed",
         "style": "plain"
       },
       {
         "value": "{{specialities}}",
-        "caption": "specialities, with 24/7 ICU, operation theatre and blood storage unit facilities",
+        "icon": "plus",
+        "caption": "specialities, with 24/7 ICU, operation theatre and blood storage facilities",
         "style": "lime"
       }
     ]
@@ -62,7 +90,10 @@
       "eyebrow": "Centres of Excellence",
       "heading": "Specialist and multi-speciality healthcare in Kochi.",
       "wide": false,
-      "link": { "label": "All specialities →", "href": "/specialities" }
+      "link": {
+        "label": "All specialities →",
+        "href": "/specialities"
+      }
     }
   },
   "specialities": {
@@ -70,7 +101,10 @@
       "eyebrow": "Specialities",
       "heading": "Find the right department, then the right doctor.",
       "wide": false,
-      "link": { "label": "All departments →", "href": "/specialities" }
+      "link": {
+        "label": "All departments →",
+        "href": "/specialities"
+      }
     },
     "journey": {
       "heading": "How it works",
@@ -95,7 +129,7 @@
         }
       ]
     },
-    "filterPlaceholder": "Search {count} departments",
+    "filterPlaceholder": "Search {{departments}} departments",
     "filterAriaLabel": "Search departments",
     "helpText": "Not sure? Call {phone} and we'll guide you.",
     "countSuffix": "departments",
@@ -107,7 +141,10 @@
       "eyebrow": "Our doctors",
       "heading": "The Strength of IGCH.",
       "wide": true,
-      "link": { "label": "Meet your doctors →", "href": "/doctors" }
+      "link": {
+        "label": "Meet your doctors →",
+        "href": "/doctors"
+      }
     }
   },
   "guide": {
@@ -115,14 +152,24 @@
       "eyebrow": "Patient & visitor guide",
       "heading": "Planning a visit? Start here.",
       "wide": true,
-      "link": { "label": "Open the full guide →", "href": "#" }
+      "link": {
+        "label": "Open the full guide →",
+        "href": "#"
+      }
     }
   },
   "walkthrough": {
-    "tag": { "label": "IGCH Walk-through", "tone": "blue" },
+    "show": false,
+    "tag": {
+      "label": "IGCH Walk-through",
+      "tone": "blue"
+    },
     "title": "See the hospital before you arrive.",
     "body": "A short guided tour of reception, OP, wards and the cardiac and cancer centres - so a first visit feels familiar.",
-    "cta": { "label": "Start the walk-through", "href": "#" },
+    "cta": {
+      "label": "Start the walk-through",
+      "href": "#"
+    },
     "playLabel": "Start the walk-through",
     "image": {
       "src": "/images/reception.jpg",
@@ -136,10 +183,16 @@
       "eyebrow": "Facilities & services",
       "heading": "Care that goes beyond the consultation.",
       "wide": false,
-      "link": { "label": "All facilities →", "href": "/facilities" }
+      "link": {
+        "label": "All facilities →",
+        "href": "/facilities"
+      }
     },
     "ambulance": {
-      "tag": { "label": "5G Smart Ambulance · Emergency 24/7", "tone": "dark" },
+      "tag": {
+        "label": "5G Smart Ambulance · Emergency 24/7",
+        "tone": "dark"
+      },
       "heading": "Kerala's first 5G Smart Ambulance - care begins before you reach us.",
       "callLabel": "Call {phone}",
       "image": {
@@ -151,20 +204,40 @@
     }
   },
   "coop": {
-    "tag": { "label": "The co-operative difference", "tone": "glass" },
+    "tag": {
+      "label": "The co-operative difference",
+      "tone": "glass"
+    },
     "heading": {
       "main": "{{free-dialysis.number}} free dialysis sessions",
       "emphasis": "for those in need."
     },
     "body": "We believe everyone deserves access to essential healthcare, regardless of their financial circumstances. As a co-operative hospital in Kochi, IGCH works to make healthcare more accessible through community care initiatives, including free dialysis services and subsidised specialist consultations. Through this model, we aim to reduce the financial burden of medical treatment and help more patients and families access the care they need.",
     "points": [
-      { "title": "Free dialysis", "caption": "for economically disadvantaged patients" },
-      { "title": "Weekly camps", "caption": "free or subsidised specialist consultations" },
-      { "title": "80G exempt", "caption": "donations go straight into patient care" }
+      {
+        "title": "Free dialysis",
+        "caption": "for economically disadvantaged patients"
+      },
+      {
+        "title": "Weekly camps",
+        "caption": "free or subsidised specialist consultations"
+      },
+      {
+        "title": "80G exempt",
+        "caption": "donations go straight into patient care"
+      }
     ],
     "ctas": [
-      { "label": "Make a Difference - Support Our Dialysis Fund", "href": "#", "style": "white" },
-      { "label": "Learn About Us", "href": "/about", "style": "outline" }
+      {
+        "label": "Make a Difference - Support Our Dialysis Fund",
+        "href": "#",
+        "style": "white"
+      },
+      {
+        "label": "Learn About Us",
+        "href": "/about",
+        "style": "outline"
+      }
     ],
     "image": {
       "src": "/images/dialysis.jpg",
@@ -178,7 +251,28 @@
       "eyebrow": "News, announcements & tenders",
       "heading": "Latest News and Updates from IGCH.",
       "wide": true,
-      "link": { "label": "All news & updates →", "href": "/news" }
+      "link": {
+        "label": "All news & updates →",
+        "href": "/news"
+      }
+    },
+    "cards": {
+      "news": {
+        "title": "News & Updates",
+        "latestLabel": "Latest",
+        "cta": "Read the latest"
+      },
+      "announcements": {
+        "title": "Announcements",
+        "latestLabel": "Latest",
+        "cta": "See all announcements"
+      },
+      "tenders": {
+        "title": "Tenders",
+        "latestLabel": "Open now",
+        "cta": "View open tenders",
+        "empty": "No open tenders right now"
+      }
     }
   },
   "blogs": {
@@ -186,18 +280,50 @@
       "eyebrow": "Your Wellness Library",
       "heading": "Worth a Read: What Our Specialists Want You to Know",
       "wide": false,
-      "link": { "label": "All blogs →", "href": "/wellness-library" }
+      "link": {
+        "label": "All blogs →",
+        "href": "/wellness-library"
+      }
     }
   },
-  "faq": { "tag": "Quick Check", "heading": "What Our Patients Often Ask" },
+  "faq": {
+    "tag": "Quick Check",
+    "heading": "What Our Patients Often Ask",
+    "page": {
+      "title": "Frequently Asked Questions | Indira Gandhi Co-operative Hospital, Kochi",
+      "description": "Answers to common questions about appointments, emergency care, dialysis, insurance and visiting Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi.",
+      "crumbs": [
+        {
+          "label": "Home",
+          "href": "/"
+        },
+        {
+          "label": "FAQs",
+          "href": "/faq"
+        }
+      ],
+      "heading": {
+        "before": "Frequently asked",
+        "accent": "questions",
+        "after": ""
+      },
+      "lead": "Answers to the questions patients and families ask us most: appointments, emergency care, dialysis, insurance and visiting the hospital."
+    }
+  },
   "nursing": {
-    "tag": { "label": "Nursing Education", "tone": "white" },
+    "tag": {
+      "label": "Nursing Education",
+      "tone": "white"
+    },
     "heading": "College of Nursing, Indira Gandhi Co-operative Hospital, Kochi, Kerala",
     "paragraphs": [
       "Indira Gandhi College of Nursing offers B.Sc Nursing in Kadavanthra, Ernakulam, with classroom learning and clinical training in our own multi-speciality hospital. Students gain clinical experience and build the skills to give quality nursing care.",
       "Check course details, eligibility criteria and the admission process."
     ],
-    "cta": { "label": "B.Sc Nursing Admission & Eligibility", "href": "/college-of-nursing" },
+    "cta": {
+      "label": "B.Sc Nursing Admission & Eligibility",
+      "href": "/college-of-nursing"
+    },
     "image": {
       "src": "/images/nursing.jpg",
       "alt": "Healthcare trainees in blue scrubs practising with a stethoscope",

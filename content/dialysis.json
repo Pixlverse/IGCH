@@ -31,7 +31,7 @@
       "stats": [
         { "value": "{{haemodialysis-sessions}}", "label": "haemodialysis sessions completed" },
         { "value": "{{free-dialysis.number}}", "label": "sessions provided free" },
-        { "value": "24/7", "label": "ICU, emergency care and blood bank on the same campus" }
+        { "value": "24/7", "label": "ICU, emergency care and blood storage on the same campus" }
       ],
       "after": ["For dialysis enquiries, contact our team."]
     },

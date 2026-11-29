@@ -152,3 +152,8 @@
   .timeline li { grid-template-columns: 1fr; gap: 6px; }
   .careers__main { padding: 36px 24px; }
 }
+
+.feat__top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; width: 100%; }
+.feat__logo { width: auto; height: 54px; }
+
+.feat__logos { display: inline-flex; align-items: center; gap: 10px; }

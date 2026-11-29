@@ -9,7 +9,7 @@
   },
   {
     "key": "haemodialysis-sessions",
-    "value": "15,000+",
+    "value": "25,000+",
     "label": "Haemodialysis sessions completed",
     "note": "Home, About, Facilities, Dialysis",
     "order": 2,
@@ -25,7 +25,7 @@
   },
   {
     "key": "specialities",
-    "value": "25+",
+    "value": "30+",
     "label": "Specialities",
     "note": "Home stats",
     "order": 4,
@@ -33,7 +33,7 @@
   },
   {
     "key": "departments",
-    "value": "31+",
+    "value": "30+",
     "label": "Medical departments",
     "note": "About stats and team intro, Doctors page intro",
     "order": 5,
@@ -41,7 +41,7 @@
   },
   {
     "key": "specialist-doctors",
-    "value": "39",
+    "value": "75+",
     "label": "Specialist doctors",
     "note": "About stats",
     "order": 6,
@@ -49,7 +49,7 @@
   },
   {
     "key": "hospital-beds",
-    "value": "[XX]",
+    "value": "150",
     "label": "Hospital beds",
     "note": "About stats",
     "order": 7,

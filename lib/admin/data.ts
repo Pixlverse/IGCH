@@ -66,11 +66,22 @@ export async function listPage(
     query,
     titleField,
     sort = DEFAULT_SORT,
-  }: { page: number; query: string; titleField: string; sort?: Record<string, 1 | -1> },
+    where = {},
+  }: {
+    page: number
+    query: string
+    titleField: string
+    sort?: Record<string, 1 | -1>
+    /** extra filter, e.g. a list tab such as "Archived tenders" */
+    where?: Record<string, unknown>
+  },
 ): Promise<{ items: AdminRow[]; total: number; page: number; pages: number }> {
   await connectDb()
   const model = collectionModel(name)
-  const filter = query ? { [titleField]: { $regex: escapeRegex(query), $options: 'i' } } : {}
+  const filter = {
+    ...where,
+    ...(query && { [titleField]: { $regex: escapeRegex(query), $options: 'i' } }),
+  }
   const total = await model.countDocuments(filter)
   const pages = Math.max(1, Math.ceil(total / PAGE_SIZE))
   const current = Math.min(Math.max(1, page), pages)
@@ -108,6 +119,13 @@ export async function countItems(): Promise<
     }),
   )
   return Object.fromEntries(entries) as Record<CollectionName, { total: number; hidden: number }>
+}
+
+/** Doctor names, for an article's "Written by (doctor)" suggestions. */
+export async function doctorNames(): Promise<string[]> {
+  await connectDb()
+  const names = await collectionModel('doctors').distinct('name')
+  return names.map(String).sort()
 }
 
 /** Department names, for the doctor "Speciality" suggestions. */

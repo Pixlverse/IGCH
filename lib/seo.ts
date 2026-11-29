@@ -14,7 +14,12 @@ type JsonLdInput = {
 }
 
 /** Hospital + FAQPage structured data built from the same editable content. */
-export function buildJsonLd({ site, faqs, specialities }: JsonLdInput) {
+export function buildJsonLd({
+  site,
+  faqs,
+  specialities,
+  faqPath = '/faq',
+}: JsonLdInput & { faqPath?: string }) {
   const url = process.env.NEXT_PUBLIC_SITE_URL || site.seo.siteUrl
   const abs = (path: string) => new URL(path, url).toString()
   const graph: Record<string, unknown>[] = [
@@ -47,7 +52,7 @@ export function buildJsonLd({ site, faqs, specialities }: JsonLdInput) {
   if (faqs.length > 0) {
     graph.push({
       '@type': 'FAQPage',
-      '@id': abs('/#faq'),
+      '@id': abs(`${faqPath}#faq`),
       mainEntity: faqs.map((faq) => ({
         '@type': 'Question',
         name: faq.question,

@@ -25,7 +25,7 @@ export type Field = Layout &
         required?: boolean
         help?: string
         placeholder?: string
-        suggest?: 'departments'
+        suggest?: 'departments' | 'doctors'
       }
     | { type: 'slug'; name: string; label: string; from: string; help?: string }
     | {
@@ -68,6 +68,8 @@ export type Resource = {
   schema: z.ZodType
   /** admin list order (default: display order, newest first) */
   sort?: Record<string, 1 | -1>
+  /** list tabs, each a database filter (the first is the default) */
+  views?: { key: string; label: string; help?: string; filter: () => Record<string, unknown> }[]
 }
 
 const opts = (values: readonly string[]): Option[] =>
@@ -113,6 +115,12 @@ const PROFILE_LABELS: Record<(typeof PROFILE_SECTIONS)[number], string> = {
 
 const REQUEST_STATUS_VALUES = ['new', 'contacted', 'confirmed', 'closed'] as const
 const REQUEST_STATUS = opts(REQUEST_STATUS_VALUES)
+
+/** Midnight today in Kochi, for "has this tender closed?" */
+export function startOfTodayKochi() {
+  const day = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' })
+  return new Date(`${day}T00:00:00+05:30`)
+}
 
 const listMeta = {
   order: z.number().int().min(0).max(100000),
@@ -192,6 +200,13 @@ export const RESOURCES: Resource[] = [
       },
       {
         type: 'text',
+        name: 'blogUrl',
+        label: 'Blog link',
+        placeholder: 'https://…',
+        help: 'Optional: the doctor\'s own blog. Their profile then shows "View blogs". Articles in the Wellness Library marked "Written by" this doctor also show there.',
+      },
+      {
+        type: 'text',
         name: 'timings',
         label: 'OPD timings',
         placeholder: 'Mon, Wed, Fri · 9 am - 1 pm',
@@ -263,6 +278,9 @@ export const RESOURCES: Resource[] = [
       experience: text(60).default(''),
       languages: text(120).default(''),
       timings: text(200).default(''),
+      blogUrl: text(500)
+        .refine((v) => !v || /^https?:\/\//.test(v), { message: 'Use a full URL (https://…)' })
+        .default(''),
       slug: text(120)
         .toLowerCase()
         .refine((v) => !v || /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(v), {
@@ -425,7 +443,29 @@ export const RESOURCES: Resource[] = [
     titleField: 'title',
     columns: [
       { field: 'kind', label: 'Type' },
-      { field: 'date', label: 'Date' },
+      { field: 'openDate', label: 'Opens' },
+      { field: 'closeDate', label: 'Closes' },
+    ],
+    // tenders past their closing date leave the website and are listed here instead
+    views: [
+      {
+        key: 'current',
+        label: 'Current',
+        filter: () => ({
+          $or: [
+            { kind: { $ne: 'tender' } },
+            { closeDate: null },
+            { closeDate: { $exists: false } },
+            { closeDate: { $gte: startOfTodayKochi() } },
+          ],
+        }),
+      },
+      {
+        key: 'archive',
+        label: 'Archived tenders',
+        help: 'Tenders whose closing date has passed. They are no longer shown on the website.',
+        filter: () => ({ kind: 'tender', closeDate: { $lt: startOfTodayKochi() } }),
+      },
     ],
     fields: [
       {
@@ -441,7 +481,21 @@ export const RESOURCES: Resource[] = [
         name: 'date',
         half: true,
         label: 'Date',
-        help: 'Announcement date, or the closing date for a tender.',
+        help: 'Announcements: the date shown on the notice.',
+      },
+      {
+        type: 'date',
+        name: 'openDate',
+        half: true,
+        label: 'Tender opening date',
+        help: 'Tenders only: when bids open.',
+      },
+      {
+        type: 'date',
+        name: 'closeDate',
+        half: true,
+        label: 'Tender closing date',
+        help: 'Tenders only. The day after this the tender leaves the website and moves to Archived tenders.',
       },
       {
         type: 'text',
@@ -471,6 +525,8 @@ export const RESOURCES: Resource[] = [
       kind: z.enum(['announcement', 'tender']),
       title: required('Title', 200),
       date: z.date().nullable(),
+      openDate: z.date().nullable().default(null),
+      closeDate: z.date().nullable().default(null),
       status: text(30),
       link: link(),
       ...listMeta,
@@ -512,6 +568,7 @@ export const RESOURCES: Resource[] = [
         half: true,
         label: 'Written by (doctor)',
         placeholder: 'Dr. V.P. Gangadharan',
+        suggest: 'doctors',
         help: 'Optional. The name exactly as under Doctors; the article then appears under "View blogs" on their profile.',
       },
       { type: 'text', name: 'readTime', half: true, label: 'Read time', placeholder: '5 min read' },

@@ -5,12 +5,30 @@
       "href": "/about",
       "hasMenu": true,
       "children": [
-        { "label": "Our story", "href": "/about#story" },
-        { "label": "Leadership", "href": "/about#leadership" },
-        { "label": "Team", "href": "/about#team" },
-        { "label": "Achievements", "href": "/about#achievements" },
-        { "label": "College of Nursing", "href": "/college-of-nursing" },
-        { "label": "Careers", "href": "/careers" }
+        {
+          "label": "Our story",
+          "href": "/about#story"
+        },
+        {
+          "label": "Leadership",
+          "href": "/about#leadership"
+        },
+        {
+          "label": "Team",
+          "href": "/about#team"
+        },
+        {
+          "label": "Achievements",
+          "href": "/about#achievements"
+        },
+        {
+          "label": "College of Nursing",
+          "href": "/college-of-nursing"
+        },
+        {
+          "label": "Careers",
+          "href": "/careers"
+        }
       ]
     },
     {
@@ -18,23 +36,54 @@
       "href": "/specialities",
       "hasMenu": true,
       "children": [
-        { "label": "Super Specialities", "href": "/specialities/super-specialities" },
-        { "label": "Broad Specialities", "href": "/specialities/broad-specialities" },
-        { "label": "Clinical Support", "href": "/specialities/clinical-support" },
-        { "label": "Karunya Hridayalaya", "href": "/specialities/karunya-hridayalaya" }
+        {
+          "label": "Super Specialities",
+          "href": "/specialities/super-specialities"
+        },
+        {
+          "label": "Broad Specialities",
+          "href": "/specialities/broad-specialities"
+        },
+        {
+          "label": "Clinical Support",
+          "href": "/specialities/clinical-support"
+        },
+        {
+          "label": "Karunya Hridayalaya",
+          "href": "/specialities/karunya-hridayalaya"
+        }
       ]
     },
-    { "label": "Find a Doctor", "href": "/doctors", "hasMenu": false },
+    {
+      "label": "Find a Doctor",
+      "href": "/doctors",
+      "hasMenu": false
+    },
     {
       "label": "Facilities",
       "href": "/facilities",
       "hasMenu": true,
       "children": [
-        { "label": "5G Ambulance", "href": "/facilities#ambulance" },
-        { "label": "Emergency · ICU · OT", "href": "/facilities#emergency" },
-        { "label": "Dialysis", "href": "/facilities/dialysis" },
-        { "label": "Insurance & Payment", "href": "/facilities/insurance" },
-        { "label": "Canteen", "href": "/facilities/canteen" }
+        {
+          "label": "5G Ambulance",
+          "href": "/facilities#ambulance"
+        },
+        {
+          "label": "Emergency · ICU · OT",
+          "href": "/facilities#emergency"
+        },
+        {
+          "label": "Dialysis",
+          "href": "/facilities/dialysis"
+        },
+        {
+          "label": "Insurance & Payment",
+          "href": "/facilities/insurance"
+        },
+        {
+          "label": "Canteen",
+          "href": "/facilities/canteen"
+        }
       ]
     },
     {
@@ -42,56 +91,159 @@
       "href": "/contact#visit",
       "hasMenu": true,
       "children": [
-        { "label": "How to reach", "href": "/contact#visit" },
-        { "label": "Book an appointment", "href": "/book-appointment" },
-        { "label": "Insurance & payment", "href": "/facilities/insurance" },
-        { "label": "Hospital facilities", "href": "/facilities" }
+        {
+          "label": "How to reach",
+          "href": "/contact#visit"
+        },
+        {
+          "label": "Book an appointment",
+          "href": "/book-appointment"
+        },
+        {
+          "label": "Insurance & payment",
+          "href": "/facilities/insurance"
+        },
+        {
+          "label": "Hospital facilities",
+          "href": "/facilities"
+        }
       ]
     },
-    { "label": "Wellness Library", "href": "/wellness-library", "hasMenu": false },
-    { "label": "News & Updates", "href": "/news", "hasMenu": false },
-    { "label": "Contact", "href": "/contact", "hasMenu": false }
+    {
+      "label": "Wellness Library",
+      "href": "/wellness-library",
+      "hasMenu": false
+    },
+    {
+      "label": "News & Updates",
+      "href": "/news",
+      "hasMenu": false
+    },
+    {
+      "label": "Contact",
+      "href": "/contact",
+      "hasMenu": false
+    }
   ],
   "footer": [
     {
       "heading": "About",
       "links": [
-        { "label": "History", "href": "/about#story" },
-        { "label": "Team", "href": "/about#team" },
-        { "label": "Achievements", "href": "/about#achievements" },
-        { "label": "Leadership", "href": "/about#leadership" },
-        { "label": "Careers", "href": "/careers" }
+        {
+          "label": "History",
+          "href": "/about#story"
+        },
+        {
+          "label": "Team",
+          "href": "/about#team"
+        },
+        {
+          "label": "Achievements",
+          "href": "/about#achievements"
+        },
+        {
+          "label": "Leadership",
+          "href": "/about#leadership"
+        },
+        {
+          "label": "Careers",
+          "href": "/careers"
+        }
       ]
     },
     {
       "heading": "Specialities",
       "links": [
-        { "label": "Super Specialities", "href": "/specialities/super-specialities" },
-        { "label": "Broad Specialities", "href": "/specialities/broad-specialities" },
-        { "label": "Clinical Support", "href": "/specialities/clinical-support" },
-        { "label": "Find a doctor", "href": "/doctors" },
-        { "label": "Book an appointment", "href": "/book-appointment" }
+        {
+          "label": "Super Specialities",
+          "href": "/specialities/super-specialities"
+        },
+        {
+          "label": "Broad Specialities",
+          "href": "/specialities/broad-specialities"
+        },
+        {
+          "label": "Clinical Support",
+          "href": "/specialities/clinical-support"
+        },
+        {
+          "label": "Find a doctor",
+          "href": "/doctors"
+        },
+        {
+          "label": "Book an appointment",
+          "href": "/book-appointment"
+        }
       ]
     },
     {
       "heading": "Visitors",
       "links": [
-        { "label": "How to reach", "href": "/contact#visit" },
-        { "label": "Book an appointment", "href": "/book-appointment" },
-        { "label": "Insurance & payment", "href": "/facilities/insurance" },
-        { "label": "Dialysis centre", "href": "/facilities/dialysis" },
-        { "label": "Canteen", "href": "/facilities/canteen" }
+        {
+          "label": "How to reach",
+          "href": "/contact#visit"
+        },
+        {
+          "label": "Book an appointment",
+          "href": "/book-appointment"
+        },
+        {
+          "label": "Insurance & payment",
+          "href": "/facilities/insurance"
+        },
+        {
+          "label": "Dialysis centre",
+          "href": "/facilities/dialysis"
+        },
+        {
+          "label": "Canteen",
+          "href": "/facilities/canteen"
+        }
       ]
     },
     {
       "heading": "More",
       "links": [
-        { "label": "Wellness Library", "href": "/wellness-library" },
-        { "label": "News & Updates", "href": "/news" },
-        { "label": "Tenders", "href": "/news#tenders" },
-        { "label": "Contact us", "href": "/contact" },
-        { "label": "College of Nursing", "href": "/college-of-nursing" }
+        {
+          "label": "Wellness Library",
+          "href": "/wellness-library"
+        },
+        {
+          "label": "News & Updates",
+          "href": "/news"
+        },
+        {
+          "label": "Tenders",
+          "href": "/news#tenders"
+        },
+        {
+          "label": "Contact us",
+          "href": "/contact"
+        },
+        {
+          "label": "FAQs",
+          "href": "/faq"
+        }
       ]
     }
-  ]
+  ],
+  "topbar": [
+    {
+      "label": "College of Nursing",
+      "href": "/college-of-nursing"
+    },
+    {
+      "label": "FAQs",
+      "href": "/faq"
+    }
+  ],
+  "footerCta": {
+    "eyebrow": "Nursing Education",
+    "title": "IGCH College of Nursing",
+    "body": "B.Sc Nursing in Kadavanthra, with clinical training in our own multi-speciality hospital.",
+    "link": {
+      "label": "Explore the college",
+      "href": "/college-of-nursing"
+    }
+  }
 }

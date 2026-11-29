@@ -1,3 +1,4 @@
+import { AccreditationLogos } from '@/components/ui/AccreditationBadge'
 import { Icon } from '@/components/icons/Icon'
 import { RevealOnScroll } from '@/components/motion/RevealOnScroll'
 import { CtaBand } from '@/components/page/CtaBand'
@@ -196,7 +197,12 @@ export default async function FacilitiesPage() {
                 {insurance.partners.map((partner, i) => (
                   <li key={i}>{partner}</li>
                 ))}
-                {insurance.badge && <li className="tpa-partners__badge">{insurance.badge}</li>}
+                {insurance.badge && (
+                  <li className="tpa-partners__badge">
+                    <AccreditationLogos label={insurance.badge} height={26} />
+                    {insurance.badge}
+                  </li>
+                )}
               </ul>
             </div>
           )}

@@ -16,7 +16,7 @@ async function open(page: Page, url: string) {
 // Department counts differ on purpose: Next.js uses the Phase 1 department list.
 const DEPARTMENTS = {
   legacy: { total: 30, broad: 12, clinical: 8 },
-  next: { total: 31, broad: 14, clinical: 7 },
+  next: { total: '30+', broad: 15, clinical: 3 },
 } as const
 
 for (const [site, url] of Object.entries(SITES)) {
@@ -95,7 +95,9 @@ for (const [site, url] of Object.entries(SITES)) {
 
       await page.locator('.spec-group').nth(2).locator('.dept').nth(0).focus()
       await expect(page.locator('#journey-group')).toHaveText('Clinical Support')
-      await expect(page.locator('#journey-dept')).toHaveText('Emergency Medicine')
+      await expect(page.locator('#journey-dept')).toHaveText(
+        site === 'next' ? 'EECP' : 'Emergency Medicine',
+      )
 
       if (site === 'legacy') {
         await dept.click()
@@ -113,6 +115,16 @@ for (const [site, url] of Object.entries(SITES)) {
     test('notice board tabs: click, keyboard, pill, view-all label', async ({ page }) => {
       await page.setViewportSize({ width: 1440, height: 900 })
       await open(page, url)
+      if (site === 'next') {
+        // the rebuild's home shows three compact boxes instead of the tabbed board
+        const cards = page.locator('#news .news-card')
+        await expect(cards).toHaveCount(3)
+        await expect(page.locator('.news-card--announcements .news-card__count')).toHaveText('3')
+        await expect(page.locator('.news-card--tenders .news-card__count')).toHaveText(/^2/)
+        await page.locator('.news-card--tenders').click()
+        await expect(page).toHaveURL(/\/news#tenders$/)
+        return
+      }
       const ann = page.locator('#tab-ann')
       const ten = page.locator('#tab-ten')
       await expect(page.locator('#panel-ann')).toBeVisible()
@@ -138,7 +150,8 @@ for (const [site, url] of Object.entries(SITES)) {
 
     test('FAQ is an exclusive accordion, first item open', async ({ page }) => {
       await page.setViewportSize({ width: 1440, height: 900 })
-      await open(page, url)
+      // the rebuild moved the FAQ off the home page to /faq
+      await open(page, site === 'next' ? `${url}faq` : url)
       const items = page.locator('.faq details')
       await expect(items).toHaveCount(5)
       await expect(items.nth(0)).toHaveAttribute('open', '')
@@ -208,7 +221,7 @@ test.describe('next-only', () => {
     await page.goto(SITES.next)
     const hidden = await page.locator('[data-reveal][style*="opacity"]').count()
     expect(hidden).toBe(0)
-    await expect(page.locator('.faq h2')).toBeVisible()
+    await expect(page.locator('#news .news-card').first()).toBeVisible()
     await context.close()
   })
 
@@ -252,10 +265,13 @@ test.describe('next-only', () => {
     const ld = JSON.parse(
       (await page.locator('script[type="application/ld+json"]').textContent()) ?? '{}',
     )
-    expect(ld['@graph'].map((n: { '@type': string }) => n['@type'])).toEqual([
-      'Hospital',
-      'FAQPage',
-    ])
+    expect(ld['@graph'].map((n: { '@type': string }) => n['@type'])).toEqual(['Hospital'])
+    // FAQ structured data lives on the FAQ page
+    await page.goto(`${SITES.next}faq`)
+    const faqLd = JSON.parse(
+      (await page.locator('script[type="application/ld+json"]').textContent()) ?? '{}',
+    )
+    expect(faqLd['@graph'].map((n: { '@type': string }) => n['@type'])).toContain('FAQPage')
     expect((await request.get(`${SITES.next}robots.txt`)).ok()).toBe(true)
     expect((await request.get(`${SITES.next}sitemap.xml`)).ok()).toBe(true)
   })

@@ -4,7 +4,7 @@
       "icon": "shield",
       "tone": "green",
       "title": "Insurance & TPA",
-      "body": "CGHS empanelled, with cashless treatment through major TPAs.",
+      "body": "CGHS and ECHS empanelled, with cashless treatment through major TPAs.",
       "href": "/facilities/insurance"
     },
     {
@@ -17,7 +17,7 @@
     {
       "icon": "pulse",
       "tone": "red",
-      "title": "ICU, OT & Blood Storage Unit",
+      "title": "ICU, OT & Blood Storage",
       "body": "Running 24/7 for emergencies and surgery.",
       "href": "/facilities#emergency"
     },

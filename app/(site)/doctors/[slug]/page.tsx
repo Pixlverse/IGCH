@@ -101,9 +101,14 @@ async function Profile({ params }: Props) {
                 {card.book}
               </Button>
             )}
-            {profile.blogsLabel && (
+            {/* only when the doctor has articles here or a blog of their own */}
+            {profile.blogsLabel && (blogCount > 0 || doctor.blogUrl) && (
               <Button
-                href={`/wellness-library?doctor=${encodeURIComponent(doctor.name)}`}
+                href={
+                  blogCount > 0
+                    ? `/wellness-library?doctor=${encodeURIComponent(doctor.name)}`
+                    : doctor.blogUrl
+                }
                 variant="dark"
               >
                 {profile.blogsLabel}

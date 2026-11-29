@@ -8,6 +8,7 @@ import { PageHero } from '@/components/page/PageHero'
 import { ContentImage } from '@/components/ui/ContentImage'
 import { Pagination } from '@/components/page/Pagination'
 import { SmartLink } from '@/components/ui/SmartLink'
+import { useOpenTenders } from '@/components/sections/useOpenTenders'
 import type { NewsItem, NewsPage, Notices } from '@/lib/content/schemas'
 
 const FILTERS = ['all', 'news', 'announcements', 'tenders'] as const
@@ -23,6 +24,7 @@ export function NewsView({
   items: NewsItem[]
   notices: Notices
 }) {
+  const tenders = useOpenTenders(notices.tenders.items)
   const [filter, setFilter] = useState<Filter>('all')
   const [pageNo, setPageNo] = useState(1)
 
@@ -159,15 +161,17 @@ export function NewsView({
                 </ul>
               </div>
             )}
-            {showTenders && notices.tenders.items.length > 0 && (
+            {showTenders && tenders.length > 0 && (
               <div className="board-card board-card--tenders" id="tenders">
                 <h3 className="board-card__title">{board.tendersHeading}</h3>
                 <ul>
-                  {notices.tenders.items.map((item, i) => (
+                  {tenders.map((item, i) => (
                     <li key={i}>
                       <SmartLink href={item.href}>
                         <span>
-                          <small>{item.lastDate}</small>
+                          <small>
+                            {[item.openDate, item.lastDate].filter(Boolean).join(' · ')}
+                          </small>
                           <strong>{item.title}</strong>
                         </span>
                         <span className="board-card__doc">

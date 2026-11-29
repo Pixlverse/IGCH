@@ -1,3 +1,4 @@
+import { AccreditationLogos, logosFor } from '@/components/ui/AccreditationBadge'
 import { Button } from '@/components/ui/Button'
 import { ContentImage } from '@/components/ui/ContentImage'
 import { SmartLink } from '@/components/ui/SmartLink'
@@ -22,6 +23,19 @@ export function Footer({ site, nav }: { site: SiteSettings; nav: Navigation }) {
           </div>
           <address>{site.address.full}</address>
           {site.unitLine && <p className="unit">{site.unitLine}</p>}
+          {/* NABH, CGHS, ECHS marks: one white chip each */}
+          {site.accreditations.some((a) => logosFor(a).length > 0) && (
+            <ul className="footer__accreds">
+              {site.accreditations
+                .filter((a) => logosFor(a).length > 0)
+                .map((a) => (
+                  <li key={a} className="footer__nabh">
+                    <AccreditationLogos label={a} height={34} />
+                    <span>{a}</span>
+                  </li>
+                ))}
+            </ul>
+          )}
         </div>
 
         <div className="footer__emergency">
@@ -51,7 +65,7 @@ export function Footer({ site, nav }: { site: SiteSettings; nav: Navigation }) {
         </div>
       </div>
 
-      {nav.footer.length > 0 && (
+      {(nav.footer.length > 0 || nav.footerCta.title) && (
         <nav className="footer__links" aria-label="Footer">
           {nav.footer.map((column) => (
             <div key={column.heading} className="footer__col">
@@ -65,6 +79,16 @@ export function Footer({ site, nav }: { site: SiteSettings; nav: Navigation }) {
               </ul>
             </div>
           ))}
+          {nav.footerCta.title && (
+            <SmartLink href={nav.footerCta.link.href} className="footer__cta-box">
+              {nav.footerCta.eyebrow && <small>{nav.footerCta.eyebrow}</small>}
+              <strong>{nav.footerCta.title}</strong>
+              {nav.footerCta.body && <span>{nav.footerCta.body}</span>}
+              {nav.footerCta.link.label && (
+                <span className="footer__cta-link">{nav.footerCta.link.label} →</span>
+              )}
+            </SmartLink>
+          )}
         </nav>
       )}
 

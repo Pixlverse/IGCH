@@ -68,35 +68,37 @@ export function Guide({ head, guide, walkthrough }: Props) {
         )}
       </div>
 
-      {/* Walk-through */}
-      <div className="walk" id="walkthrough" data-reveal="">
-        <div className="walk__body">
-          <span>
-            <Tag {...walkthrough.tag} />
-          </span>
-          <h3 className="h3">{walkthrough.title}</h3>
-          <p>{walkthrough.body}</p>
-          {walkthrough.cta.label && (
-            <Button href={walkthrough.cta.href} variant="primary">
+      {/* Walk-through (hidden until the tour is ready: walkthrough.show) */}
+      {walkthrough.show && (
+        <div className="walk" id="walkthrough" data-reveal="">
+          <div className="walk__body">
+            <span>
+              <Tag {...walkthrough.tag} />
+            </span>
+            <h3 className="h3">{walkthrough.title}</h3>
+            <p>{walkthrough.body}</p>
+            {walkthrough.cta.label && (
+              <Button href={walkthrough.cta.href} variant="primary">
+                <Icon name="play" />
+                {walkthrough.cta.label}
+              </Button>
+            )}
+          </div>
+          <div className="walk__art">
+            <ContentImage
+              image={walkthrough.image}
+              sizes="(max-width: 960px) 100vw, (min-width: 1560px) 650px, 43vw"
+            />
+            <SmartLink
+              href={walkthrough.cta.href}
+              className="walk__play"
+              aria-label={walkthrough.playLabel || undefined}
+            >
               <Icon name="play" />
-              {walkthrough.cta.label}
-            </Button>
-          )}
+            </SmartLink>
+          </div>
         </div>
-        <div className="walk__art">
-          <ContentImage
-            image={walkthrough.image}
-            sizes="(max-width: 960px) 100vw, (min-width: 1560px) 650px, 43vw"
-          />
-          <SmartLink
-            href={walkthrough.cta.href}
-            className="walk__play"
-            aria-label={walkthrough.playLabel || undefined}
-          >
-            <Icon name="play" />
-          </SmartLink>
-        </div>
-      </div>
+      )}
     </section>
   )
 }

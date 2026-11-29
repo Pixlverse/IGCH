@@ -5,7 +5,7 @@ import { AdminIcon } from '@/components/admin/AdminIcon'
 import { ConfirmAction } from '@/components/admin/ConfirmAction'
 import { ResourceForm } from '@/components/admin/ResourceForm'
 import { deleteItem, saveItem } from '@/lib/admin/actions'
-import { departmentNames, getItem, toFormValues } from '@/lib/admin/data'
+import { departmentNames, doctorNames, getItem, toFormValues } from '@/lib/admin/data'
 import { getResource } from '@/lib/admin/resources'
 import { requireUser } from '@/lib/auth/dal'
 
@@ -21,7 +21,11 @@ export default async function EditItem({
   const { resource: key, id } = await params
   const resource = getResource(key)
   if (!resource) notFound()
-  const [item, departments] = await Promise.all([getItem(resource.key, id), departmentNames()])
+  const [item, departments, doctors] = await Promise.all([
+    getItem(resource.key, id),
+    departmentNames(),
+    doctorNames(),
+  ])
   if (!item) notFound()
   const title = String(item[resource.titleField] ?? resource.singular)
 
@@ -55,7 +59,7 @@ export default async function EditItem({
           action={saveItem.bind(null, resource.key, item.id)}
           fields={resource.fields}
           initial={toFormValues(resource.fields, item)}
-          suggestions={{ departments }}
+          suggestions={{ departments, doctors }}
           submitLabel="Save changes"
         />
       </div>

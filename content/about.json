@@ -55,26 +55,31 @@
     "items": [
       {
         "value": "{{free-dialysis}}",
+        "icon": "heart",
         "caption": "{{free-dialysis.label}}",
         "style": "lime"
       },
       {
         "value": "{{haemodialysis-sessions}}",
+        "icon": "pulse",
         "caption": "{{haemodialysis-sessions.label}}",
         "style": "plain"
       },
       {
         "value": "{{departments}}",
+        "icon": "grid",
         "caption": "{{departments.label}}",
         "style": "plain"
       },
       {
         "value": "{{specialist-doctors}}",
+        "icon": "clipboard",
         "caption": "{{specialist-doctors.label}}",
         "style": "plain"
       },
       {
         "value": "{{hospital-beds}}",
+        "icon": "bed",
         "caption": "{{hospital-beds.label}}",
         "style": "plain"
       }
@@ -91,7 +96,7 @@
       }
     },
     "paragraphs": [
-      "In 1971, the people of Kochi came together to build a hospital they could all rely on, whatever their means. Founded by the Cochin Co-operative Hospitals Society, Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi, has grown into an affordable multispeciality co-operative hospital in Kochi, with 30 medical departments. More than fifty years later, it continues to follow the same belief: every patient deserves equal respect and quality healthcare, with additional support for those who need it most.",
+      "In 1971, the people of Kochi came together to build a hospital they could all rely on, whatever their means. Founded by the Cochin Co-operative Hospitals Society, Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi, has grown into an affordable multispeciality co-operative hospital in Kochi, with {{departments}} medical departments. More than fifty years later, it continues to follow the same belief: every patient deserves equal respect and quality healthcare, with additional support for those who need it most.",
       "[Founding members, the original building near Ernakulam South Railway Station, the early years and the new hospital complex inaugurated on 17 September 1986 - additional details need to be collected from IGCH.]",
       "Every patient receives the same respect, dignity and commitment to quality care, regardless of their financial circumstances.",
       "We provide additional support to those who need it most through free and subsidised cancer screening, affordable treatment and free dialysis services."
@@ -119,7 +124,7 @@
       {
         "year": "[Year]",
         "title": "Accreditation",
-        "body": "NABH accreditation [add level] and CGHS empanelment bring recognised quality standards."
+        "body": "NABH accreditation [add level] and CGHS and ECHS empanelment bring recognised quality standards."
       },
       {
         "year": "2026",
@@ -187,7 +192,7 @@
       },
       {
         "quote": "The hospital has a vision of becoming an ideal centre for health care for the people around the city and surrounding districts, and not of revenue collection.",
-        "name": "[Name]",
+        "name": "Ajay Tharayil",
         "role": "Secretary, Indira Gandhi Co-operative Hospital (IGCH)",
         "moreLabel": "Read the Secretary's message",
         "message": [
@@ -233,7 +238,7 @@
     },
     "empanelment": {
       "tag": "Empanelment",
-      "title": "CGHS Empanelled"
+      "title": "CGHS & ECHS Empanelled"
     },
     "first": {
       "image": {
@@ -331,7 +336,7 @@
           "ctas": [
             {
               "label": "Learn more about our 24-hour Emergency Care in Kochi",
-              "href": "/specialities/clinical-support",
+              "href": "/facilities#emergency",
               "style": "light"
             }
           ]

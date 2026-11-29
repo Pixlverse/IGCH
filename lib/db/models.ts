@@ -49,6 +49,7 @@ const doctorSchema = new Schema(
     designation: { type: String, default: '', trim: true },
     experience: { type: String, default: '', trim: true },
     languages: { type: String, default: '', trim: true },
+    blogUrl: { type: String, default: '', trim: true },
     timings: { type: String, default: '', trim: true },
     // profile text: lists of blocks (see PROFILE_SECTIONS in lib/content/schemas)
     ...Object.fromEntries(
@@ -97,8 +98,12 @@ const noticeSchema = new Schema(
   {
     kind: { type: String, enum: ['announcement', 'tender'], required: true, index: true },
     title: { type: String, required: true, trim: true },
-    /** announcement date / tender closing date */
+    /** announcement date */
     date: { type: Date, required: false },
+    /** tenders: bids open / close. After closeDate the tender leaves the site
+     *  and is listed under "Archived tenders" in the admin */
+    openDate: { type: Date, required: false },
+    closeDate: { type: Date, required: false, index: true },
     status: { type: String, default: '' },
     link: { type: String, default: '#' },
     document: {

@@ -1,4 +1,5 @@
 import { Icon } from '@/components/icons/Icon'
+import { AccreditationBadge } from '@/components/ui/AccreditationBadge'
 import { Button } from '@/components/ui/Button'
 import { ContentImage } from '@/components/ui/ContentImage'
 import { SmartLink } from '@/components/ui/SmartLink'
@@ -66,7 +67,7 @@ export function Hero({
         {site.accreditations.length > 0 && (
           <div className="hero__badges">
             {site.accreditations.map((badge) => (
-              <span key={badge}>{badge}</span>
+              <AccreditationBadge key={badge} label={badge} />
             ))}
           </div>
         )}

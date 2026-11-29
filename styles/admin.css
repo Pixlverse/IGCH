@@ -308,3 +308,9 @@
   .admin-modal__actions { flex-direction: column-reverse; }
   .admin-modal__actions .admin-btn { width: 100%; }
 }
+
+/* list tabs (e.g. Current / Archived tenders) */
+.admin-tabs { display: flex; gap: 6px; margin: 0 0 14px; }
+.admin-tab { padding: 8px 16px; border-radius: 999px; background: #eef1ef; font-size: 14px; font-weight: 600; color: #3c4a47; }
+.admin-tab:hover { background: #e3efe9; color: #0e6e58; }
+.admin-tab.is-active { background: #0d1f1c; color: #fff; }

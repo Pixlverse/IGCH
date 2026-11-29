@@ -85,7 +85,7 @@ a.critical__card:hover .critical__link svg { transform: translateX(4px); }
 .tpa-partners strong { font-size: 15px; }
 .tpa-partners ul { display: flex; flex-wrap: wrap; gap: 10px; }
 .tpa-partners li { padding: 8px 16px; border-radius: 10px; background: var(--bg); font-size: 13.5px; color: var(--ink-2); }
-.tpa-partners .tpa-partners__badge { background: var(--green-soft); color: var(--green); font-weight: 700; }
+.tpa-partners .tpa-partners__badge { display: inline-flex; align-items: center; gap: 8px; background: var(--green-soft); color: var(--green); font-weight: 700; }
 
 .fac-canteen {
   display: flex;

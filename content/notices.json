@@ -15,7 +15,8 @@
       "label": "View all tenders",
       "href": "/news#tenders"
     },
-    "lastDateLabel": "Last date: {date}"
+    "lastDateLabel": "Closes: {date}",
+    "openDateLabel": "Opens: {date}"
   },
   "dateTbc": {
     "day": "–",

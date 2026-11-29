@@ -24,7 +24,14 @@ export function Header({ site, nav }: { site: SiteSettings; nav: Navigation }) {
             </span>
           </SmartLink>
         )}
-        {site.shortAddress && <span className="topbar__address">{site.shortAddress}</span>}
+        <span className="topbar__right">
+          {nav.topbar.map((link) => (
+            <SmartLink key={link.href} href={link.href} className="topbar__link">
+              {link.label}
+            </SmartLink>
+          ))}
+          {site.shortAddress && <span className="topbar__address">{site.shortAddress}</span>}
+        </span>
       </aside>
       <HeaderShell>
         <div className="header__top">

@@ -32,6 +32,9 @@ export function HubSteps({ steps }: { steps: SpecialitiesHub['steps'] }) {
   )
 }
 
+/** Department chips per group card before "+N more". */
+const CHIPS = 6
+
 export function GroupCards({
   copy,
   specialities,
@@ -46,7 +49,11 @@ export function GroupCards({
       <div className="group-cards" data-reveal="">
         {specialities.groups.map((group) => {
           const href = group.viewAll.href
-          const chips = group.departments.filter((d) => d.featured)
+          // up to six chips, featured departments first, so short groups list them all
+          const chips = [
+            ...group.departments.filter((d) => d.featured),
+            ...group.departments.filter((d) => !d.featured),
+          ].slice(0, CHIPS)
           const more = group.departments.length - chips.length
           return (
             <article key={group.title} className={`group-card group-card--${group.color}`}>

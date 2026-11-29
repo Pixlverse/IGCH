@@ -179,6 +179,10 @@ export const NavigationSchema = obj({
     }),
   ),
   footer: list(z.object({ heading: str(), links: list(LinkSchema) })),
+  /** small links on the right of the announcement strip (e.g. College of Nursing) */
+  topbar: list(LinkSchema),
+  /** highlighted box beside the footer link columns (College of Nursing) */
+  footerCta: obj({ eyebrow: str(), title: str(), body: str(), link: link() }),
 })
 
 // ---------- home page ----------
@@ -205,7 +209,12 @@ export const HomePageSchema = obj({
   stats: obj({
     ariaLabel: str(),
     items: list(
-      z.object({ value: str(), caption: str(), style: oneOf(['plain', 'green', 'lime'], 'plain') }),
+      z.object({
+        value: str(),
+        caption: str(),
+        style: oneOf(['plain', 'green', 'lime'], 'plain'),
+        icon: oneOf(ICONS, 'plus'),
+      }),
     ),
   }),
   centres: obj({ head: sectionHead() }),
@@ -229,6 +238,8 @@ export const HomePageSchema = obj({
   doctors: obj({ head: sectionHead() }),
   guide: obj({ head: sectionHead() }),
   walkthrough: obj({
+    /** false hides the walk-through block on the home page (until the tour is ready) */
+    show: bool(true),
     tag: tag(),
     title: str(),
     body: str(),
@@ -256,9 +267,22 @@ export const HomePageSchema = obj({
     ),
     image: image(),
   }),
-  news: obj({ head: sectionHead() }),
+  news: obj({
+    head: sectionHead(),
+    /** three compact boxes: latest news, announcements, open tenders */
+    cards: obj({
+      news: obj({ title: str(), latestLabel: str(), cta: str() }),
+      announcements: obj({ title: str(), latestLabel: str(), cta: str() }),
+      tenders: obj({ title: str(), latestLabel: str(), cta: str(), empty: str() }),
+    }),
+  }),
   blogs: obj({ head: sectionHead() }),
-  faq: obj({ tag: str(), heading: str() }),
+  faq: obj({
+    tag: str(),
+    heading: str(),
+    /** the /faq page */
+    page: obj({ title: str(), description: str(), crumbs: list(LinkSchema), heading: accentTitle(), lead: str() }),
+  }),
   nursing: obj({
     tag: tag(),
     heading: str(),
@@ -370,6 +394,8 @@ export const DoctorsSchema = obj({
       designation: str(),
       experience: str(),
       languages: str(),
+      /** the doctor's own blog elsewhere; "View blogs" opens it */
+      blogUrl: str(),
       /** OPD timings as free text, e.g. "Mon, Wed, Fri · 9 am - 1 pm" */
       timings: str(),
       /** the opening introduction on the profile page */
@@ -480,7 +506,18 @@ export const NoticesSchema = obj({
     viewAll: link(),
     /** `{date}` is replaced with the closing date */
     lastDateLabel: str(),
-    items: list(z.object({ ...boardItem, status: str(), lastDate: str() })),
+    /** `{date}` is replaced with the opening date */
+    openDateLabel: str(),
+    items: list(
+      z.object({
+        ...boardItem,
+        status: str(),
+        lastDate: str(),
+        openDate: str(),
+        /** YYYY-MM-DD, so the browser can drop tenders that have closed */
+        closesOn: str(),
+      }),
+    ),
   }),
 })
 
@@ -689,7 +726,12 @@ export const AboutPageSchema = obj({
   stats: obj({
     ariaLabel: str(),
     items: list(
-      z.object({ value: str(), caption: str(), style: oneOf(['plain', 'green', 'lime'], 'plain') }),
+      z.object({
+        value: str(),
+        caption: str(),
+        style: oneOf(['plain', 'green', 'lime'], 'plain'),
+        icon: oneOf(ICONS, 'plus'),
+      }),
     ),
   }),
   story: obj({

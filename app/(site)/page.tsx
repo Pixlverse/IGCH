@@ -4,11 +4,9 @@ import { Centres } from '@/components/sections/Centres'
 import { Coop } from '@/components/sections/Coop'
 import { Doctors } from '@/components/sections/Doctors'
 import { Facilities } from '@/components/sections/Facilities'
-import { Faq } from '@/components/sections/Faq'
 import { Guide } from '@/components/sections/Guide'
 import { Hero } from '@/components/sections/Hero'
-import { News } from '@/components/sections/News'
-import { Nursing } from '@/components/sections/Nursing'
+import { NewsCards } from '@/components/sections/NewsCards'
 import { Specialities } from '@/components/sections/Specialities'
 import { Stats } from '@/components/sections/Stats'
 import {
@@ -16,7 +14,6 @@ import {
   getCentres,
   getDoctors,
   getFacilities,
-  getFaqs,
   getGuide,
   getHomePage,
   getNews,
@@ -41,7 +38,6 @@ export default async function HomePage() {
     news,
     notices,
     blogs,
-    faqs,
   ] = await Promise.all([
     getSiteSettings(),
     getHomePage(),
@@ -53,12 +49,11 @@ export default async function HomePage() {
     getNews(),
     getNotices(),
     getBlogs(),
-    getFaqs(),
   ])
 
   const jsonLd = buildJsonLd({
     site,
-    faqs: faqs.items,
+    faqs: [],
     specialities: specialities.groups.flatMap((g) => g.departments.map((d) => d.name)),
   })
 
@@ -75,10 +70,8 @@ export default async function HomePage() {
       <Guide head={home.guide.head} guide={guide} walkthrough={home.walkthrough} />
       <Facilities copy={home.facilities} facilities={facilities} site={site} />
       <Coop coop={home.coop} />
-      <News head={home.news.head} news={news} notices={notices} />
+      <NewsCards copy={home.news} news={news} notices={notices} />
       <Blogs head={home.blogs.head} blogs={blogs} />
-      <Faq copy={home.faq} faqs={faqs} />
-      <Nursing nursing={home.nursing} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />
       {/* Inside the page so it runs only after these sections have hydrated */}
       <RevealOnScroll />

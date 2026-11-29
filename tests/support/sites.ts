@@ -26,6 +26,7 @@ export const PAGES = [
   '/college-of-nursing',
   '/book-appointment',
   '/contact',
+  '/faq',
 ] as const
 
 export const BREAKPOINTS = [320, 375, 768, 1024, 1280, 1440, 1920] as const

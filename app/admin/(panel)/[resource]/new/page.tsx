@@ -3,7 +3,7 @@ import { notFound } from 'next/navigation'
 
 import { ResourceForm } from '@/components/admin/ResourceForm'
 import { saveItem } from '@/lib/admin/actions'
-import { departmentNames, listItems, toFormValues } from '@/lib/admin/data'
+import { departmentNames, doctorNames, listItems, toFormValues } from '@/lib/admin/data'
 import { getResource } from '@/lib/admin/resources'
 import { requireUser } from '@/lib/auth/dal'
 
@@ -14,7 +14,11 @@ export default async function NewItem({ params }: { params: Promise<{ resource: 
   await requireUser()
   const resource = getResource((await params).resource)
   if (!resource) notFound()
-  const [existing, departments] = await Promise.all([listItems(resource.key), departmentNames()])
+  const [existing, departments, doctors] = await Promise.all([
+    listItems(resource.key),
+    departmentNames(),
+    doctorNames(),
+  ])
   const initial = toFormValues(resource.fields, null)
   // new items go to the end of the list
   initial.order = String(Math.max(0, ...existing.map((item) => Number(item.order) || 0)) + 1)
@@ -34,7 +38,7 @@ export default async function NewItem({ params }: { params: Promise<{ resource: 
           action={saveItem.bind(null, resource.key, null)}
           fields={resource.fields}
           initial={initial}
-          suggestions={{ departments }}
+          suggestions={{ departments, doctors }}
           submitLabel={`Add ${resource.singular.toLowerCase()}`}
         />
       </div>

@@ -324,13 +324,13 @@
         "text": ""
       },
       "emergency": {
-        "tag": "Emergency Medicine Available 24/7",
-        "heading": "Medical help in Kochi when every minute matters.",
-        "body": "Our emergency team is available around the clock in Kochi to assess and manage medical emergencies, supported by ICU facilities, operation theatres and a blood bank on the hospital campus."
+        "tag": "",
+        "heading": "",
+        "body": ""
       },
       "departments": {
-        "eyebrow": "7 Clinical Support Departments",
-        "heading": "Seven teams that support your care",
+        "eyebrow": "Clinical Support Departments",
+        "heading": "Teams that support your treatment and recovery",
         "lead": "",
         "linkLabel": "Find a doctor"
       },
@@ -339,24 +339,7 @@
         "heading": "Support across every stage of treatment",
         "lead": "Clinical support services work alongside the hospital's medical and surgical departments.",
         "note": "At IGCH, these departments support the wider range of healthcare services available at our hospital in Kadavanthra, Kochi.",
-        "steps": [
-          {
-            "title": "Before treatment",
-            "body": "Diagnostic imaging and laboratory investigations help doctors assess a patient's condition."
-          },
-          {
-            "title": "During treatment",
-            "body": "Anaesthesiology supports surgical procedures and patient monitoring."
-          },
-          {
-            "title": "During emergencies",
-            "body": "Emergency Medicine provides immediate medical assessment and care."
-          },
-          {
-            "title": "During recovery",
-            "body": "Physiotherapy and dietetics help patients work towards better mobility, strength and nutritional health."
-          }
-        ]
+        "steps": []
       },
       "doctors": {
         "eyebrow": "Step 3 · Meet your team",
@@ -374,8 +357,8 @@
       "intro": [
         {
           "paragraphs": [
-            "At Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi, clinical support departments work alongside our medical and surgical specialities at different stages of patient care. From emergency medicine and diagnostic imaging to anaesthesia, physiotherapy and nutritional support, these services help doctors assess conditions, plan treatment and support recovery.",
-            "Explore our seven clinical support departments to learn about the services available at IGCH."
+            "At Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi, clinical support departments work alongside our medical and surgical specialities at different stages of patient care. From EECP to physiotherapy and nutritional support, these services help doctors plan treatment and support recovery.",
+            "Explore our clinical support departments to learn about the services available at IGCH."
           ]
         }
       ],
@@ -387,12 +370,10 @@
           ],
           "cards": [
             {
-              "title": "Emergency care",
-              "paragraphs": ["For sudden illnesses, injuries and medical emergencies."]
-            },
-            {
-              "title": "Diagnostic imaging",
-              "paragraphs": ["For X-rays, ultrasound, CT scans and other available investigations."]
+              "title": "EECP",
+              "paragraphs": [
+                "A non-invasive treatment for selected patients with certain heart conditions, assessed by a cardiologist."
+              ]
             },
             {
               "title": "Physiotherapy",

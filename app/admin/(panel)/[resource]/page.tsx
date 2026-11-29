@@ -16,7 +16,13 @@ export const instant = false
 
 type Props = {
   params: Promise<{ resource: string }>
-  searchParams: Promise<{ saved?: string; deleted?: string; page?: string; q?: string }>
+  searchParams: Promise<{
+    saved?: string
+    deleted?: string
+    page?: string
+    q?: string
+    view?: string
+  }>
 }
 
 export async function generateMetadata({ params }: Pick<Props, 'params'>) {
@@ -38,15 +44,19 @@ export default async function ResourceList({ params, searchParams }: Props) {
   if (!resource) notFound()
 
   const query = (search.q ?? '').trim().slice(0, 100)
+  // list tabs (e.g. Current / Archived tenders); the first is the default
+  const view = resource.views?.find((v) => v.key === search.view) ?? resource.views?.[0]
   const { items, total, page, pages } = await listPage(resource.key, {
     page: Number(search.page) || 1,
     query,
     titleField: resource.titleField,
     sort: resource.sort,
+    where: view?.filter(),
   })
   const titleLabel = resource.fields.find((f) => f.name === resource.titleField)?.label ?? 'Title'
   const pageHref = (n: number) => {
     const qs = new URLSearchParams({
+      ...(view && view !== resource.views?.[0] && { view: view.key }),
       ...(query && { q: query }),
       ...(n > 1 && { page: String(n) }),
     })
@@ -75,8 +85,27 @@ export default async function ResourceList({ params, searchParams }: Props) {
         </p>
       )}
 
+      {resource.views && view && (
+        <nav className="admin-tabs" aria-label="Lists">
+          {resource.views.map((v, i) => (
+            <Link
+              key={v.key}
+              href={i === 0 ? `/admin/${resource.key}` : `/admin/${resource.key}?view=${v.key}`}
+              className={clsx('admin-tab', v === view && 'is-active')}
+              aria-current={v === view ? 'page' : undefined}
+            >
+              {v.label}
+            </Link>
+          ))}
+        </nav>
+      )}
+      {view?.help && <p className="admin-lead">{view.help}</p>}
+
       <div className="admin-card admin-table-card">
         <form className="admin-toolbar" role="search" action={`/admin/${resource.key}`}>
+          {view && view !== resource.views?.[0] && (
+            <input type="hidden" name="view" value={view.key} />
+          )}
           <label className="admin-search">
             <AdminIcon name="search" />
             <span className="visually-hidden">Search {resource.label.toLowerCase()}</span>

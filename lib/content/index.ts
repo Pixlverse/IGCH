@@ -235,6 +235,14 @@ export async function getNews() {
   })
 }
 
+/** YYYY-MM-DD in Kochi for a stored date. */
+const kochiDay = (iso: string) =>
+  new Date(iso).toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' })
+/** A tender has closed once its closing day is before today (in Kochi). */
+const isClosed = (closeIso: string) =>
+  Boolean(closeIso) &&
+  kochiDay(closeIso) < new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' })
+
 /** Notice board copy with announcements and tenders from the notices collection. */
 export async function getNotices() {
   const [copy, rows] = await Promise.all([loadCopy('notices'), loadCollection('notices')])
@@ -263,11 +271,18 @@ export async function getNotices() {
       ...copy.tenders,
       items: rows
         .filter((row) => row.kind === 'tender')
+        // closed tenders leave the site (the page also re-checks in the browser)
+        .filter((row) => !isClosed(asText(row.closeDate)))
         .map((row) => {
-          const base = item(row)
+          // the date box and "Closes" show the closing date when there is one
+          const close = asText(row.closeDate)
+          const base = item(close ? { ...row, date: close } : row)
+          const open = asText(row.openDate)
           return {
             ...base,
             lastDate: base.date ? fill(copy.tenders.lastDateLabel, { date: base.date }) : '',
+            openDate: open ? fill(copy.tenders.openDateLabel, { date: formatDate(open) }) : '',
+            closesOn: close ? kochiDay(close) : '',
           }
         }),
     },

@@ -1,5 +1,6 @@
 import clsx from 'clsx'
 
+import { AccreditationLogos } from '@/components/ui/AccreditationBadge'
 import { Button } from '@/components/ui/Button'
 import { ContentImage } from '@/components/ui/ContentImage'
 import { Initials } from '@/components/ui/Initials'
@@ -124,11 +125,21 @@ export function Achievements({ achievements }: { achievements: AboutPage['achiev
       <SectionHead head={achievements.head} />
       <div className="feats" data-reveal="">
         <div className="feat feat--lime">
-          <span className="tag tag--white">{accreditation.tag}</span>
+          <span className="feat__top">
+            <span className="tag tag--white">{accreditation.tag}</span>
+            <span className="feat__logos">
+              <AccreditationLogos label={accreditation.title} height={54} className="feat__logo" />
+            </span>
+          </span>
           <h3>{accreditation.title}</h3>
         </div>
         <div className="feat feat--white">
-          <span className="tag">{empanelment.tag}</span>
+          <span className="feat__top">
+            <span className="tag">{empanelment.tag}</span>
+            <span className="feat__logos">
+              <AccreditationLogos label={empanelment.title} height={54} className="feat__logo" />
+            </span>
+          </span>
           <h3>{empanelment.title}</h3>
         </div>
         <div className="feat feat--story">

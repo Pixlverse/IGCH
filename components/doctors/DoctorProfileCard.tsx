@@ -108,13 +108,18 @@ export function DoctorProfileCard({
               {labels.profile}
             </Button>
           )}
-          {blogCount > 0 && labels.blogs && (
+          {(blogCount > 0 || doctor.blogUrl) && labels.blogs && (
             <Button
-              href={`/wellness-library?doctor=${encodeURIComponent(doctor.name)}`}
+              href={
+                blogCount > 0
+                  ? `/wellness-library?doctor=${encodeURIComponent(doctor.name)}`
+                  : doctor.blogUrl
+              }
               variant="light"
               aria-label={`${labels.blogs}: ${doctor.name}`}
             >
-              {labels.blogs} ({blogCount})
+              {labels.blogs}
+              {blogCount > 0 && ` (${blogCount})`}
             </Button>
           )}
         </div>

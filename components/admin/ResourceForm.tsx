@@ -29,7 +29,7 @@ export function ResourceForm({
   action: Action
   fields: Field[]
   initial: FormValues
-  suggestions?: Partial<Record<'departments', string[]>>
+  suggestions?: Partial<Record<'departments' | 'doctors', string[]>>
   submitLabel: string
 }) {
   const [state, formAction] = useActionState(action, {})

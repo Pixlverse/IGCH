@@ -62,10 +62,17 @@
 
 .footer__links {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(0, 1.25fr);
   gap: 32px;
   padding: 44px 0;
 }
+/* College of Nursing box beside the link columns */
+.footer__cta-box { display: flex; flex-direction: column; gap: 8px; align-self: start; padding: 22px 22px 20px; border-radius: var(--radius-lg, 22px); background: var(--deep-card); transition: background .2s, transform .2s; }
+.footer__cta-box:hover { background: rgba(0,0,0,.3); transform: translateY(-2px); }
+.footer__cta-box small { font-size: 11.5px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; color: var(--accent); }
+.footer__cta-box strong { font-size: 19px; font-weight: 800; letter-spacing: -0.01em; color: var(--white); }
+.footer__cta-box > span { font-size: 14px; line-height: 1.5; color: rgba(255,255,255,.85); }
+.footer__cta-box .footer__cta-link { margin-top: 4px; font-weight: 700; color: var(--accent); }
 .footer__col h3 { color: var(--white); }
 .footer ul li { margin-bottom: 10px; }
 .footer ul a { font-size: 14.5px; color: rgba(255,255,255,.88); transition: color .2s; }
@@ -107,6 +114,7 @@
 @media (max-width: 960px) {
   .footer { padding: 48px 36px 0; }
   .footer__links { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .footer__cta-box { grid-column: 1 / -1; }
 }
 @media (max-width: 640px) {
   .footer { padding: 40px 24px 0; margin-top: 56px; }
@@ -120,3 +128,9 @@
 .footer__ambulance span { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); }
 .footer__ambulance strong { font-size: 16px; color: var(--white); }
 .footer__ambulance:hover { background: rgba(0,0,0,.32); }
+
+.footer__nabh { display: inline-flex; align-items: center; gap: 10px; margin-top: 16px; padding: 6px 14px 6px 8px; border-radius: 12px; background: var(--white); font-size: 13px; font-weight: 700; color: var(--ink); }
+.footer__nabh img { width: auto; height: 34px; }
+
+.footer__accreds { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+.footer__accreds .footer__nabh { margin: 0; }

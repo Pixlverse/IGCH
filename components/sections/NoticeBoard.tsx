@@ -6,6 +6,8 @@ import { Icon } from '@/components/icons/Icon'
 import { SmartLink } from '@/components/ui/SmartLink'
 import type { Notices } from '@/lib/content/schemas'
 
+import { useOpenTenders } from './useOpenTenders'
+
 /**
  * Announcements / Tenders tabs. Mirrors the original script: roving tabindex,
  * sliding pill via data-active, and the "View all" link follows the tab.
@@ -16,6 +18,7 @@ export function NoticeBoard({ notices }: { notices: Notices }) {
     { id: 'ann', icon: 'megaphone' as const, ...notices.announcements },
     { id: 'ten', icon: 'file' as const, ...notices.tenders },
   ]
+  const tenders = useOpenTenders(notices.tenders.items)
   const [active, setActive] = useState(0)
   const [touched, setTouched] = useState(false)
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([])
@@ -93,7 +96,7 @@ export function NoticeBoard({ notices }: { notices: Notices }) {
         hidden={active !== 1}
       >
         <ul>
-          {notices.tenders.items.map((item, i) => (
+          {tenders.map((item, i) => (
             <li key={i}>
               <SmartLink href={item.href}>
                 <span className="board__date board__date--tender">
@@ -103,7 +106,8 @@ export function NoticeBoard({ notices }: { notices: Notices }) {
                 <span className="board__text">
                   <strong>{item.title}</strong>
                   <small>
-                    {item.status && <span className="status">{item.status}</span>} {item.lastDate}
+                    {item.status && <span className="status">{item.status}</span>}{' '}
+                    {[item.openDate, item.lastDate].filter(Boolean).join(' · ')}
                   </small>
                 </span>
                 <Icon name="arrow" />

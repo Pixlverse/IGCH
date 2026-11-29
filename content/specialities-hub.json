@@ -1,7 +1,7 @@
 {
   "seo": {
     "title": "Departments and specialities at Indira Gandhi Co-operative Hospital, Kochi",
-    "description": "Find the right specialist in three steps. 31 departments under one roof at our multi-speciality hospital at Kadavanthra, from heart and cancer care to children's health and emergency medicine."
+    "description": "Find the right specialist in three steps. {{departments}} departments under one roof at our multi-speciality hospital at Kadavanthra, from heart and cancer care to children's health and emergency medicine."
   },
   "hero": {
     "crumbs": [
@@ -19,7 +19,7 @@
       "accent": "specialities",
       "after": " at Indira Gandhi Co-operative Hospital, Kochi"
     },
-    "lead": "Find the right specialist in three steps. 31 departments under one roof at our multi-speciality hospital at Kadavanthra. From heart and cancer care to children's health and emergency medicine.",
+    "lead": "Find the right specialist in three steps. {{departments}} departments under one roof at our multi-speciality hospital at Kadavanthra. From heart and cancer care to children's health and emergency medicine.",
     "search": {
       "label": "What do you need help with?",
       "placeholder": "A condition, treatment or doctor's name",
@@ -45,7 +45,7 @@
       },
       {
         "label": "Emergency Care",
-        "href": "/specialities/clinical-support"
+        "href": "/facilities#emergency"
       },
       {
         "label": "Psychiatry",
@@ -74,7 +74,7 @@
   "groups": {
     "head": {
       "eyebrow": "Step 1 · Choose a group",
-      "heading": "31 departments across three groups.",
+      "heading": "{{departments}} departments across three groups.",
       "wide": false,
       "link": {
         "label": "",

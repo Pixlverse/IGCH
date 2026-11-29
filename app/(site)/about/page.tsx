@@ -6,6 +6,7 @@ import {
   Story,
 } from '@/components/about/AboutSections'
 import { RevealOnScroll } from '@/components/motion/RevealOnScroll'
+import { AccreditationBadge } from '@/components/ui/AccreditationBadge'
 import { HeroPhoto } from '@/components/page/HeroPhoto'
 import { InfoSections } from '@/components/page/InfoSections'
 import { PageHero } from '@/components/page/PageHero'
@@ -41,7 +42,7 @@ export default async function AboutPage() {
               {site.accreditations.length > 0 && (
                 <div className="page-hero__badges">
                   {site.accreditations.map((label) => (
-                    <span key={label}>{label}</span>
+                    <AccreditationBadge key={label} label={label} />
                   ))}
                 </div>
               )}
