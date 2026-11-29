@@ -3,6 +3,7 @@ import Link from 'next/link'
 import type { SiteSettings } from '@/lib/content/schemas'
 
 import { ContentImage } from './ContentImage'
+import { LinkPending } from './LinkPending'
 
 /** Header logo lockup: logo tile, hospital name and location line. */
 export function Brand({ site }: { site: SiteSettings }) {
@@ -16,6 +17,7 @@ export function Brand({ site }: { site: SiteSettings }) {
         <br />
         <span className="brand__loc">{site.locationLine}</span>
       </span>
+      <LinkPending />
     </Link>
   )
 }

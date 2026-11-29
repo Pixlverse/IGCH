@@ -133,20 +133,20 @@
       },
       {
         "tag": {
-          "label": "Paediatric Oncology",
+          "label": "Onco Surgery",
           "tone": "yellow"
         },
         "image": {
-          "src": "/images/paediatric-oncology.jpg",
-          "alt": "Child receiving cancer care",
-          "width": 1000,
-          "height": 563
+          "src": "/images/news-ctvs.jpg",
+          "alt": "Surgical team operating in the theatre",
+          "width": 800,
+          "height": 521
         },
-        "title": "Cancer care for children",
-        "body": "Specialist treatment for childhood cancers, with families supported at every step.",
+        "title": "Onco Surgery",
+        "body": "Surgery for cancer, planned by the type, location and stage of the disease and coordinated with medical oncology.",
         "link": {
-          "label": "Learn more",
-          "href": "/specialities/super-specialities"
+          "label": "Meet the onco surgery team",
+          "href": "/doctors?speciality=Surgical%20Oncology"
         }
       }
     ]
@@ -184,7 +184,7 @@
       {
         "question": "Do you treat children with cancer?",
         "answer": [
-          "Yes - through our Paediatric Oncology centre of excellence. [Details to confirm.]"
+          "Yes - our Paediatric Oncology department treats childhood cancers. [Details to confirm.]"
         ],
         "open": false
       }

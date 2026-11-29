@@ -81,29 +81,24 @@
 .footer__bottom {
   display: flex;
   justify-content: space-between;
-  align-items: flex-end;
+  align-items: center;
   flex-wrap: wrap;
-  gap: 16px 32px;
+  gap: 14px 32px;
   border-top: 1px solid rgba(255,255,255,.1);
-  padding: 28px 0 28px;
+  padding: 22px 0 24px;
+  font-size: 13.5px;
+  color: rgba(255,255,255,.85);
 }
-.footer__wordmark {
-  font-size: clamp(56px, 7vw, 104px);
-  font-weight: 800;
-  line-height: .78;
-  letter-spacing: -0.05em;
-  color: #1c3530;
-  user-select: none;
-}
-.footer__wordmark::before { content: attr(data-wordmark); }
+.footer__copy { margin: 0; }
 .footer__meta {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
   gap: 12px 28px;
-  font-size: 13.5px;
-  color: rgba(255,255,255,.88);
 }
+/* "Developed by" + Pixlverse logo (white artwork on the deep green) */
+.footer__credit { display: inline-flex; align-items: center; gap: 10px; margin: 0; }
+.footer__credit img { width: auto; height: 24px; }
 .footer__social { display: flex; gap: 20px; }
 .footer__social a { color: rgba(255,255,255,.85); transition: color .2s; }
 .footer__social a:hover { color: var(--accent); }
@@ -134,3 +129,5 @@
 
 .footer__accreds { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
 .footer__accreds .footer__nabh { margin: 0; }
+.footer__credit a { display: inline-flex; border-radius: 6px; transition: opacity .2s; }
+.footer__credit a:hover { opacity: .8; }

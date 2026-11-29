@@ -482,6 +482,7 @@ export function BookingForm({
             </button>
           ) : (
             <button key="submit" type="submit" className="btn btn--primary" disabled={isSubmitting}>
+              {isSubmitting && <span className="btn-spinner" aria-hidden="true" />}
               {isSubmitting ? t('sending') : t('submit')}
             </button>
           )}

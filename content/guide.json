@@ -7,7 +7,7 @@
       "height": 1536
     },
     "title": "Everything you'd ask at the front desk, in one place.",
-    "body": "Seven short guides - from reaching us to what happens after your consultation."
+    "body": "Five short guides - from reaching us to what you'll find on campus."
   },
   "cards": [
     {
@@ -40,21 +40,6 @@
       "href": "#"
     },
     {
-      "icon": "route",
-      "tone": "mint",
-      "title": "Approximate visit process",
-      "body": "A typical visit, step by step.",
-      "href": "/book-appointment",
-      "steps": ["Register", "Consult", "Tests", "Follow-up"]
-    },
-    {
-      "icon": "clipboard",
-      "tone": "rose",
-      "title": "After consultation",
-      "body": "Medicines, follow-up dates, diet advice and when to call us.",
-      "href": "#"
-    },
-    {
       "icon": "plus",
       "tone": "grey",
       "title": "Other facilities",
@@ -62,5 +47,8 @@
       "href": "/facilities"
     }
   ],
-  "cta": { "label": "Plan your visit: directions, timings & contacts", "href": "/contact" }
+  "cta": {
+    "label": "Plan your visit: directions, timings & contacts",
+    "href": "/contact"
+  }
 }

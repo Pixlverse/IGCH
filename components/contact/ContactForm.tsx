@@ -168,7 +168,8 @@ export function ContactForm({ copy }: { copy: Pick<ContactPage, 'form' | 'succes
       )}
       <div className="field--wide">
         <button type="submit" className="btn btn--primary" disabled={isSubmitting}>
-          {isSubmitting ? t('sending') : t('submit')}
+          {isSubmitting && <span className="btn-spinner" aria-hidden="true" />}
+              {isSubmitting ? t('sending') : t('submit')}
         </button>
       </div>
     </form>

@@ -141,7 +141,7 @@ export function SettingsForm({ initial }: { initial: Values }) {
         {f('shortAddress', 'Short address', 'Shown in the announcement bar.')}
         {f('postalCode', 'PIN code')}
         {f('unitLine', 'Society line', 'Shown in the footer.')}
-        {f('accreditations', 'Accreditations', 'One per line, e.g. NABH Accredited.', true)}
+        {f('accreditations', 'Accreditations', 'One per line, e.g. NABH.', true)}
       </fieldset>
       <fieldset className="admin-group">
         <legend>Careers</legend>

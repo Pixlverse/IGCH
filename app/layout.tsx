@@ -33,6 +33,7 @@ import '@/styles/25-facilities.css'
 import '@/styles/26-careers.css'
 import '@/styles/27-doctors.css'
 import '@/styles/28-booking-contact.css'
+import '@/styles/30-loaders.css'
 import '@/styles/90-responsive.css'
 import '@/styles/99-performance.css'
 

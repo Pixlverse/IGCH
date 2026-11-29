@@ -1,0 +1,27 @@
+/* ---------- Loaders: page changes, streaming pages, form submits ---------- */
+
+/* the ECG trace draws itself on a loop */
+.heartbeat { width: 44px; height: 16px; fill: none; stroke: currentColor; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+.heartbeat path { stroke-dasharray: 170; stroke-dashoffset: 170; animation: heartbeat-draw 1.3s cubic-bezier(.4,0,.2,1) infinite; }
+@keyframes heartbeat-draw { 0% { stroke-dashoffset: 170; } 60% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -170; } }
+
+/* 1. route change: thin bar after 150ms, heartbeat pill after 700ms */
+.route-progress { position: fixed; inset: 0 0 auto; z-index: 200; pointer-events: none; }
+.route-progress__bar { position: absolute; top: 0; left: 0; height: 3px; width: 0; border-radius: 0 3px 3px 0; background: linear-gradient(90deg, var(--accent), var(--green)); box-shadow: 0 0 10px rgba(var(--accent-rgb), .7); opacity: 0; }
+.route-progress__pill { position: absolute; top: 18px; left: 50%; display: inline-flex; align-items: center; gap: 10px; padding: 9px 18px 9px 14px; border-radius: 999px; background: var(--deep); color: var(--white); font-size: 14px; font-weight: 700; box-shadow: 0 16px 36px -18px rgba(6,40,32,.6); opacity: 0; transform: translate(-50%, -12px); }
+.route-progress__pill .heartbeat { color: var(--accent); }
+:root:has(.link-pending[data-pending]) { cursor: progress; }
+:root:has(.link-pending[data-pending]) .route-progress__bar { animation: route-bar 8s cubic-bezier(.1,.7,.2,1) .15s forwards; }
+:root:has(.link-pending[data-pending]) .route-progress__pill { animation: route-pill .3s ease .7s forwards; }
+@keyframes route-bar { 0% { opacity: 1; width: 0; } 20% { width: 45%; } 100% { opacity: 1; width: 92%; } }
+@keyframes route-pill { to { opacity: 1; transform: translate(-50%, 0); } }
+
+/* 2. submit buttons while sending */
+.btn-spinner { display: inline-block; width: 16px; height: 16px; margin-right: 4px; border: 2.5px solid currentColor; border-right-color: transparent; border-radius: 50%; vertical-align: -3px; animation: btn-spin .7s linear infinite; }
+@keyframes btn-spin { to { transform: rotate(360deg); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .heartbeat path { animation: none; stroke-dashoffset: 0; }
+  :root:has(.link-pending[data-pending]) .route-progress__bar { animation: none; opacity: 1; width: 70%; }
+  :root:has(.link-pending[data-pending]) .route-progress__pill { animation: none; opacity: 1; transform: translate(-50%, 0); }
+}

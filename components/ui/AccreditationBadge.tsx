@@ -12,7 +12,7 @@ export function logosFor(label: string) {
   return LOGOS.filter((logo) => new RegExp(`\\b${logo.key}\\b`, 'i').test(label))
 }
 
-/** The marks named in `label`, each at the given height. */
+/** The marks named in `label`, each at the given height. Decorative: always shown beside the label text. */
 export function AccreditationLogos({
   label,
   height = 22,
@@ -26,7 +26,7 @@ export function AccreditationLogos({
     <NextImage
       key={logo.key}
       src={logo.src}
-      alt={logo.alt}
+      alt=""
       width={Math.round((logo.width / logo.height) * height)}
       height={height}
       className={className}

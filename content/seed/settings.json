@@ -59,7 +59,7 @@
   ],
   "languageGroupLabel": "Language",
   "menuLabel": "Open menu",
-  "accreditations": ["NABH Accredited", "CGHS Empanelled", "ECHS Empanelled"],
+  "accreditations": ["NABH", "CGHS Empanelled", "ECHS Empanelled"],
   "social": [
     {
       "label": "Facebook",
@@ -74,7 +74,7 @@
       "href": "#"
     }
   ],
-  "copyright": "© 2026 Indira Gandhi Co-operative Hospital",
+  "copyright": "© 2026 Indira Gandhi Co-operative Hospital. All rights reserved.",
   "seo": {
     "siteUrl": "https://igchkochi.com",
     "defaultTitle": "Indira Gandhi Co-operative Hospital · Kadavanthra, Kochi",

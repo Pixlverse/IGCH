@@ -1,3 +1,4 @@
+import NextImage from 'next/image'
 import { AccreditationLogos, logosFor } from '@/components/ui/AccreditationBadge'
 import { Button } from '@/components/ui/Button'
 import { ContentImage } from '@/components/ui/ContentImage'
@@ -93,10 +94,8 @@ export function Footer({ site, nav }: { site: SiteSettings; nav: Navigation }) {
       )}
 
       <div className="footer__bottom">
-        {/* Decorative wordmark, drawn via CSS content so it is not page text */}
-        {site.shortName && <div className="footer__wordmark" data-wordmark={site.shortName} />}
+        <p className="footer__copy">{site.copyright}</p>
         <div className="footer__meta">
-          <span>{site.copyright}</span>
           {site.social.some((link) => link.href !== '#') && (
             <div className="footer__social">
               {site.social
@@ -108,6 +107,12 @@ export function Footer({ site, nav }: { site: SiteSettings; nav: Navigation }) {
                 ))}
             </div>
           )}
+          <p className="footer__credit">
+            <span>Developed by</span>
+            <a href="https://pixlverse.in" target="_blank" rel="noopener noreferrer">
+              <NextImage src="/images/pixlverse-logo.png" alt="Pixlverse" width={95} height={24} />
+            </a>
+          </p>
         </div>
       </div>
     </footer>

@@ -1,6 +1,8 @@
 import Link from 'next/link'
 import type { ComponentPropsWithoutRef } from 'react'
 
+import { LinkPending } from './LinkPending'
+
 type SmartLinkProps = Omit<ComponentPropsWithoutRef<'a'>, 'href'> & { href: string }
 
 /** `#` or empty: content that has no page to link to yet. */
@@ -23,7 +25,15 @@ export function SmartLink({ href, ...rest }: SmartLinkProps) {
       </span>
     )
   }
-  if (isInternal(href)) return <Link href={href} {...rest} />
+  if (isInternal(href)) {
+    const { children, ...linkProps } = rest
+    return (
+      <Link href={href} {...linkProps}>
+        {children}
+        {!href.startsWith('#') && <LinkPending />}
+      </Link>
+    )
+  }
   const external = /^https?:\/\//.test(href)
   return (
     <a

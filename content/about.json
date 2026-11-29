@@ -123,8 +123,8 @@
       },
       {
         "year": "[Year]",
-        "title": "Accreditation",
-        "body": "NABH accreditation [add level] and CGHS and ECHS empanelment bring recognised quality standards."
+        "title": "Quality standards",
+        "body": "NABH, along with CGHS and ECHS empanelment, reflects recognised quality standards."
       },
       {
         "year": "2026",
@@ -223,7 +223,7 @@
   },
   "achievements": {
     "head": {
-      "eyebrow": "Achievements & accreditations",
+      "eyebrow": "Achievements & recognition",
       "heading": "Institutional Recognition",
       "wide": false,
       "link": {
@@ -233,8 +233,8 @@
       "lead": "Donations eligible for tax deduction under Section 80G of the Income Tax Act."
     },
     "accreditation": {
-      "tag": "Accreditation",
-      "title": "NABH Accredited [level to be confirmed]"
+      "tag": "Quality",
+      "title": "NABH"
     },
     "empanelment": {
       "tag": "Empanelment",

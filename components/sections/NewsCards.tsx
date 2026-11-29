@@ -3,7 +3,7 @@
 import { Icon } from '@/components/icons/Icon'
 import { ContentImage } from '@/components/ui/ContentImage'
 import { SectionHead } from '@/components/ui/SectionHead'
-import { SmartLink } from '@/components/ui/SmartLink'
+import { isPlaceholder, SmartLink } from '@/components/ui/SmartLink'
 import type { HomePage, News, Notices } from '@/lib/content/schemas'
 
 import { useOpenTenders } from './useOpenTenders'
@@ -27,39 +27,45 @@ export function NewsCards({ copy, news, notices }: Props) {
   return (
     <section className="section" id="news">
       <SectionHead head={copy.head} />
-      <div className="news-cards" data-reveal="">
+      <div className="home-news" data-reveal="">
         {/* 1. the lead story, photo-led */}
-        <SmartLink href={lead.href || '/news'} className="news-card news-card--news">
+        <SmartLink
+          href={isPlaceholder(lead.href) ? '/news' : lead.href}
+          className="home-news-card home-news-card--news"
+        >
           {lead.image && (
-            <span className="news-card__media">
+            <span className="home-news-card__media">
               <ContentImage image={lead.image} sizes="(max-width: 960px) 100vw, 40vw" />
-              {lead.badge && <span className="news-card__badge">{lead.badge}</span>}
+              {lead.badge && <span className="home-news-card__badge">{lead.badge}</span>}
             </span>
           )}
-          <span className="news-card__body">
-            <span className="news-card__eyebrow">
+          <span className="home-news-card__body">
+            <span className="home-news-card__eyebrow">
               <Icon name="megaphone" /> {cards.news.title}
             </span>
-            <strong className="news-card__headline">{lead.title}</strong>
-            {lead.meta && <small className="news-card__meta">{lead.meta}</small>}
-            <span className="news-card__cta">
+            <strong className="home-news-card__headline">{lead.title}</strong>
+            {lead.meta && <small className="home-news-card__meta">{lead.meta}</small>}
+            <span className="home-news-card__cta">
               {cards.news.cta} <Icon name="arrow" />
             </span>
           </span>
         </SmartLink>
 
         {/* 2. announcements: the latest few with their dates */}
-        <SmartLink href="/news#announcements" className="news-card news-card--announcements">
-          <span className="news-card__head">
-            <span className="news-card__eyebrow">
+        <SmartLink
+          href="/news#announcements"
+          className="home-news-card home-news-card--announcements"
+        >
+          <span className="home-news-card__head">
+            <span className="home-news-card__eyebrow">
               <Icon name="doc" /> {cards.announcements.title}
             </span>
-            <span className="news-card__count">{announcements.length}</span>
+            <span className="home-news-card__count">{announcements.length}</span>
           </span>
-          <ul className="news-card__list">
+          <ul className="home-news-card__list">
             {announcements.slice(0, PREVIEW).map((item, i) => (
               <li key={`${item.title}-${i}`}>
-                <span className="news-card__date">
+                <span className="home-news-card__date">
                   <b>{date(item).day}</b>
                   {date(item).month}
                 </span>
@@ -67,27 +73,27 @@ export function NewsCards({ copy, news, notices }: Props) {
               </li>
             ))}
           </ul>
-          <span className="news-card__cta">
+          <span className="home-news-card__cta">
             {cards.announcements.cta} <Icon name="arrow" />
           </span>
         </SmartLink>
 
         {/* 3. tenders open today, with closing dates */}
-        <SmartLink href="/news#tenders" className="news-card news-card--tenders">
-          <span className="news-card__head">
-            <span className="news-card__eyebrow">
+        <SmartLink href="/news#tenders" className="home-news-card home-news-card--tenders">
+          <span className="home-news-card__head">
+            <span className="home-news-card__eyebrow">
               <Icon name="file" /> {cards.tenders.title}
             </span>
-            <span className="news-card__count">
+            <span className="home-news-card__count">
               {tenders.length}
               <small>{cards.tenders.latestLabel}</small>
             </span>
           </span>
           {tenders.length > 0 ? (
-            <ul className="news-card__list">
+            <ul className="home-news-card__list">
               {tenders.slice(0, PREVIEW).map((item, i) => (
                 <li key={`${item.title}-${i}`}>
-                  <span className="news-card__date">
+                  <span className="home-news-card__date">
                     <b>{date(item).day}</b>
                     {date(item).month}
                   </span>
@@ -99,9 +105,9 @@ export function NewsCards({ copy, news, notices }: Props) {
               ))}
             </ul>
           ) : (
-            <p className="news-card__empty">{cards.tenders.empty}</p>
+            <p className="home-news-card__empty">{cards.tenders.empty}</p>
           )}
-          <span className="news-card__cta">
+          <span className="home-news-card__cta">
             {cards.tenders.cta} <Icon name="arrow" />
           </span>
         </SmartLink>

@@ -117,11 +117,15 @@ for (const [site, url] of Object.entries(SITES)) {
       await open(page, url)
       if (site === 'next') {
         // the rebuild's home shows three compact boxes instead of the tabbed board
-        const cards = page.locator('#news .news-card')
+        const cards = page.locator('#news .home-news-card')
         await expect(cards).toHaveCount(3)
-        await expect(page.locator('.news-card--announcements .news-card__count')).toHaveText('3')
-        await expect(page.locator('.news-card--tenders .news-card__count')).toHaveText(/^2/)
-        await page.locator('.news-card--tenders').click()
+        await expect(
+          page.locator('.home-news-card--announcements .home-news-card__count'),
+        ).toHaveText('3')
+        await expect(page.locator('.home-news-card--tenders .home-news-card__count')).toHaveText(
+          /^2/,
+        )
+        await page.locator('.home-news-card--tenders').click()
         await expect(page).toHaveURL(/\/news#tenders$/)
         return
       }
@@ -221,7 +225,7 @@ test.describe('next-only', () => {
     await page.goto(SITES.next)
     const hidden = await page.locator('[data-reveal][style*="opacity"]').count()
     expect(hidden).toBe(0)
-    await expect(page.locator('#news .news-card').first()).toBeVisible()
+    await expect(page.locator('#news .home-news-card').first()).toBeVisible()
     await context.close()
   })
 
