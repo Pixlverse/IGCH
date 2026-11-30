@@ -90,19 +90,54 @@
     "heading": "",
     "items": [
       {
-        "question": "Planning a visit from out of town?",
-        "answer": ["[Guidance to be confirmed.]"],
-        "open": true
+        "question": "How to book an appointment at IGCH Kochi, the co-operative hospital in Kochi?",
+        "open": true,
+        "answer": [
+          "To book an appointment at this co-operative hospital in Kochi, use the [Book Appointment](/book-appointment) button on the IGCH site or call the hospital.",
+          "Keep these ready:\n- Patient name and age\n- Department you need, for example, cardiology, oncology, nephrology, and general medicine\n- Old reports, prescriptions, and discharge summaries",
+          "Indira Gandhi Co-operative Hospital, Kochi, is at Gandhinagar Road, opposite Rajiv Gandhi Indoor Stadium, Kadavanthra, Kochi 682020.",
+          "Phone for appointments and general help: [+91-484-294-1600](tel:+914842941600).",
+          "For a first visit, reach 30 minutes early for registration. For tests or a procedure, the appointment desk will tell you if you need to come fasting."
+        ]
       },
       {
-        "question": "How is cancer treatment planned?",
-        "answer": ["[Guidance to be confirmed.]"],
-        "open": false
+        "question": "Who is the cancer specialist in IGCH Kochi?",
+        "open": false,
+        "answer": [
+          "Cancer care at Indira Gandhi Cooperative hospital is led by Dr V.P. Gangadharan, Medical Oncology, MBBS, MD (Radiotherapy), MD (Internal Medicine), DM (Medical Oncology). Medical and surgical oncology, diagnosis, chemotherapy and surgery are coordinated by one team.",
+          "Cancer surgery is done by Dr Jojo V. Joseph, Surgical Oncology, MBBS, MS (General Surgery), MCh (Surgical Oncology). The onco surgery team removes tumours with operations planned by the type, location, and stage of the cancer, working with medical oncology at every step.",
+          "If you have a new lump, abnormal scan, biopsy report, or a cancer diagnosis, book Oncology. Carry biopsy reports, scans, and blood reports."
+        ]
       },
       {
-        "question": "Is dialysis available with cashless treatment?",
-        "answer": ["[Guidance to be confirmed.]"],
-        "open": false
+        "question": "What advanced heart treatments are available at IGCH Kochi?",
+        "open": false,
+        "answer": [
+          "The Cardiology Department at Indira Gandhi Co-operative Hospital, Kochi, provides evaluation and treatment for various heart conditions, including coronary artery disease and heart rhythm disorders.",
+          "Available cardiac services include:\n- Coronary angioplasty and stenting.\n- Primary angioplasty for eligible emergency heart attack patients.\n- Pacemaker and ICD implantation.\n- Cardiac resynchronisation therapy (CRT).\n- ASD and VSD device closure.\n- Heart failure management.\n- Preventive cardiology and cardiac diagnostics.",
+          "The department also provides 24/7 emergency cardiac care.",
+          "IGCH has also successfully performed a leadless pacemaker implantation, offering an alternative to conventional pacemaker systems for selected patients.",
+          "For consultation, patients can book an appointment with the Cardiology Department. For suspected heart attack symptoms, seek emergency medical attention immediately."
+        ]
+      },
+      {
+        "question": "What minimally invasive treatments are available at IGCH Kochi?",
+        "open": false,
+        "answer": [
+          "Indira Gandhi Cooperative Hospital, Kadavanthra, Kochi, offers several minimally invasive treatment options across its speciality departments. These procedures use smaller incisions or catheter-based techniques, helping reduce the need for conventional open surgery in suitable cases.",
+          "Available procedures include:\n- Leadless pacemaker implantation: A small pacemaker is placed directly inside the heart through a vein in the leg, without conventional pacemaker wires.\n- Coronary angioplasty: A procedure to open narrowed or blocked heart arteries and improve blood flow.\n- Endovascular procedures: Minimally invasive treatments for certain conditions affecting blood vessels.\n- Varicose vein treatments: Options such as laser, radiofrequency, microwave and glue ablation to treat affected veins.",
+          "The right treatment depends on your condition, medical history and specialist's assessment. Consult the relevant department at IGCH to understand which treatment option is suitable for you."
+        ]
+      },
+      {
+        "question": "Does IGCH Kochi provide 24-hour emergency medical services?",
+        "open": false,
+        "answer": [
+          "Yes. Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi, provides round-the-clock emergency medical services for patients requiring urgent medical attention.",
+          "The hospital has emergency care facilities supported by medical specialists and critical care services. Ambulance assistance is also available 24 hours a day.",
+          "For emergency assistance, contact:\n- Emergency: [0484 294 1600](tel:+914842941600)\n- 24-hour Ambulance: [+91 94977 11000](tel:+919497711000)\n- National Emergency Number: [112](tel:112)",
+          "If you experience symptoms such as chest pain, severe breathlessness, signs of stroke or serious injury, seek immediate medical attention. Do not delay emergency care."
+        ]
       }
     ]
   },

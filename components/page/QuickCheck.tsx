@@ -2,6 +2,8 @@ import clsx from 'clsx'
 
 import type { QuickCheck as QuickCheckContent } from '@/lib/content/schemas'
 
+import { StoryBlocks } from './StoryBlocks'
+
 /** "Quick check" card: a native exclusive accordion (<details name>), no JS. */
 export function QuickCheck({
   content,
@@ -22,9 +24,7 @@ export function QuickCheck({
         {content.items.map((item) => (
           <details key={item.question} name={name} open={item.open || undefined}>
             <summary>{item.question}</summary>
-            {item.answer.map((paragraph, i) => (
-              <p key={i}>{paragraph}</p>
-            ))}
+            <StoryBlocks blocks={item.answer} />
           </details>
         ))}
       </div>

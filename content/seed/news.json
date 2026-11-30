@@ -1,9 +1,24 @@
 [
   {
     "slug": "worlds-smallest-pacemaker",
-    "title": "World's smallest pacemaker, now at IGCH.",
+    "title": "Leadless Pacemaker in Kochi",
     "summary": "A leadless pacemaker implanted without open surgery, bringing a new standard of heart care to Kochi. [Story summary to be supplied.]",
-    "body": [],
+    "body": [
+      "On [Insert Date], Indira Gandhi Co-operative Hospital, Kadavanthra, has achieved a new milestone in advanced cardiac care with the successful implantation of a leadless pacemaker, a device often described as the world's smallest permanent pacemaker. According to the hospital, this is the first time such a procedure has been performed at a co-operative hospital in Kerala.",
+      "The leadless pacemaker is approximately the size of a large vitamin capsule. It is placed directly inside the heart, with no chest pocket and no wires.",
+      "## How a leadless pacemaker works",
+      "A conventional pacemaker has two main parts. A small generator sits in a pocket under the skin below the collarbone, and one or more thin wires called 'leads' run through a vein into the heart. A leadless pacemaker is different because it is one single capsule. It is implanted through a vein in the groin and positioned directly inside the right ventricle of the heart, the lower right chamber.",
+      "Because there is no chest pocket and no leads, there is no chest incision, no chest scar and no bump under the skin. The risk of pocket infection and lead-related problems is lower, though not zero.",
+      "## Why doctors chose leadless in this case",
+      "The patient, from Ernakulam, had a conventional dual-chamber pacemaker implanted at another hospital about two years ago to manage an irregular heartbeat. Later, the patient developed an infection related to the previously implanted pacemaker and sought emergency care at IGCH, Kadavanthra. Because the old pacemaker site was infected, placing another traditional device would have meant a new chest pocket and new leads in an infected area. The team also considered the patient's bleeding risk linked to blood-thinning medicine. For these reasons, Dr Nigil Cleetus recommended a leadless pacemaker.",
+      "The procedure was led by senior interventional cardiologists Dr Praveen Sreekumar, Dr Nigil Cleetus and Dr Stanley George, with senior anaesthesiology consultant Dr Shedin Bharathan also part of the team. The patient recovered well and was discharged the following day. Recovery is often simpler because there is no chest wound to heal. There is also no arm movement restriction linked to a chest pocket. Patients still need to look after the groin site, keep it clean and dry, avoid heavy lifting and avoid strenuous exercise until the doctor says it is okay. Recovery time is different for every patient. The cardiology team will advise on medicines, wound care and follow-up checks.",
+      "A leadless pacemaker is not for every patient. Doctors may consider it when a patient needs single-chamber pacing, has had a previous pocket infection or lead problem, has a higher risk of infection or has difficult vein access in the chest that makes lead placement hard. Only a cardiologist can decide if it is right for you after checking your heart rhythm, medical history, and medicines.",
+      "## Why choose IGCH for cardiac care",
+      "- 24/7 emergency services at Kadavanthra, Kochi.\n- Specialists in cardiology, oncology, neurology and nephrology.\n- Senior interventional cardiology team.\n- Co-operative hospital focused on affordable, accessible care.",
+      "To consult the cardiology team at IGCH, Kadavanthra, contact the hospital appointment desk. For emergency care, contact the IGCH emergency desk.",
+      "## Related pages",
+      "- [Karunya Hridayalaya](/specialities/karunya-hridayalaya)\n- [Cardiology](/doctors?speciality=Cardiology)\n- [Emergency Care](/facilities#emergency)\n- [5G Smart Ambulance](/news/kerala-first-5g-smart-ambulance)\n- [Contact IGCH](/contact)"
+    ],
     "tag": {
       "label": "Cardiology",
       "tone": "red"
@@ -15,51 +30,108 @@
       "width": 750,
       "height": 400
     },
-    "link": "#",
+    "link": "",
     "featured": true,
     "order": 1,
     "published": true
   },
   {
     "slug": "kerala-first-5g-smart-ambulance",
-    "title": "Kerala's first 5G Smart Ambulance goes on call",
+    "title": "Kerala's First Homegrown 5G Smart Ambulance",
     "summary": "",
-    "body": [],
+    "body": [
+      "IGCH 5G Smart Ambulance, launched on [Insert Date], features a purpose-built system developed in Kerala, rather than an off-the-shelf ambulance technology platform. It enables real-time patient monitoring, live video communication and remote medical guidance, connecting the ambulance team with hospital specialists during transit.",
+      "The ambulance connects the patient, the team inside the ambulance and the doctors at Indira Gandhi Co-operative Hospital in real time, so the emergency team can prepare before the patient arrives.",
+      "## How the 5G smart ambulance works",
+      "The 5G Smart Ambulance uses high-speed 5G connectivity to share live information between the ambulance and the hospital.\n- Live video communication with specialists at Indira Gandhi Co-operative Hospital.\n- Instant sharing of vital signs like heart rate, oxygen level, and blood pressure.\n- Remote guidance from doctors while the patient is on the way.\n- Early preparation of the emergency room before arrival.",
+      "This helps close the gap between the accident site and the emergency room.",
+      "## Emergency care inside the ambulance",
+      "The ambulance carries a fully equipped emergency setup for care during transit.\n- Cardiac monitoring\n- Defibrillation\n- Oxygen therapy\n- Telemedicine consultation with IGCH specialists",
+      "These facilities support timely care for trauma, cardiac and stroke cases.",
+      "## Support during the golden hour",
+      "The first hour after a serious injury, heart attack or stroke is often called the golden hour. Faster assessment and faster preparation can make a difference. The 5G Smart Ambulance is designed to support faster care during this critical period by sharing patient details early and helping doctors guide the team on the way.",
+      "The service is for people in Ernakulam and surrounding regions who need urgent emergency transport to Indira Gandhi Co-operative Hospital, Kadavanthra. The initiative is part of the hospital mission to combine advanced technology with compassionate care and to make emergency services more accessible to the community.",
+      "The launch was led by the hospital leadership, including Secretary Shri Ajay Tharayil.",
+      "## Why choose Indira Gandhi Co-operative Hospital for emergency care",
+      "- 24/7 emergency services at Kadavanthra, Kochi.\n- Specialists in cardiology, neurology, oncology and nephrology.\n- Emergency team prepared before the patient arrives.\n- Co-operative hospital focused on affordable, accessible care.",
+      "For emergency ambulance service, contact the IGCH emergency desk. For non-emergency appointments, contact the IGCH appointment desk.",
+      "## Related pages",
+      "- [Emergency Care](/facilities#emergency)\n- [Cardiology](/doctors?speciality=Cardiology)\n- [Neurology](/doctors?speciality=Neurology)\n- [Contact IGCH](/contact)"
+    ],
     "tag": {
       "label": "Emergency",
       "tone": "green"
     },
-    "readTime": "",
+    "readTime": "2 min read",
     "image": {
       "src": "/images/ambulance.jpg",
       "alt": "IGCH 5G Smart Ambulance on the road",
       "width": 1200,
       "height": 1800
     },
-    "link": "#",
+    "link": "",
     "featured": false,
     "order": 2,
     "published": true
   },
   {
     "slug": "200-cardiothoracic-surgeries",
-    "title": "200 cardiothoracic surgeries in 15 months",
+    "title": "200 Cardiothoracic Surgeries in 15 Months",
     "summary": "",
-    "body": [],
+    "body": [
+      "Indira Gandhi Co-operative Hospital, Kadavanthra, has achieved a significant milestone in cardiac care by completing 200 cardiothoracic surgeries in 15 months. According to the hospital, half of the surgeries were performed under Karunya Arogya Suraksha Padhathi, KASP, Kerala state-run health insurance scheme and other cases were offered at subsidised rates for economically disadvantaged patients.",
+      "## How the milestone was achieved",
+      "The Cardiothoracic and Vascular Surgery, CTVS, unit at IGCH, led by Cardiothoracic Surgeon Dr George J Valooran and Cardiac Anaesthetist Dr Geo Paul, is supported by a dedicated team and a fully equipped operation theatre and intensive care unit. The surgeries included bypass surgeries, valve replacements, and emergency interventions. KASP provides health cover of Rs 5 lakhs per family per year for secondary and tertiary care hospitalisation to poor and vulnerable families in Kerala.",
+      "According to the hospital, 50 percent of the 200 surgeries were performed under KASP, ensuring financial protection and timely intervention for those most in need. This milestone reflects our mission to provide world-class healthcare without discrimination. It is not just about numbers; it is about lives saved and hope restored.",
+      "To consult the cardiology and CTVS team at IGCH, Kadavanthra, contact the hospital appointment desk. For emergency care, contact the IGCH emergency desk.",
+      "## Related pages",
+      "- [Karunya Hridayalaya](/specialities/karunya-hridayalaya)\n- [Cardiology](/doctors?speciality=Cardiology)\n- [5G Smart Ambulance](/news/kerala-first-5g-smart-ambulance)\n- [Leadless Pacemaker](/news/worlds-smallest-pacemaker)\n- [Contact IGCH](/contact)"
+    ],
     "tag": {
       "label": "CTVS",
       "tone": "purple"
     },
-    "readTime": "",
+    "readTime": "2 min read",
     "image": {
       "src": "/images/news-ctvs.jpg",
       "alt": "Cardiothoracic surgeons operating",
       "width": 800,
       "height": 521
     },
-    "link": "#",
+    "link": "",
     "featured": false,
     "order": 3,
+    "published": true
+  },
+  {
+    "slug": "varicose-veins-treatment",
+    "title": "Varicose Veins Treatment in Kochi",
+    "summary": "",
+    "body": [
+      "Department of Interventional Radiology at Indira Gandhi Co-operative Hospital, Kadavanthra, introduced minimally invasive treatments for varicose veins. These are day care procedures with no open surgery, no large scar and no overnight hospital admission for most patients. The service is offered with WeRad, The Complete Radiology Solution.",
+      "Varicose veins are swollen, twisted veins, most often in the legs. They happen when valves inside the veins do not close properly and blood flows backward and pools. Symptoms can include pain, heaviness, swelling, itching, cramps and visible blue or purple veins. If left untreated, some patients develop skin darkening, skin ulcers, or blood clots. Early check-up helps decide the right treatment.",
+      "Both treatments seal the faulty vein from the inside through a single needle puncture. Blood then reroutes naturally to healthy veins. No scalpel incision is needed. The procedure is done under local numbing, with ultrasound guidance.",
+      "## Two treatment options at IGCH",
+      "Thermal Ablation with Laser, RFA, or MWA: The doctor places a thin catheter inside the faulty vein through a single puncture. Heat from laser, radiofrequency, or microwave energy seals the vein shut. The procedure is done under local anaesthesia. Most patients go home the same day wearing a compression stocking.",
+      "Glue Ablation: The doctor seals the diseased vein with medical adhesive through a single needle stick. This method uses no heat, so it avoids multiple tumescent anaesthesia injections along the vein. It needs only a tiny local numbing injection at the puncture site. It is virtually pain-free for most patients, with no cuts and no stitches. Many patients do not need compression stockings after glue ablation.",
+      "The doctor will decide which method suits you after a Doppler scan and vein assessment.",
+      "The visit is a day care procedure. Patients walk in, receive treatment and walk out the same day for most cases. After treatment, patients can walk immediately. Light activity is encouraged from the same day. Heavy lifting and strenuous exercise should be avoided for a few days as advised by the doctor.",
+      "Some bruising, tightness, or mild discomfort for a few days is common. The team will advise on medicines, compression stockings if needed and follow-up scan. Treatment may help patients with painful, swollen or visible varicose veins, heaviness or cramps in legs, skin changes around ankles, or veins that affect daily work and standing.",
+      "Only an interventional radiologist can decide the right method after checking the vein with ultrasound.",
+      "## Why choose IGCH for vascular care",
+      "- 24/7 emergency services at Kadavanthra, Kochi.\n- Interventional Radiology team with ultrasound-guided procedures.\n- Day care, walk in and walk out for most patients.\n- Co-operative hospital focused on affordable, accessible care.",
+      "To consult the Interventional Radiology team at IGCH, Kadavanthra, contact the hospital appointment desk. For a vein check-up, book a Doppler scan at IGCH.",
+      "## Related pages",
+      "- [Interventional Radiology](/facilities#diagnostics)\n- [5G Smart Ambulance](/news/kerala-first-5g-smart-ambulance)\n- [Cardiology](/doctors?speciality=Cardiology)\n- [Contact IGCH](/contact)"
+    ],
+    "tag": {
+      "label": "Interventional Radiology",
+      "tone": "green"
+    },
+    "readTime": "3 min read",
+    "link": "",
+    "featured": false,
+    "order": 4,
     "published": true
   },
   {

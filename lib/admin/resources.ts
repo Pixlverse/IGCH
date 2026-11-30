@@ -389,7 +389,7 @@ export const RESOURCES: Resource[] = [
         name: 'body',
         label: 'Full story',
         rows: 10,
-        help: 'Separate paragraphs with a blank line. With a story, the card opens its own page.',
+        help: 'Separate paragraphs with a blank line. "## " starts a subheading, "- " a bullet, [text](/link) a link. With a story, the card opens its own page.',
       },
       {
         type: 'tag',
@@ -560,7 +560,7 @@ export const RESOURCES: Resource[] = [
         name: 'body',
         label: 'Article',
         rows: 14,
-        help: 'Separate paragraphs with a blank line.',
+        help: 'Separate paragraphs with a blank line. "## " starts a subheading, "- " a bullet, [text](/link) a link.',
       },
       {
         type: 'text',

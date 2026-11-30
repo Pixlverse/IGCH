@@ -4,6 +4,7 @@ import { TextLink } from '@/components/ui/TextLink'
 import type { Image, Link, TagTone } from '@/lib/content/schemas'
 
 import { Breadcrumbs } from './Breadcrumbs'
+import { StoryBlocks } from './StoryBlocks'
 
 /** A news story or library article: title block, picture and body paragraphs. */
 export function StoryPage({
@@ -49,9 +50,7 @@ export function StoryPage({
         </div>
       )}
       <div className="story-page__body">
-        {body.map((paragraph, i) => (
-          <p key={i}>{paragraph}</p>
-        ))}
+        <StoryBlocks blocks={body} />
         {footnote && <p className="story-page__footnote">{footnote}</p>}
         <TextLink link={back} />
       </div>
