@@ -200,8 +200,8 @@
     "desk": {
       "label": "Insurance desk",
       "body": "Cashless approvals, CGHS referrals and cost estimates. Call before a planned admission.",
-      "display": "[Insurance desk number]",
-      "tel": ""
+      "display": "+91 80755 32900",
+      "tel": "+918075532900"
     },
     "note": "Cashless treatment is subject to policy coverage, terms and approval from the insurer or TPA."
   },
@@ -316,25 +316,7 @@
         "The hospital pharmacy serves patients who need prescribed medicines as part of their treatment and ongoing care.",
         "Patients and their families can approach the pharmacy for information about prescription availability and medicine-related enquiries."
       ],
-      "cards": [
-        {
-          "title": "Practical information",
-          "facts": [
-            {
-              "label": "Pharmacy location",
-              "value": "[To be provided]"
-            },
-            {
-              "label": "Emergency or after-hours availability",
-              "value": "[To be provided]"
-            },
-            {
-              "label": "IP Service",
-              "value": "[To be provided]"
-            }
-          ]
-        }
-      ]
+      "cards": []
     }
   ],
   "more": [

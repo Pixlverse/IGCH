@@ -1,3 +1,4 @@
+import { OpdSchedule } from '@/components/doctors/OpdSchedule'
 import { Icon } from '@/components/icons/Icon'
 import { Button } from '@/components/ui/Button'
 import { ContentImage } from '@/components/ui/ContentImage'
@@ -12,6 +13,8 @@ const shortDay = (day: string) => day.slice(0, 3)
 
 /** OPD days and timings, or the fallback when neither is on record. */
 export function opdText(doctor: Doctor, fallback: string) {
+  // timings that already name their days ("Mon–Sat, 10 AM – 2 PM") stand alone
+  if (/\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun)\b/.test(doctor.timings)) return doctor.timings
   const days = doctor.days.map(shortDay).join(', ')
   return [days, doctor.timings].filter(Boolean).join(' · ') || fallback
 }
@@ -82,13 +85,13 @@ export function DoctorProfileCard({
           )}
         </p>
         {opd ? (
-          <p className="doc-card__opd">
+          <div className="doc-card__opd">
             <Icon name="calendar" />
-            <span>
+            <div>
               <small>{labels.opd}</small>
-              {opd}
-            </span>
-          </p>
+              <OpdSchedule doctor={doctor} />
+            </div>
+          </div>
         ) : (
           // keeps the card's row so names and buttons still line up across the grid
           <span className="doc-card__opd-slot" />

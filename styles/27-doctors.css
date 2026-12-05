@@ -50,10 +50,11 @@
 .doc-card__badges > span { padding: 5px 11px; border-radius: 999px; background: var(--bg); font-size: 13px; color: var(--ink-2); }
 .info .doc-card__badges > span { background: var(--white); }
 .doc-card__badges strong { color: var(--ink); }
-.doc-card__opd { display: flex; align-items: center; gap: 12px; width: 100%; margin-top: 10px; padding: 12px 14px; border-radius: 14px; background: var(--green-soft); }
+.doc-card__opd { display: flex; align-items: flex-start; gap: 12px; width: 100%; margin-top: 10px; padding: 12px 14px; border-radius: 14px; background: var(--green-soft); }
 .doc-card__opd svg { flex-shrink: 0; width: 18px; height: 18px; color: var(--green); }
-.doc-card__opd span { display: grid; gap: 1px; font-size: 14px; font-weight: 600; line-height: 1.35; color: var(--ink); }
-.doc-card__opd small { font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--green); }
+.doc-card__opd svg { margin-top: 2px; }
+.doc-card__opd > div { display: grid; gap: 6px; min-width: 0; flex: 1; }
+.doc-card__opd > div > small { font-size: 11.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--green); }
 .doc-card__actions { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 6px; }
 .doc-card__actions .btn { padding: 11px 18px; font-size: 14.5px; }
 
@@ -71,6 +72,21 @@
 .profile-hero__facts div { display: grid; gap: 4px; }
 .profile-hero__facts dt { font-size: 12.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
 .profile-hero__facts dd { margin: 0; font-size: 15.5px; font-weight: 600; }
+/* the timetable needs more room than the other facts */
+.profile-hero__opd { grid-column: 1 / -1; }
+
+/* OPD timetable: days on the left, one session per line on the right */
+.opd-sched { display: grid; gap: 6px; }
+.opd-sched dl { display: grid; gap: 6px; margin: 0; }
+.opd-sched dl > div { display: grid; grid-template-columns: 84px 1fr; gap: 2px 14px; align-items: baseline; }
+.opd-sched dl > div + div { padding-top: 6px; border-top: 1px dashed color-mix(in srgb, var(--green) 25%, transparent); }
+.opd-sched dl > .opd-sched__plain { grid-template-columns: 1fr; }
+.opd-sched dt,
+.profile-hero__facts .opd-sched dt { font-size: 13.5px; font-weight: 700; text-transform: none; letter-spacing: 0; color: var(--ink); }
+.opd-sched dd,
+.profile-hero__facts .opd-sched dd { display: grid; gap: 1px; margin: 0; font-size: 14px; font-weight: 500; line-height: 1.4; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.opd-sched__note { font-size: 12.5px; font-style: italic; color: var(--ink-2); }
+.profile-hero__opd .opd-sched { max-width: 460px; }
 
 .profile { display: grid; grid-template-columns: 260px minmax(0, 1fr); align-items: start; gap: var(--gap); }
 .profile--loading { min-height: 70vh; }

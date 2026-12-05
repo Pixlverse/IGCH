@@ -111,7 +111,7 @@
         { "label": "Number of machines", "value": "[To be provided by hospital]" },
         { "label": "How to book", "value": "[To be provided by hospital]" },
         { "label": "Cost per session", "value": "[To be provided by hospital]" },
-        { "label": "Dialysis Enquiries", "value": "[Hospital contact number]" }
+        { "label": "Dialysis Enquiries", "value": "+91 89437 61439", "href": "tel:+918943761439" }
       ]
     },
     {

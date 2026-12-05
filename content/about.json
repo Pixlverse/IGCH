@@ -178,6 +178,7 @@
         "quote": "Collectively, we are driven by a single overriding goal: to make sure that you, your family, friends and neighbours have access to high-quality, high-value care locally, whenever the need arises.",
         "name": "M O John",
         "role": "President, Indira Gandhi Co-operative Hospital (IGCH)",
+        "image": { "src": "/images/m-o-john.jpg", "alt": "Portrait of M O John, President of IGCH", "width": 640, "height": 960 },
         "moreLabel": "Read the President’s message",
         "message": [
           "Dear Friends,",
@@ -194,6 +195,7 @@
         "quote": "The hospital has a vision of becoming an ideal centre for health care for the people around the city and surrounding districts, and not of revenue collection.",
         "name": "Ajay Tharayil",
         "role": "Secretary, Indira Gandhi Co-operative Hospital (IGCH)",
+        "image": { "src": "/images/ajay-tharayil.jpg", "alt": "Portrait of Ajay Tharayil, Secretary of IGCH", "width": 398, "height": 525 },
         "moreLabel": "Read the Secretary's message",
         "message": [
           "Dear Friends,",

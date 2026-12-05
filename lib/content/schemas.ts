@@ -754,6 +754,8 @@ export const AboutPageSchema = obj({
         quote: str(),
         name: str(),
         role: str(),
+        /** portrait; the initials badge shows when there is none */
+        image: image(),
         /** full letter, shown under "Read full message" */
         message: list(z.string()),
         moreLabel: str(),

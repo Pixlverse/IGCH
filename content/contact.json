@@ -38,25 +38,25 @@
     },
     {
       "title": "Appointment desk",
-      "body": "OPD bookings and doctor availability",
-      "value": "[Appointment number]",
-      "href": "",
+      "body": "OPD bookings and doctor availability · also 0484 220 4110, 220 6992, 220 6930",
+      "value": "0484 294 1600",
+      "href": "tel:04842941600",
       "tone": "purple",
       "icon": "clipboard"
     },
     {
       "title": "Insurance desk",
       "body": "Cashless approvals, CGHS and estimates",
-      "value": "[Insurance desk number]",
-      "href": "/facilities/insurance",
+      "value": "+91 80755 32900",
+      "href": "tel:+918075532900",
       "tone": "blue",
       "icon": "shield"
     },
     {
       "title": "Dialysis enquiries",
       "body": "Sessions, eligibility for free dialysis",
-      "value": "[Dialysis enquiries number]",
-      "href": "/facilities/dialysis",
+      "value": "+91 89437 61439",
+      "href": "tel:+918943761439",
       "tone": "yellow",
       "icon": "pulse"
     },
@@ -83,7 +83,8 @@
     "hours": [
       { "label": "Emergency", "value": "24 hours, every day" },
       { "label": "OPD", "value": "[OPD hours]" },
-      { "label": "Visiting hours", "value": "[Visiting hours]" }
+      { "label": "Visiting hours", "value": "12 noon – 2 pm and 5 pm – 7 pm" },
+      { "label": "Open 24×7", "value": "Emergency, Pharmacy, X-ray, Laboratory, MRI & CT scan" }
     ]
   },
   "form": {

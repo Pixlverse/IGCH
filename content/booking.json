@@ -56,8 +56,8 @@
     "helpTitle": "Prefer to talk to us?",
     "helpBody": "The appointment desk can book for you, check a doctor's OPD days or help you choose the right specialist.",
     "deskLabel": "Appointment desk",
-    "deskDisplay": "[Appointment number]",
-    "deskTel": "",
+    "deskDisplay": "0484 294 1600",
+    "deskTel": "04842941600",
     "bringTitle": "What to bring",
     "bring": [
       "A photo ID",

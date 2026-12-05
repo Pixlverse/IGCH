@@ -2,6 +2,7 @@ import { notFound } from 'next/navigation'
 import { Suspense } from 'react'
 
 import { opdText } from '@/components/doctors/DoctorProfileCard'
+import { OpdSchedule } from '@/components/doctors/OpdSchedule'
 import { ProfileToc } from '@/components/doctors/ProfileToc'
 import { RichBlocks } from '@/components/doctors/RichBlocks'
 import { RevealOnScroll } from '@/components/motion/RevealOnScroll'
@@ -62,8 +63,8 @@ async function Profile({ params }: Props) {
     { label: profile.designation, value: doctor.designation },
     { label: card.experience, value: doctor.experience },
     { label: card.languages, value: doctor.languages },
-    { label: card.opd, value: opdText(doctor, card.opdFallback) },
   ].filter((fact) => fact.value)
+  const hasOpd = opdText(doctor, '') !== ''
   const { phone } = site.emergency
 
   return (
@@ -94,6 +95,12 @@ async function Profile({ params }: Props) {
                 <dd>{fact.value}</dd>
               </div>
             ))}
+            {card.opd && (
+              <div className="profile-hero__opd">
+                <dt>{card.opd}</dt>
+                <dd>{hasOpd ? <OpdSchedule doctor={doctor} /> : card.opdFallback}</dd>
+              </div>
+            )}
           </dl>
           <div className="btn-row">
             {card.book && (

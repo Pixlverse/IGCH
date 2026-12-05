@@ -120,7 +120,7 @@
         "Other cardiac investigations as clinically required"
       ],
       "after": [
-        "For information about investigation availability and appointments, contact the hospital [Number]."
+        "For information about investigation availability and appointments, contact the appointment desk on 0484 294 1600."
       ]
     },
     {
@@ -177,7 +177,7 @@
           "label": "Location",
           "value": "Indira Gandhi Co-operative Hospital, Gandhinagar Road, Kadavanthra, Kochi – 682020."
         },
-        { "label": "Appointment Enquiries", "value": "[Number]" },
+        { "label": "Appointment Enquiries", "value": "0484 294 1600", "href": "tel:04842941600" },
         { "label": "Emergency", "value": "0484 294 1600", "href": "emergency" }
       ],
       "after": [

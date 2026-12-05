@@ -60,8 +60,8 @@ test('doctor finder filters by speciality and name', async ({ page }) => {
   await expect(cards).toHaveCount(4) // featured doctors before a search
   await page.locator('.finder__form select').first().selectOption('Cardiology')
   await page.getByRole('button', { name: 'Find a doctor' }).click()
-  await expect(cards).toHaveCount(1)
-  await expect(cards.locator('h3')).toHaveText('Dr. Nigil Cletus')
+  await expect(cards).toHaveCount(2)
+  await expect(cards.locator('h3')).toHaveText(['Dr. Nigil Cletus', 'Dr. Sobin S. Joseph'])
   await page.locator('.finder__form select').first().selectOption('')
   await page.locator('.finder__form input').fill('zzz')
   await page.getByRole('button', { name: 'Find a doctor' }).click()

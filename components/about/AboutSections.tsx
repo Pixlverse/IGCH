@@ -94,7 +94,11 @@ export function Leadership({ leadership }: { leadership: AboutPage['leadership']
         {leadership.items.map((leader) => (
           <figure key={leader.role} className="leader">
             <div className="leader__art">
-              <Initials name={leader.name} />
+              {leader.image ? (
+                <ContentImage image={leader.image} sizes="(max-width: 960px) 100vw, 50vw" />
+              ) : (
+                <Initials name={leader.name} />
+              )}
             </div>
             <blockquote>“{leader.quote}”</blockquote>
             <figcaption>

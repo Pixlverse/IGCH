@@ -3,9 +3,14 @@
     "name": "Dr. V.P. Gangadharan",
     "department": "Medical Oncology",
     "qualifications": "MBBS, MD (Radiotherapy), MD (Internal Medicine), DM (Medical Oncology)",
-    "groups": ["super-specialities"],
+    "groups": [
+      "super-specialities"
+    ],
     "featured": true,
-    "days": [],
+    "days": [
+      "Tuesday",
+      "Friday"
+    ],
     "href": "#",
     "order": 1,
     "published": true,
@@ -20,7 +25,7 @@
     "designation": "Head of Department, Oncology",
     "experience": "30+ years",
     "languages": "",
-    "timings": "",
+    "timings": "Tue, Fri",
     "intro": [
       "Dr. V. P. Gangadharan is a medical oncologist associated with Indira Gandhi Co-operative Hospital (IGCH), Kochi. With more than three decades of experience in oncology, he has contributed to the development of specialised cancer care in Kerala through clinical practice, medical education, research and community initiatives."
     ],
@@ -68,9 +73,15 @@
     "name": "Dr. Jojo V. Joseph",
     "department": "Surgical Oncology",
     "qualifications": "MBBS, MS (General Surgery), MCh (Surgical Oncology)",
-    "groups": ["super-specialities"],
+    "groups": [
+      "super-specialities"
+    ],
     "featured": true,
-    "days": [],
+    "days": [
+      "Monday",
+      "Thursday",
+      "Saturday"
+    ],
     "href": "#",
     "order": 2,
     "published": true,
@@ -79,15 +90,21 @@
       "alt": "Portrait of Dr. Jojo V. Joseph",
       "width": 660,
       "height": 570
-    }
+    },
+    "timings": "Mon, Thu, from 2:30 PM · Sat, from 7:30 AM"
   },
   {
     "name": "Dr. Anupama G",
     "department": "Paediatric Oncology",
     "qualifications": "MD (Pediatrics), DM (Medical Oncology)",
-    "groups": ["super-specialities"],
+    "groups": [
+      "super-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Wednesday",
+      "Saturday"
+    ],
     "href": "#",
     "order": 3,
     "published": true,
@@ -96,15 +113,25 @@
       "alt": "Portrait of Dr. Anupama G",
       "width": 650,
       "height": 570
-    }
+    },
+    "timings": "Wed, Sat"
   },
   {
     "name": "Dr. Nigil Cletus",
     "department": "Cardiology",
     "qualifications": "MBBS, DM (Cardiology), MD (General Medicine)",
-    "groups": ["super-specialities"],
+    "groups": [
+      "super-specialities"
+    ],
     "featured": true,
-    "days": [],
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
     "href": "#",
     "order": 4,
     "published": true,
@@ -113,13 +140,36 @@
       "alt": "Portrait of Dr. Nigil Cletus",
       "width": 660,
       "height": 570
-    }
+    },
+    "slug": "dr-nigil-cletus",
+    "title": "Consultant Interventional Cardiologist",
+    "intro": [
+      "Dr. Nigil Cletus is a Consultant Interventional Cardiologist with 11 years of experience and has been with IGCH since 2021. He holds an MD in General Medicine from JIPMER and a DM in Cardiology from Government Medical College, Kottayam. His case studies have been published in the Indian Heart Journal and the Journal of Indian College of Cardiology."
+    ],
+    "experience": "11 years",
+    "languages": "Malayalam, English, Hindi, Tamil",
+    "education": [
+      "- MBBS (TDMC Alappuzha)\n- MD General Medicine (JIPMER)\n- DM Cardiology (Govt. Medical College, Kottayam)"
+    ],
+    "journey": [
+      "- Marian Centre, Pala\n- PS Mission Hospital\n- Ernakulam Medical Centre (2016–2021)\n- IGCH (2021 – present)"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [],
+    "research": [
+      "- Wong's anomaly – a rare variant of cor triatriatum (Indian Heart Journal)\n- The masquerading myxoma – presentation as acute STEMI (Journal of Indian College of Cardiology)"
+    ],
+    "memberships": [],
+    "timings": "Mon–Sat, 10:30 AM – 2:00 PM"
   },
   {
     "name": "Dr. George J. Valooran",
     "department": "Cardiothoracic & Vascular Surgery",
     "qualifications": "MBBS, MS (Gen. Surgery), JIPMER, MCh (Cardiothoracic & Vascular Surgery), Fellowship in Adult Cardiovascular Surgery",
-    "groups": ["super-specialities"],
+    "groups": [
+      "super-specialities"
+    ],
     "featured": true,
     "days": [],
     "href": "#",
@@ -136,9 +186,18 @@
     "name": "Dr. S.R. Mohan",
     "department": "General & Laparoscopic Surgery",
     "qualifications": "MBBS, MS (General Surgery)",
-    "groups": ["broad-specialities"],
+    "groups": [
+      "broad-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
     "href": "#",
     "order": 6,
     "published": true,
@@ -147,15 +206,43 @@
       "alt": "Portrait of Dr. S.R. Mohan",
       "width": 660,
       "height": 570
-    }
+    },
+    "slug": "dr-s-r-mohan",
+    "title": "Consultant Surgeon",
+    "intro": [
+      "Dr. S.R. Mohan is a Consultant Surgeon in General Surgery with more than five decades in surgery. He trained at Trivandrum Medical College and worked as a Registrar in cardiothoracic surgery in the UK's National Health Service. He founded Cochin Hospital, a multispeciality hospital on MG Road, Ernakulam, and was its Surgeon and Director for 40 years."
+    ],
+    "languages": "Malayalam, English",
+    "education": [
+      "- MBBS (Rangaraya Medical College)\n- MS General Surgery (Trivandrum Medical College)"
+    ],
+    "journey": [
+      "- Tutor and Postgraduate, Medical College, Thiruvananthapuram (1967–1971)\n- Registrar, Cardiothoracic Department, NHS, UK (1972–1980)\n- Surgeon & Director, Cochin Hospital (1980–2020)\n- Consultant, IGCH (present)"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [
+      "- Founded a multispeciality hospital on MG Road, Ernakulam\n- Hospital recognised by the Government of India for treating central government officers and their families\n- Recognised hospital for Cochin Shipyard, Dredging Corporation of India and Shipping Corporation of India"
+    ],
+    "research": [],
+    "memberships": [],
+    "timings": "Mon–Sat, 10:00 AM – 1:30 PM"
   },
   {
     "name": "Dr. Binil Kesavan Babu",
     "department": "General & Laparoscopic Surgery",
     "qualifications": "MBBS, MS, FMAS, DMAS, FIAGES, FAIS, FULGS",
-    "groups": ["broad-specialities"],
+    "groups": [
+      "broad-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
     "href": "#",
     "order": 7,
     "published": true,
@@ -164,15 +251,44 @@
       "alt": "Portrait of Dr. Binil Kesavan Babu",
       "width": 660,
       "height": 570
-    }
+    },
+    "slug": "dr-binil-kesavan-babu",
+    "title": "Senior Consultant, General & Laparoscopic Surgery",
+    "intro": [
+      "Dr. Binil Kesavan Babu is a Senior Consultant in General and Laparoscopic Surgery, including onco-surgery, with 12 years of experience. He has been with IGCH since March 2020. He holds several fellowships in minimal access, laparoscopic, oncological and hernia surgery, and in GI endoscopy."
+    ],
+    "experience": "12 years",
+    "languages": "Malayalam, English, Hindi, Tamil",
+    "education": [
+      "- MBBS and MS General Surgery (Vinayaka Mission's Kirupananda Variyar Medical College)",
+      "Fellowships\n- FMAS, DMAS (World Laparoscopy Hospital, Delhi)\n- Fellowship in Upper & Lower GI Endoscopy (World Laparoscopy Hospital, Delhi)\n- FIAGES (IAGES)\n- FAIS\n- FALS (Onco)\n- FALS (Hernia)\n- FISCP"
+    ],
+    "journey": [
+      "- Junior Consultant, Rajagiri Hospital, Aluva (2015–2019)\n- Visiting Consultant, Lakshmi Hospital, Aluva (2018–2020)\n- Consultant Specialist, ESIC Hospital, Udyogamandal (2019–2020)\n- Senior Consultant, IGCH (2020 – present)"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [],
+    "research": [],
+    "memberships": [],
+    "timings": "Mon–Fri, 9:00 AM – 1:00 PM and 2:30 PM – 4:00 PM"
   },
   {
     "name": "Dr. Sivaprakash S. Pillai",
     "department": "General & Laparoscopic Surgery",
     "qualifications": "MBBS, MS (General Surgery), FMAS, DMAS (Minimal Access Surgery)",
-    "groups": ["broad-specialities"],
+    "groups": [
+      "broad-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
     "href": "#",
     "order": 8,
     "published": true,
@@ -181,15 +297,24 @@
       "alt": "Portrait of Dr. Sivaprakash S. Pillai",
       "width": 660,
       "height": 570
-    }
+    },
+    "timings": "Mon–Sat, 10:00 AM – 2:00 PM and 3:00 PM – 5:00 PM"
   },
   {
     "name": "Dr. Mary George",
     "department": "Gastroenterology",
     "qualifications": "MBBS, MD (Pediatrics), DNB (Gastroenterology)",
-    "groups": ["super-specialities"],
+    "groups": [
+      "super-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Saturday"
+    ],
     "href": "#",
     "order": 9,
     "published": true,
@@ -198,15 +323,25 @@
       "alt": "Portrait of Dr. Mary George",
       "width": 660,
       "height": 570
-    }
+    },
+    "timings": "Mon–Thu, Sat, 9:00 AM – 1:00 PM"
   },
   {
     "name": "Dr. Ebin Thomas",
     "department": "Gastroenterology",
     "qualifications": "MBBS, DNB (Medicine), DrNB (Gastroenterology)",
-    "groups": ["super-specialities"],
+    "groups": [
+      "super-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
     "href": "#",
     "order": 10,
     "published": true,
@@ -215,32 +350,95 @@
       "alt": "Portrait of Dr. Ebin Thomas",
       "width": 660,
       "height": 570
-    }
+    },
+    "slug": "dr-ebin-thomas",
+    "title": "Consultant Gastroenterologist",
+    "intro": [
+      "Dr. Ebin Thomas is a Consultant Gastroenterologist with about 12 years of experience, including his postgraduate training. He holds a DrNB in Gastroenterology from VPS Lakeshore Hospital, Kochi. He helped introduce advanced endoscopic services at IGCH, including PEG placement, CRE balloon dilation and malignant colonic stenting."
+    ],
+    "experience": "12 years",
+    "languages": "Malayalam, English, Hindi",
+    "education": [
+      "- MBBS (Pushpagiri Medical College)\n- DNB General Medicine (Little Flower Hospital, Angamaly)\n- DrNB Gastroenterology (VPS Lakeshore Hospital, Kochi)"
+    ],
+    "journey": [
+      "- Consultant Physician, IGCH (2018–2022)\n- DrNB Resident, Gastroenterology, VPS Lakeshore Hospital (2022–2025)\n- Consultant Gastroenterologist, IGCH (2025 – present)"
+    ],
+    "expertise": [
+      "- Upper GI endoscopy\n- Colonoscopy\n- Polypectomy\n- EMR\n- Endoscopic haemostasis\n- Dilation\n- PEG placement\n- Oesophageal manometry / pH monitoring"
+    ],
+    "interests": [
+      "- GI and liver disorders\n- Pancreatic and biliary diseases\n- Diagnostic and therapeutic endoscopy"
+    ],
+    "achievements": [],
+    "research": [
+      "- Journal of Digestive Endoscopy\n- Journal of Clinical and Experimental Hepatology\n- Saudi Journal of Medical and Pharmaceutical Sciences"
+    ],
+    "memberships": [],
+    "timings": "Mon–Sat, 9:30 AM – 1:00 PM and 4:00 PM – 5:30 PM"
   },
   {
-    "name": "Dr. K. John Alexander",
+    "name": "Dr. John K. Alexander",
     "department": "Neurology",
     "qualifications": "MBBS, MD (General Medicine), DM (Neurology)",
-    "groups": ["super-specialities"],
+    "groups": [
+      "super-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
     "href": "#",
     "order": 11,
     "published": true,
     "image": {
       "src": "/images/doctors/john.png",
-      "alt": "Portrait of Dr. K. John Alexander",
+      "alt": "Portrait of Dr. John K. Alexander",
       "width": 660,
       "height": 570
-    }
+    },
+    "slug": "dr-john-k-alexander",
+    "title": "Neurologist",
+    "intro": [
+      "Dr. John K. Alexander is a Neurologist with 31 years of experience in neurology. He trained at CMC Vellore, where he earned his MBBS, MD and DM in Neurology. He was a Senior Consultant Neurologist with the Ministry of Health for 17 years before joining IGCH in 2021. He is a member of the American Academy of Neurology."
+    ],
+    "experience": "31 years",
+    "languages": "Malayalam, English, Hindi, Tamil",
+    "education": [
+      "- MBBS\n- MD General Medicine\n- DM Neurology (all CMC Vellore)"
+    ],
+    "journey": [
+      "- Tutor, CMC Vellore (1995–1996)\n- Consultant Neurologist, MGDM Hospital, Kangazha, Kottayam (1996–2004)\n- Senior Consultant Neurologist, Ministry of Health (2004–2021)\n- IGCH (2021 – present)"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [
+      "- Co-author of scientific publications in international journals\n- Member, Indian Academy of Neurology\n- Member, Neurological Society of India\n- Member, American Academy of Neurology"
+    ],
+    "research": [],
+    "memberships": [],
+    "timings": "Mon–Fri, 10:30 AM – 2:00 PM"
   },
   {
     "name": "Dr. Baiju V.",
     "department": "Neurosurgery",
     "qualifications": "MBBS, MS (General Surgery), MCh (Neuro Surgery)",
-    "groups": ["super-specialities"],
+    "groups": [
+      "super-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
     "href": "#",
     "order": 12,
     "published": true,
@@ -249,15 +447,25 @@
       "alt": "Portrait of Dr. Baiju V.",
       "width": 660,
       "height": 570
-    }
+    },
+    "timings": "Mon–Fri, 10:00 AM – 12:30 PM and 5:00 PM – 6:00 PM · Sat, 10:00 AM – 12:30 PM"
   },
   {
     "name": "Dr. Bibin Johny",
     "department": "Nephrology",
     "qualifications": "MBBS, MD (General Medicine), DM (Nephrology)",
-    "groups": ["super-specialities"],
+    "groups": [
+      "super-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
     "href": "#",
     "order": 13,
     "published": true,
@@ -266,15 +474,42 @@
       "alt": "Portrait of Dr. Bibin Johny",
       "width": 660,
       "height": 570
-    }
+    },
+    "slug": "dr-bibin-johny",
+    "title": "Nephrologist",
+    "intro": [
+      "Dr. Bibin Johny is a Nephrologist with a DM in Nephrology from D.Y. Patil Vidyapeeth, Pune. He regularly performs kidney transplants and manages all kinds of renal emergencies."
+    ],
+    "languages": "Malayalam, English, Hindi",
+    "education": [
+      "- MBBS (RGUHS, Bengaluru)\n- MD General Medicine (Sri Ramachandra University, Chennai)\n- DM Nephrology (D.Y. Patil Vidyapeeth, Pune)"
+    ],
+    "journey": [],
+    "expertise": [],
+    "interests": [],
+    "achievements": [
+      "- Regular kidney transplants\n- Management of all renal emergencies"
+    ],
+    "research": [],
+    "memberships": [],
+    "timings": "Mon–Sat, 1:30 PM – 2:30 PM"
   },
   {
     "name": "Dr. I.C. Benjamin",
     "department": "Urology",
     "qualifications": "MBBS, MS (General Surgery), MCh (Genito Urinary Surgery)",
-    "groups": ["super-specialities"],
+    "groups": [
+      "super-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
     "href": "#",
     "order": 14,
     "published": true,
@@ -283,32 +518,90 @@
       "alt": "Portrait of Dr. I.C. Benjamin",
       "width": 660,
       "height": 570
-    }
+    },
+    "slug": "dr-i-c-benjamin",
+    "title": "Senior Consultant, Urology",
+    "intro": [
+      "Dr. I.C. Benjamin is a Senior Consultant in Urology with 32 years of experience. He earned his MCh in Urology at CMC Vellore as a university rank holder and gold medallist of Dr. MGR Medical University, and received the BARD scholarship during his MCh. He has also worked as a kidney transplant surgeon."
+    ],
+    "experience": "32 years",
+    "languages": "Malayalam, English, Hindi, Tamil",
+    "education": [
+      "- MBBS (Govt. Medical College, Thiruvananthapuram)\n- MS General Surgery (Govt. Medical College, Kottayam)\n- MCh Urology (Christian Medical College, Vellore)"
+    ],
+    "journey": [
+      "- Senior Consultant, MOSC Mission Hospital, Kolenchery (1994–2000)\n- Senior Consultant, LF Hospital, Angamaly (2000–2005)\n- Senior Consultant & Kidney Transplant Surgeon, Medical Trust Hospital, Ernakulam (2005–2007)"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [
+      "- University rank holder & gold medallist, MCh Urology (Dr. MGR Medical University)\n- BARD scholarship during MCh"
+    ],
+    "research": [],
+    "memberships": [],
+    "timings": "Mon, Wed, Fri, 10:30 AM – 12:30 PM and 2:00 PM – 3:30 PM · Tue, Thu, Sat, 10:30 AM – 12:30 PM and 4:30 PM – 5:30 PM"
   },
   {
-    "name": "Dr. Biren J. Thompunkal",
+    "name": "Dr. Biren J. Thoompunkal",
     "department": "General Medicine",
     "qualifications": "MBBS, DCH, MD",
-    "groups": ["broad-specialities"],
+    "groups": [
+      "broad-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
     "href": "#",
     "order": 15,
     "published": true,
     "image": {
       "src": "/images/doctors/biren.png",
-      "alt": "Portrait of Dr. Biren J. Thompunkal",
+      "alt": "Portrait of Dr. Biren J. Thoompunkal",
       "width": 660,
       "height": 570
-    }
+    },
+    "slug": "dr-biren-j-thoompunkal",
+    "title": "Senior Consultant Physician, General Medicine",
+    "intro": [
+      "Dr. Biren J. Thoompunkal is a Senior Consultant Physician in General Medicine with 25 years of experience. He holds MBBS, DCH and MD (Medicine) degrees from Delhi University. He was Senior Consultant Physician at Welcare Hospital, Vyttila, for nearly two decades before joining IGCH."
+    ],
+    "experience": "25 years",
+    "languages": "Malayalam, English, Hindi",
+    "education": [
+      "- MBBS\n- DCH\n- MD (Medicine) – Delhi University"
+    ],
+    "journey": [
+      "- Senior Consultant Physician, Welcare Hospital, Vyttila (2001–2020)\n- K.P. Varkey Memorial, Ernakulam (2020)\n- Ernakulam Medical Centre, Palarivattom (2020–2023)"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [],
+    "research": [],
+    "memberships": [],
+    "timings": "Mon–Sat, 9:00 AM – 1:00 PM and 4:00 PM – 5:30 PM"
   },
   {
     "name": "Dr. Megha Isac",
     "department": "General Medicine",
     "qualifications": "MBBS, MD (General Medicine), DNB (General Medicine)",
-    "groups": ["broad-specialities"],
+    "groups": [
+      "broad-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
     "href": "#",
     "order": 16,
     "published": true,
@@ -317,13 +610,38 @@
       "alt": "Portrait of Dr. Megha Isac",
       "width": 660,
       "height": 570
-    }
+    },
+    "slug": "dr-megha-isac",
+    "title": "Consultant Physician and Geriatrician",
+    "intro": [
+      "Dr. Megha Isac is a Consultant Physician and Geriatrician with 14 years of experience. She holds MD and DNB degrees in General Medicine, a postgraduate diploma in Geriatric Medicine from CMC Vellore, and certifications in palliative medicine. She has published research on diabetes, metabolic syndrome and clinical imaging."
+    ],
+    "experience": "14 years",
+    "languages": "Malayalam, English, Hindi",
+    "education": [
+      "- MBBS (CMC Ludhiana)\n- MD General Medicine (MOSC Medical College, Kolenchery)\n- DNB General Medicine (NBE, New Delhi)\n- PGDGM Geriatric Medicine (CMC Vellore)\n- FCPM and RCPM, Palliative Medicine"
+    ],
+    "journey": [
+      "- Consultant, MOSC Medical College, Kolenchery (2017–2021)\n- Senior Consultant, Pulse Superspeciality Hospital, Ranchi (2021–2023)\n- Senior Consultant, Sunrise Hospital, Kakkanad (2023)"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [
+      "- ICMR-certified basic course in biomedical research"
+    ],
+    "research": [
+      "- The forgotten view: chest X-ray lateral view (Respiratory Medicine Case Reports)\n- Association of HbA1c with healing in diabetic cutaneous wounds (International Journal of Scientific Study)\n- Metabolic syndrome and its clinical correlates in a tertiary hospital in central Kerala (GJMEDPH)"
+    ],
+    "memberships": [],
+    "timings": "Mon–Sat, 1:30 PM – 4:30 PM"
   },
   {
     "name": "Dr. Abraham K. Paul",
     "department": "Paediatrics",
     "qualifications": "MBBS, MD (Paed.), DCH, FIAP, FNNF",
-    "groups": ["broad-specialities"],
+    "groups": [
+      "broad-specialities"
+    ],
     "featured": false,
     "days": [],
     "href": "#",
@@ -340,9 +658,18 @@
     "name": "Dr. S. Sachidananda Kamath",
     "department": "Paediatrics",
     "qualifications": "MBBS, DCH, MD (Paed.), DHHM, PGDAP",
-    "groups": ["broad-specialities"],
+    "groups": [
+      "broad-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
     "href": "#",
     "order": 18,
     "published": true,
@@ -351,15 +678,45 @@
       "alt": "Portrait of Dr. S. Sachidananda Kamath",
       "width": 660,
       "height": 570
-    }
+    },
+    "slug": "dr-s-sachidananda-kamath",
+    "title": "Senior Consultant, Paediatrics",
+    "intro": [
+      "Dr. S. Sachidananda Kamath is a Senior Consultant Paediatrician with 37 years of experience caring for children. He trained at JJM Medical College and Kasturba Medical College, Manipal, and holds a postgraduate diploma in Adolescent Paediatrics. He spent nearly three decades at Welcare Hospital and has served as National President of the Indian Academy of Pediatrics."
+    ],
+    "experience": "37 years",
+    "languages": "Malayalam, English, Hindi",
+    "education": [
+      "- MBBS (JJM Medical College)\n- DCH and MD (Kasturba Medical College, Manipal)\n- PG Diploma in Adolescent Paediatrics (Kerala University)"
+    ],
+    "journey": [
+      "- Senior Paediatrician, Welcare Hospital (1989–2018)"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [
+      "- National President, Indian Academy of Pediatrics (IAP)\n- Fellow, IAP\n- Member, IMA"
+    ],
+    "research": [],
+    "memberships": [],
+    "timings": "Mon–Sat, 11:00 AM – 12:30 PM"
   },
   {
     "name": "Dr. Antony Clement",
     "department": "Paediatrics",
     "qualifications": "MBBS, DCH, Fellow in Neonatology",
-    "groups": ["broad-specialities"],
+    "groups": [
+      "broad-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
     "href": "#",
     "order": 19,
     "published": true,
@@ -368,15 +725,43 @@
       "alt": "Portrait of Dr. Antony Clement",
       "width": 660,
       "height": 570
-    }
+    },
+    "slug": "dr-antony-clement",
+    "title": "Paediatrician",
+    "intro": [
+      "Dr. Antony Clement is a Paediatrician in Paediatrics & Neonatology with 29 years of experience, and has been with IGCH since 1997. He holds a DCH from Father Muller Medical College, Mangalore, and a fellowship in Neonatology from Bharati Vidyapeeth, Pune."
+    ],
+    "experience": "29 years",
+    "languages": "Malayalam, English, Hindi, Tamil",
+    "education": [
+      "- MBBS (MSRMC, Bengaluru)\n- DCH (Father Muller Medical College, Mangalore)\n- Fellowship in Neonatology (Bharati Vidyapeeth, Pune)"
+    ],
+    "journey": [
+      "- IGCH (1997 – present)\n- MOSC Medical College, Kolenchery"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [],
+    "research": [],
+    "memberships": [],
+    "timings": "Mon–Fri, 9:30 AM – 1:00 PM and 4:30 PM – 6:00 PM · Sat, 9:30 AM – 1:00 PM"
   },
   {
     "name": "Dr. Mammen Alexander",
     "department": "Orthopaedics",
     "qualifications": "MBBS, D'Ortho, MS (Ortho)",
-    "groups": ["broad-specialities"],
+    "groups": [
+      "broad-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
     "href": "#",
     "order": 20,
     "published": true,
@@ -385,15 +770,41 @@
       "alt": "Portrait of Dr. Mammen Alexander",
       "width": 660,
       "height": 570
-    }
+    },
+    "slug": "dr-mammen-alexander",
+    "title": "Orthopaedic Surgeon",
+    "intro": [
+      "Dr. Mammen Alexander is an Orthopaedic Surgeon with 43 years of experience and has been with IGCH since 2006. He holds a D Ortho and an MS (Ortho) from KMC Mangalore, and has practised orthopaedics at hospitals across Ernakulam and Thrissur."
+    ],
+    "experience": "43 years",
+    "languages": "Malayalam, English, Hindi, Tamil",
+    "education": [
+      "- MBBS (Thiruvananthapuram Medical College)\n- D Ortho (KMC Mangalore)\n- MS Ortho (KMC Mangalore)"
+    ],
+    "journey": [
+      "- KJ Hospital, Kodungallur (1983–1992)\n- RCM Hospital, Thripunithura (1992–1999)\n- PS Mission Hospital, Maradu (1999–2006)\n- IGCH (2006 – present)"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [],
+    "research": [],
+    "memberships": [],
+    "timings": "Mon–Sat, 10:00 AM – 1:00 PM and 4:30 PM – 6:00 PM"
   },
   {
     "name": "Dr. M.B. Nitheesh",
     "department": "Orthopaedics",
     "qualifications": "MBBS, D'Ortho, DNB (Ortho), MNAMS, Fellowship in Joint Reconstruction Surgery",
-    "groups": ["broad-specialities"],
+    "groups": [
+      "broad-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Friday",
+      "Saturday"
+    ],
     "href": "#",
     "order": 21,
     "published": true,
@@ -402,15 +813,25 @@
       "alt": "Portrait of Dr. M.B. Nitheesh",
       "width": 660,
       "height": 570
-    }
+    },
+    "timings": "Mon, Tue, Fri, Sat, 9:00 AM – 1:00 PM and 2:00 PM – 5:00 PM"
   },
   {
     "name": "Dr. Nitya Cherukavil",
     "department": "Obstetrics & Gynaecology",
     "qualifications": "MBBS, DGO, DNB (Obst. & Gynaec.)",
-    "groups": ["broad-specialities"],
+    "groups": [
+      "broad-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
     "href": "#",
     "order": 22,
     "published": true,
@@ -419,15 +840,46 @@
       "alt": "Portrait of Dr. Nitya Cherukavil",
       "width": 660,
       "height": 570
-    }
+    },
+    "slug": "dr-nitya-cherukavil",
+    "title": "Consultant Gynaecologist, Infertility Specialist & Laparoscopic Surgeon",
+    "intro": [
+      "Dr. Nitya Cherukavil is a Consultant Gynaecologist, Infertility Specialist and Laparoscopic Surgeon with 15 years of clinical experience, and has been with IGCH since 2018. She trained further in reproductive medicine in Kiel, Germany, and at IIRRH, Bengaluru, and holds a fellowship in gynaecological endoscopy. Her work covers fertility care, minimally invasive surgery, high-risk pregnancy, and menopause and midlife health."
+    ],
+    "experience": "15 years",
+    "languages": "Malayalam, English, Hindi, Tamil, Kannada",
+    "education": [
+      "- MBBS (JJMMC)\n- DGO (KMC Manipal)\n- DNB (National Board of Examinations)",
+      "Training\n- Fellowship in Gynaecological Endoscopy, Saidham Hospital\n- Advanced Diploma in ART & Reproductive Medicine, Kiel, Germany\n- Advanced ART course, IIRRH, Bengaluru\n- Ultrasound in infertility, Dr. Nagori's Institute, Ahmedabad"
+    ],
+    "journey": [
+      "- Consultant, Kristu Jayanti Hospital, Vypin (2014–2017)\n- Consultant, Fatima Hospital, Palluruthy (2017 – present)\n- Consultant, IGCH (2018 – present)"
+    ],
+    "expertise": [],
+    "interests": [
+      "- Infertility & reproductive medicine\n- Advanced laparoscopic gynaecological surgery\n- High-risk pregnancy\n- Menopause & midlife women's health"
+    ],
+    "achievements": [],
+    "research": [],
+    "memberships": [],
+    "timings": "Mon–Sat, 10:30 AM – 1:00 PM and 4:30 PM – 6:00 PM"
   },
   {
     "name": "Dr. Zubaida Sayeed",
     "department": "Obstetrics & Gynaecology",
     "qualifications": "MBBS, MD",
-    "groups": ["broad-specialities"],
+    "groups": [
+      "broad-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
     "href": "#",
     "order": 23,
     "published": true,
@@ -436,15 +888,49 @@
       "alt": "Portrait of Dr. Zubaida Sayeed",
       "width": 660,
       "height": 570
-    }
+    },
+    "slug": "dr-zubaida-sayeed",
+    "title": "Consultant Obstetrician · Gynae Endoscopic, Urogynaecological & Robotic Surgeon",
+    "intro": [
+      "Dr. Zubaida Sayeed is a Consultant Obstetrician and a gynaecological endoscopic, urogynaecological and robotic surgeon with 31 years of experience. She trained in endoscopy in Belgium, South Korea and the USA. Her work covers complex laparoscopic surgery, prolapse repair, long-standing infertility and high-risk pregnancies."
+    ],
+    "experience": "31 years",
+    "languages": "Malayalam, English, Hindi",
+    "education": [
+      "- MBBS (Lady Hardinge Medical College)\n- MD (KMC Mangalore)\n- Diploma in Endoscopy (Katholieke Universiteit, Belgium; University of Louisville, USA)\n- Diploma in Urogynaecology & MIS (Busan & Seoul, South Korea)"
+    ],
+    "journey": [
+      "- Assistant Professor, KMC Mangalore\n- Lecturer in OBGYN, Thrissur Medical College\n- Consultant & Honorary, District Govt. Hospital, Ernakulam\n- Cochin Hospital (1999–2020)\n- Consultant Urogynaecologist, Specialists' Hospital (2007–2023)\n- Silverline Hospital (2007–2020)"
+    ],
+    "expertise": [],
+    "interests": [
+      "- Laparoscopic surgery\n- Total mesh vaginoplasty for procidentia\n- Laparoscopic sling for prolapse (modified Lap Khanna's, pectopexy)\n- Infertility\n- High-risk pregnancy"
+    ],
+    "achievements": [
+      "- Around 2,000 laparoscopic sterilisations at government camps\n- Advanced endometriosis endoscopy training under Prof. Koninckx, Belgium\n- Advanced endoscopy in gynae oncology & urogynaecology, Seoul\n- Robotic laparoscopy training under Prof. Resad Pasic, Kentucky, USA\n- Robotic hands-on training on SSI Mantra and Da Vinci Si systems\n- Scientific papers at local and national Obs & Gynae forums"
+    ],
+    "research": [],
+    "memberships": [
+      "- COGS\n- FOGSI\n- IAGE\n- IUGA"
+    ],
+    "timings": "Mon–Fri, 10:00 AM – 3:00 PM and 4:30 PM – 6:00 PM · Sat, 11:00 AM – 5:00 PM (subject to OT timings)"
   },
   {
     "name": "Dr. Nithin Kailash",
     "department": "Pulmonology",
     "qualifications": "MBBS, MD (Pulmonology)",
-    "groups": ["broad-specialities"],
+    "groups": [
+      "broad-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
     "href": "#",
     "order": 24,
     "published": true,
@@ -453,15 +939,25 @@
       "alt": "Portrait of Dr. Nithin Kailash",
       "width": 660,
       "height": 570
-    }
+    },
+    "timings": "Mon–Sat, 9:30 AM – 1:00 PM"
   },
   {
     "name": "Prof. Dr. V.I. Paul",
     "department": "Dental & Maxillofacial Surgery",
     "qualifications": "BDS, MDS",
-    "groups": ["broad-specialities"],
+    "groups": [
+      "broad-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
     "href": "#",
     "order": 25,
     "published": true,
@@ -470,32 +966,73 @@
       "alt": "Portrait of Prof. Dr. V.I. Paul",
       "width": 660,
       "height": 570
-    }
+    },
+    "timings": "Mon–Sat, 9:00 AM – 11:00 AM"
   },
   {
-    "name": "Dr. Mohammed Sageer A.S.",
+    "name": "Dr. Mohamed Sageer",
     "department": "Dental & Maxillofacial Surgery",
     "qualifications": "BDS, MDS (Oral & Maxillofacial Surgery)",
-    "groups": ["broad-specialities"],
+    "groups": [
+      "broad-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
     "href": "#",
     "order": 26,
     "published": true,
     "image": {
       "src": "/images/doctors/sageer.png",
-      "alt": "Portrait of Dr. Mohammed Sageer A.S.",
+      "alt": "Portrait of Dr. Mohamed Sageer",
       "width": 660,
       "height": 570
-    }
+    },
+    "slug": "dr-mohamed-sageer",
+    "title": "Consultant, Dental / Oral & Maxillofacial Surgeon",
+    "intro": [
+      "Dr. Mohamed Sageer is a Consultant Dental and Oral & Maxillofacial Surgeon with 15 years of experience. He holds an MDS from Coorg Institute of Dental Sciences. He has trained in trauma management, surgical oncology, cleft and craniofacial surgery, and implant dentistry, and he founded the Dental and Maxillofacial Centre at Karothukuzhi Hospital."
+    ],
+    "experience": "15 years",
+    "languages": "Malayalam, English",
+    "education": [
+      "- BDS (Annoor Dental College)\n- MDS (Coorg Institute of Dental Sciences)",
+      "Training\n- Trauma management, Elite Mission Hospital, Thrissur\n- Surgical oncology, Regional Cancer Centre, Thiruvananthapuram\n- Immediate-loading cortical implantology\n- Certificate course in implant dentistry\n- Hair restoration, Trinity Aesthetic Academy\n- Cleft & craniofacial surgery"
+    ],
+    "journey": [
+      "- Consultant, Medicare Hospital\n- Consultant, Bharath Rural Hospital\n- Senior Resident, Govt. Medical College, Idukki\n- Consultant, Alpha ENT Head & Neck, Kaloor\n- Consultant & Founder, Dental and Maxillofacial Centre, Karothukuzhi Hospital"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [],
+    "research": [
+      "- Step-ladder protocol for treatment of cleft hypomaxilla (AOMSICON Kerala)\n- Role of piezosurgery in orthognathic surgery (Gnathopedia-1)\n- Publication on post-surgical oral prophylactic antibiotics vs antimicrobial suture placement\n- 3rd prize, Surgical Skill Competition, AOMSICON 2018, Kochi"
+    ],
+    "memberships": [],
+    "timings": "Mon–Sat, 11:00 AM – 5:00 PM"
   },
   {
     "name": "Dr. Sachin Suresh",
     "department": "ENT",
     "qualifications": "MBBS, MS (ENT)",
-    "groups": ["broad-specialities"],
+    "groups": [
+      "broad-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
     "href": "#",
     "order": 27,
     "published": true,
@@ -504,15 +1041,43 @@
       "alt": "Portrait of Dr. Sachin Suresh",
       "width": 660,
       "height": 570
-    }
+    },
+    "slug": "dr-sachin-suresh",
+    "title": "Consultant, ENT",
+    "intro": [
+      "Dr. Sachin Suresh is a Consultant in ENT with 10 years of experience. He holds an MS in ENT from Amrita Institute of Medical Sciences and an MBA in Hospital & Healthcare Management from BITS Pilani. He was a Senior Specialist at Aster Medcity for five years."
+    ],
+    "experience": "10 years",
+    "languages": "Malayalam, English, Hindi, Tamil",
+    "education": [
+      "- MBBS (Vinayaka Mission's Research Foundation)\n- MS ENT (Amrita Institute of Medical Sciences & Research Centre)\n- MBA Hospital & Healthcare Management (BITS Pilani)"
+    ],
+    "journey": [
+      "- Senior Specialist, Aster Medcity (2016–2021)\n- Consultant, Kinder Multispeciality Hospital (2021–2022)\n- Consultant, Sree Sudheendra Medical Mission (2022 – present)"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [],
+    "research": [],
+    "memberships": [],
+    "timings": "Mon–Sat, 4:30 PM – 5:30 PM"
   },
   {
     "name": "Dr. Melwin Tom",
     "department": "ENT",
     "qualifications": "MBBS, MS (ENT)",
-    "groups": ["broad-specialities"],
+    "groups": [
+      "broad-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
     "href": "#",
     "order": 28,
     "published": true,
@@ -521,15 +1086,46 @@
       "alt": "Portrait of Dr. Melwin Tom",
       "width": 660,
       "height": 570
-    }
+    },
+    "slug": "dr-melwin-tom",
+    "title": "Consultant ENT Surgeon",
+    "intro": [
+      "Dr. Melwin Tom is a Consultant ENT Surgeon with 16 years of experience. She holds an MS in ENT from Pushpagiri Medical College, Thiruvalla. She has published in international otolaryngology journals and is a member of the Association of Otolaryngologists of India (AOI)."
+    ],
+    "experience": "16 years",
+    "languages": "Malayalam, English, Hindi",
+    "education": [
+      "- MBBS (Govt. Medical College, Thrissur)\n- MS ENT (Pushpagiri Medical College, Thiruvalla)"
+    ],
+    "journey": [
+      "- Consultant ENT Surgeon at St. Thomas Hospital, Malakara, Chengannur\n- Kinder Multispeciality Hospital\n- IGCH"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [],
+    "research": [
+      "- Acta Scientific Otolaryngology\n- International Journal of Otorhinolaryngology and Head & Neck Surgery\n- Medplus – International Journal of ENT"
+    ],
+    "memberships": [
+      "- AOI Kochi\n- AOI National"
+    ],
+    "timings": "Mon–Sat, 10:30 AM – 2:00 PM"
   },
   {
     "name": "Dr. Miriyam Joseph",
     "department": "Psychiatry",
     "qualifications": "MBBS, MD (Psychiatry)",
-    "groups": ["broad-specialities"],
+    "groups": [
+      "broad-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
     "href": "#",
     "order": 29,
     "published": true,
@@ -538,15 +1134,21 @@
       "alt": "Portrait of Dr. Miriyam Joseph",
       "width": 660,
       "height": 570
-    }
+    },
+    "timings": "Mon–Fri, 10:00 AM – 2:00 PM"
   },
   {
     "name": "Dr. Bavij Balan",
     "department": "Psychiatry",
     "qualifications": "MBBS, DPM, PGD (Child Psychology), PGD (Counselling Psychology), Fellowship in Family Medicine (AFPI)",
-    "groups": ["broad-specialities"],
+    "groups": [
+      "broad-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Tuesday",
+      "Thursday"
+    ],
     "href": "#",
     "order": 30,
     "published": true,
@@ -555,32 +1157,66 @@
       "alt": "Portrait of Dr. Bavij Balan",
       "width": 660,
       "height": 570
-    }
+    },
+    "timings": "Tue, Thu, 4:00 PM – 6:00 PM"
   },
   {
-    "name": "Dr. Narayanan Harimohan",
+    "name": "Dr. N. Hari Mohan",
     "department": "Palliative Medicine",
     "qualifications": "MBBS, DMRT (Dip. in Medical Radiotherapy), CCPPM (Certificate Course in Pain & Palliative Medicine), Fellowship in Palliative Medicine",
-    "groups": ["broad-specialities"],
+    "groups": [
+      "broad-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Tuesday",
+      "Thursday",
+      "Friday"
+    ],
     "href": "#",
     "order": 31,
     "published": true,
     "image": {
       "src": "/images/doctors/narayanan.png",
-      "alt": "Portrait of Dr. Narayanan Harimohan",
+      "alt": "Portrait of Dr. N. Hari Mohan",
       "width": 660,
       "height": 570
-    }
+    },
+    "slug": "dr-n-hari-mohan",
+    "title": "Consultant, Pain and Palliative Care",
+    "intro": [
+      "Dr. N. Hari Mohan is a Consultant in Pain and Palliative Care with 43 years of experience in medicine. He has worked in medical oncology and haematology in India, the UAE and Brunei, and has published work in haematology through the American Society of Hematology (ASH). He has been with IGCH since 2021."
+    ],
+    "experience": "43 years",
+    "languages": "Malayalam, English, Tamil",
+    "education": [
+      "- MBBS (Kilpauk Medical College, Chennai)\n- DMRT (Madras Medical College)\n- CCPPM (Amrita Institute, Kochi)\n- Fellowship in Palliative Medicine (Christian Medical Association of India)"
+    ],
+    "journey": [
+      "- Medical Oncology, Lakeshore Hospital, Kochi (2003–2007)\n- Medical Oncology & Haematology, Tawam Hospital, Al Ain, UAE (2007–2013)\n- Brunei Cancer Centre, Brunei (2013–2018)\n- Pain & Palliation, Lakeshore Hospital (2018–2020)\n- IGCH (2021 – present)"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [
+      "- Published papers in haematology (ASH)\n- Poster and oral presentations at pain conferences\n- Lectures for healthcare workers and the public\n- Course in healthcare communication\n- Certified physician trainer in electronic medical records"
+    ],
+    "research": [],
+    "memberships": [],
+    "timings": "Tue, Thu, Fri, 11:00 AM – 3:00 PM"
   },
   {
     "name": "Dr. Elizabeth K. Paul",
     "department": "Dermatology",
     "qualifications": "MBBS, MD (Venereology & Leprosy)",
-    "groups": ["broad-specialities"],
+    "groups": [
+      "broad-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Wednesday",
+      "Thursday",
+      "Saturday"
+    ],
     "href": "#",
     "order": 32,
     "published": true,
@@ -589,15 +1225,43 @@
       "alt": "Portrait of Dr. Elizabeth K. Paul",
       "width": 660,
       "height": 570
-    }
+    },
+    "slug": "dr-elizabeth-k-paul",
+    "title": "Senior Consultant Dermatologist",
+    "intro": [
+      "Dr. Elizabeth K. Paul is a Senior Consultant Dermatologist with 23 years of experience, and has been with IGCH since 2003. She holds an MD in Dermatology, Venereology and Leprosy from Rajah Muthiah Medical College, Annamalai University. She also consults at hospitals across the Kochi region."
+    ],
+    "experience": "23 years",
+    "languages": "Malayalam, English",
+    "education": [
+      "- MBBS (JJM Medical College, Davangere)\n- MD (DVL) – Dermatology, Venereology & Leprosy (Rajah Muthiah Medical College, Annamalai University)"
+    ],
+    "journey": [
+      "- IGCH (2003 – present)\n- Salvation Army EB Hospital, Varikoli, Puthencruz (2016 – present)\n- Silverline Hospital, Kadavanthra\n- Earlier at Tata Hospital, Chottanikkara, and KIMS, Kochi"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [],
+    "research": [],
+    "memberships": [],
+    "timings": "Wed, Thu, Sat, 11:00 AM – 1:00 PM"
   },
   {
     "name": "Dr. Aleyamma Thomas",
     "department": "Ophthalmology",
     "qualifications": "MBBS, MS (Ophthalmology)",
-    "groups": ["broad-specialities"],
+    "groups": [
+      "broad-specialities"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
     "href": "#",
     "order": 33,
     "published": true,
@@ -606,7 +1270,28 @@
       "alt": "Portrait of Dr. Aleyamma Thomas",
       "width": 660,
       "height": 570
-    }
+    },
+    "slug": "dr-aleyamma-thomas",
+    "title": "Consultant Ophthalmologist",
+    "intro": [
+      "Dr. Aleyamma Thomas is a Consultant Ophthalmologist with 35 years of experience in eye care. She holds a Diploma and an MS in Ophthalmology from Government Medical College, Kottayam. She has been with IGCH since 2017, after more than two decades with Insurance Medical Services, Kerala, and roles at Government Medical College, Kochi, and ESI Hospital."
+    ],
+    "experience": "35 years",
+    "languages": "Malayalam, English",
+    "education": [
+      "- MBBS (Govt. Medical College, Alappuzha)\n- Diploma in Ophthalmology and MS Ophthalmology (Govt. Medical College, Kottayam)"
+    ],
+    "journey": [
+      "- Insurance Medical Officer & Specialist in Ophthalmology, Insurance Medical Services, Kerala (1986–2008)\n- Consultant, St. James Hospital, Chalakudy (2008–2012)\n- Senior Resident, Govt. Medical College, Kochi (2012–2016)\n- Specialist, ESI Hospital, Udyogamandal (2016–2017)\n- Consultant, IGCH (2017 – present)"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [],
+    "research": [],
+    "memberships": [
+      "- Indian Medical Association\n- Kerala State Ophthalmological Society\n- All India Ophthalmological Society"
+    ],
+    "timings": "Mon–Sat, 10:00 AM – 12:00 PM"
   },
   {
     "name": "Dr. Asha Mathew",
@@ -629,9 +1314,14 @@
     "name": "Mrs. Maya B. Nair",
     "department": "Clinical Psychology",
     "qualifications": "BSc, MSc in Psychiatric Medicine, MSc in Clinical Psychology, MPhil in Clinical Psychology",
-    "groups": ["clinical-support"],
+    "groups": [
+      "clinical-support"
+    ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Monday",
+      "Wednesday"
+    ],
     "href": "#",
     "order": 35,
     "published": true,
@@ -640,13 +1330,16 @@
       "alt": "Portrait of Mrs. Maya B. Nair",
       "width": 660,
       "height": 570
-    }
+    },
+    "timings": "Mon, Wed, 10:00 AM – 1:00 PM"
   },
   {
     "name": "Mrs. K.P. Sajina",
     "department": "Clinical Psychology",
     "qualifications": "PG Diploma in Guidance & Counselling, MA, MPhil (Counselling & Guidance)",
-    "groups": ["clinical-support"],
+    "groups": [
+      "clinical-support"
+    ],
     "featured": false,
     "days": [],
     "href": "#",
@@ -657,7 +1350,9 @@
     "name": "Mr. Anoob Jacob John",
     "department": "Physiotherapy",
     "qualifications": "Bachelor of Physiotherapy (BPT)",
-    "groups": ["clinical-support"],
+    "groups": [
+      "clinical-support"
+    ],
     "featured": false,
     "days": [],
     "href": "#",
@@ -668,7 +1363,9 @@
     "name": "Mrs. Alphonsa Prabha Soloman",
     "department": "Dietetics",
     "qualifications": "MSc (Food & Nutrition)",
-    "groups": ["clinical-support"],
+    "groups": [
+      "clinical-support"
+    ],
     "featured": false,
     "days": [],
     "href": "#",
@@ -685,11 +1382,721 @@
     "name": "Mrs. Susan Roby",
     "department": "Dietetics",
     "qualifications": "BSc, PG Diploma in Dietetics",
-    "groups": ["clinical-support"],
+    "groups": [
+      "clinical-support"
+    ],
     "featured": false,
     "days": [],
     "href": "#",
     "order": 39,
     "published": true
+  },
+  {
+    "name": "Dr. Sobin S. Joseph",
+    "department": "Cardiology",
+    "qualifications": "MBBS, MD, DM Cardiology",
+    "groups": [
+      "super-specialities"
+    ],
+    "featured": false,
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "href": "#",
+    "order": 40,
+    "published": true,
+    "slug": "dr-sobin-s-joseph",
+    "title": "Consultant Interventional Cardiologist",
+    "intro": [
+      "Dr. Sobin S. Joseph is a Consultant Interventional Cardiologist with 6 years of experience in cardiology. He holds an MD from Government Medical College, Thanjavur, and a DM in Cardiology from Government Medical College, Thiruvananthapuram. He has worked as a consultant cardiologist in Muvattupuzha and Kothamangalam."
+    ],
+    "experience": "6 years",
+    "languages": "Malayalam, English, Tamil",
+    "education": [
+      "- MBBS (Govt. Medical College, Thrissur)\n- MD (Govt. Medical College, Thanjavur)\n- DM Cardiology (Govt. Medical College, Thiruvananthapuram)"
+    ],
+    "journey": [
+      "- Senior Resident, Thiruvananthapuram Medical College (2020–2021)\n- Consultant Cardiologist, Nirmala Medical Centre, Muvattupuzha (2021–2023)\n- Consultant Cardiologist, MBMM Hospital, Kothamangalam (2023–2026)"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [],
+    "research": [],
+    "memberships": [],
+    "timings": "Mon–Sat, 10:00 AM – 5:00 PM"
+  },
+  {
+    "name": "Dr. Abraham Kurian",
+    "department": "General Medicine",
+    "qualifications": "MBBS, MD",
+    "groups": [
+      "broad-specialities"
+    ],
+    "featured": false,
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "href": "#",
+    "order": 41,
+    "published": true,
+    "slug": "dr-abraham-kurian",
+    "title": "Senior Consultant Physician, Internal Medicine",
+    "intro": [
+      "Dr. Abraham Kurian is a Senior Consultant Physician in Internal Medicine with 34 years of practice in Kerala and Kuwait. He was Head of Internal Medicine at TMM Hospital, Thiruvalla, for 11 years and is a member of the DNB exam panel. He is specially trained in hyperbaric oxygen therapy (HBOT), and his special interests are snake-bite care and allergic asthma."
+    ],
+    "experience": "34 years",
+    "languages": "Malayalam, English, Hindi, Tamil, Arabic, Telugu, Kannada, Urdu, Armenian",
+    "education": [
+      "- MBBS (Medical College, Alappuzha)\n- MD (KMC Mangalore)"
+    ],
+    "journey": [
+      "- Consultant Physician & HOD, TMM Hospital, Thiruvalla\n- Consultant Physician & HOD, St. John's Hospital, Kattappana\n- Consultant Physician, SH Medical Centre, Kottayam\n- HOD & Consultant Physician, Poyanil Hospital, Kozhencherry\n- Global Medical Clinic, Kuwait"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [
+      "- Member, DNB exam panel\n- Specially trained in HBOT for chronic diabetic ulcers, stroke, migraine and more\n- 34 years of experience treating snake bites\n- Allergic asthma and allergic disorders, including immunoglobulin therapy"
+    ],
+    "research": [],
+    "memberships": [],
+    "timings": "Mon–Fri, 9:00 AM – 3:00 PM · Sat, 9:00 AM – 2:00 PM"
+  },
+  {
+    "name": "Dr. Anila Jose",
+    "department": "General Medicine",
+    "qualifications": "MBBS, MD General Medicine, DNB General Medicine, Fellowship in Diabetes Mellitus, MNAMS",
+    "groups": [
+      "broad-specialities"
+    ],
+    "featured": false,
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "href": "#",
+    "order": 42,
+    "published": true,
+    "slug": "dr-anila-jose",
+    "title": "Consultant Physician, General Medicine",
+    "intro": [
+      "Dr. Anila Jose is a Consultant Physician in General Medicine with 6 years of post-MD experience. She holds MD and DNB degrees in General Medicine, a Fellowship in Diabetes Mellitus from the Royal Liverpool Academy (UK), and MNAMS. She has taught as an Assistant and Associate Professor, and has published and presented research at national and international level."
+    ],
+    "experience": "6 years post-MD",
+    "languages": "Malayalam, English, Hindi, Tamil, Kannada",
+    "education": [
+      "- MBBS (Jubilee Mission Medical College, Thrissur)\n- MD General Medicine (Kempegowda Institute of Medical Sciences, Bengaluru)\n- DNB General Medicine\n- Fellowship in Diabetes Mellitus (Royal Liverpool Academy, UK)\n- MNAMS"
+    ],
+    "journey": [
+      "- Senior Resident, General Medicine, SNIMS\n- Senior Resident, General Medicine, Wenlock Hospital, Mangalore\n- Assistant Professor and Associate Professor, General Medicine"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [
+      "- Integrated diploma in food, nutrition & dietetic management (NHCA, Singapore)\n- Poster presentations at national and international conferences\n- National and international research publications\n- Member, IMA"
+    ],
+    "research": [],
+    "memberships": [],
+    "timings": "Mon–Sat, 10:00 AM – 1:30 PM and 2:30 PM – 4:30 PM (Fri afternoon until 4:00 PM)"
+  },
+  {
+    "name": "Dr. Rashi Kurup",
+    "department": "General Medicine",
+    "qualifications": "MBBS, DNB Family Medicine, CCEBDM, MRCGP",
+    "groups": [
+      "broad-specialities"
+    ],
+    "featured": false,
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "href": "#",
+    "order": 43,
+    "published": true,
+    "slug": "dr-rashi-kurup",
+    "title": "Consultant Physician, Family Medicine",
+    "intro": [
+      "Dr. Rashi Kurup is a Consultant Physician in Family Medicine with 9 years of experience. She holds a DNB in Family Medicine and MRCGP (UK), and is a Member of the Royal College of General Practitioners. She has worked as a consultant with the World Health Organization, and received the Golden Salute Award for her service during the COVID-19 pandemic."
+    ],
+    "experience": "9 years",
+    "languages": "Malayalam, English, Hindi",
+    "education": [
+      "- MBBS (Mahatma Gandhi Medical College, Jaipur)\n- DNB Family Medicine (Medical Trust Hospital, Ernakulam)\n- CCEBDM (Public Health Foundation of India)\n- MRCGP (Royal College of General Practitioners, UK)"
+    ],
+    "journey": [
+      "- Senior Resident, Medical Trust Hospital (2018–2019)\n- Consultant, Govt. COVID Apex Centre (2020–2021)\n- Consultant, World Health Organization (2021–2022)\n- Consultant, City Hospital (2022–2025)"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [
+      "- Member, Royal College of General Practitioners (UK)\n- Golden Salute Award for COVID-19 service\n- President, AFPI (Ernakulam District)"
+    ],
+    "research": [],
+    "memberships": [],
+    "timings": "Mon–Fri, 10:00 AM – 1:30 PM and 4:30 PM – 6:30 PM · Sat, 10:00 AM – 1:30 PM"
+  },
+  {
+    "name": "Dr. Balachandran Chanayil",
+    "department": "General & Laparoscopic Surgery",
+    "qualifications": "MBBS, MS General Surgery, MCh Paediatric Surgery",
+    "groups": [
+      "broad-specialities"
+    ],
+    "featured": false,
+    "days": [],
+    "href": "#",
+    "order": 44,
+    "published": true,
+    "slug": "dr-balachandran-chanayil",
+    "title": "Paediatric & General Surgeon",
+    "intro": [
+      "Dr. Balachandran Chanayil is a surgeon in Paediatric Surgery and General Surgery. He holds an MS in General Surgery from Bombay University and an MCh in Paediatric Surgery from Calicut University."
+    ],
+    "languages": "",
+    "education": [
+      "- MBBS (Poona University)\n- MS General Surgery (Bombay University)\n- MCh Paediatric Surgery (Calicut University)"
+    ],
+    "journey": [],
+    "expertise": [],
+    "interests": [],
+    "achievements": [],
+    "research": [],
+    "memberships": [],
+    "timings": ""
+  },
+  {
+    "name": "Dr. Saj Sreejesh",
+    "department": "Orthopaedics",
+    "qualifications": "MBBS and MS Ortho",
+    "groups": [
+      "broad-specialities"
+    ],
+    "featured": false,
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "href": "#",
+    "order": 45,
+    "published": true,
+    "slug": "dr-saj-sreejesh",
+    "title": "Consultant, Orthopaedics",
+    "intro": [
+      "Dr. Saj Sreejesh is a Consultant in Orthopaedics with 9 years of experience. He holds an MS in Orthopaedics from A.J. Institute of Medical Sciences, with fellowships in joint replacement (Dr. L.H. Hiranandani Hospital, Mumbai) and arthroscopy (MOSC, Kolenchery). He is a member of the Indian Arthroscopy Association."
+    ],
+    "experience": "9 years",
+    "languages": "Malayalam, English, Hindi",
+    "education": [
+      "- MBBS and MS Ortho (A.J. Institute of Medical Sciences)"
+    ],
+    "journey": [
+      "- Fellow in Joint Replacement, Dr. L.H. Hiranandani Hospital, Powai, Mumbai\n- Assistant Professor, Al Azhar Medical College, Thodupuzha (2020–2022)\n- Junior Consultant, Medical Trust Hospital, Ernakulam (2022–2023)\n- Fellow in Arthroscopy, MOSC Hospital, Kolenchery (2024–2025)"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [],
+    "research": [],
+    "memberships": [
+      "- Indian Medical Association\n- Indian Orthopaedic Association\n- Kerala Orthopaedic Association\n- Indian Arthroscopy Association"
+    ],
+    "timings": "Mon–Sat, 9:00 AM – 1:00 PM and 2:00 PM – 4:00 PM"
+  },
+  {
+    "name": "Dr. Ann George",
+    "department": "Obstetrics & Gynaecology",
+    "qualifications": "MBBS and MS OBG",
+    "groups": [
+      "broad-specialities"
+    ],
+    "featured": false,
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "href": "#",
+    "order": 46,
+    "published": true,
+    "slug": "dr-ann-george",
+    "title": "Consultant Gynaecologist",
+    "intro": [
+      "Dr. Ann George is a Consultant Gynaecologist with about 7 years of experience. She did her MBBS and MS (OBG) at Pondicherry Institute of Medical Sciences. Before joining IGCH in June 2026, she worked at Aster Medcity and Medical Trust Hospital, Kochi."
+    ],
+    "experience": "7 years",
+    "languages": "Malayalam, English, Tamil",
+    "education": [
+      "- MBBS and MS OBG (Pondicherry Institute of Medical Sciences)"
+    ],
+    "journey": [
+      "- Specialist, Aster Medcity, Kochi (2020–2022)\n- Junior Consultant, Medical Trust Hospital, Kochi (2023–2026)\n- Consultant, IGCH (2026 – present)"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [],
+    "research": [],
+    "memberships": [],
+    "timings": "Mon–Sat, 10:00 AM – 2:00 PM"
+  },
+  {
+    "name": "Dr. Ashrin A. Naushad",
+    "department": "Paediatrics",
+    "qualifications": "MBBS, MD Paediatrics, IAP Fellowship in Neonatology",
+    "groups": [
+      "broad-specialities"
+    ],
+    "featured": false,
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "href": "#",
+    "order": 47,
+    "published": true,
+    "slug": "dr-ashrin-a-naushad",
+    "title": "Consultant, Paediatrics & Neonatology",
+    "intro": [
+      "Dr. Ashrin A. Naushad is a Consultant in Paediatrics & Neonatology with 7 years of experience. She holds an MD in Paediatrics and an IAP Fellowship in Neonatology, and her PG thesis was judged the best in Kerala in 2019. At Lourdes Hospital, she was part of the team that cared for South-East Asia's smallest baby (350 g, born at 23 weeks) in 2024."
+    ],
+    "experience": "7 years",
+    "languages": "Malayalam, English",
+    "education": [
+      "- MBBS (Amrita Institute of Medical Sciences)\n- MD Paediatrics (Sree Gokulam Medical College)\n- IAP Fellowship in Neonatology (Ernakulam Medical Centre)"
+    ],
+    "journey": [
+      "- Senior Resident, Al-Azhar Super Speciality Hospital (2020)\n- Fellow in Neonatology, Ernakulam Medical Centre (2021)\n- Consultant, Lourdes Hospital, Kochi (2022–2026)"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [
+      "- Best PG thesis in Kerala State (2019)\n- 2nd prize, paper presentation, PEDICON 2019\n- Part of the team that cared for South-East Asia's smallest baby (350 g, 23 weeks) at Lourdes Hospital (2024)\n- Trained in the NNF SONIC course (echo, neurosonogram)"
+    ],
+    "research": [
+      "- Perinatal testicular torsion – not an uncommon entity (IJCH)\n- Serum zinc levels in children admitted with pneumonia in a tertiary care hospital in India"
+    ],
+    "memberships": [
+      "- Indian Academy of Pediatrics (IAP)\n- National Neonatology Forum (NNF)\n- Indian Medical Association (IMA)"
+    ],
+    "timings": "Mon–Sat, 9:30 AM – 1:00 PM and 4:30 PM – 6:30 PM"
+  },
+  {
+    "name": "Dr. Sajo K.G.",
+    "department": "ENT",
+    "qualifications": "MBBS, DLO, Fellowship in Skull Base Surgery",
+    "groups": [
+      "broad-specialities"
+    ],
+    "featured": false,
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday"
+    ],
+    "href": "#",
+    "order": 48,
+    "published": true,
+    "slug": "dr-sajo-k-g",
+    "title": "Senior Consultant, ENT, Head & Neck Surgeon",
+    "intro": [
+      "Dr. Sajo K.G. is a Senior Consultant ENT, Head & Neck Surgeon with 21 years of experience. He trained in skull base surgery in Graz, Austria, and was the first skull base surgeon in Kerala Health Services. During 20 years as a Consultant at General Hospital, Ernakulam, he performed the highest number of ear, nose, head & neck and laryngeal surgeries in Kerala Health Services."
+    ],
+    "experience": "21 years",
+    "languages": "Malayalam, English",
+    "education": [
+      "- MBBS (Thiruvananthapuram)\n- DLO (Kottayam)\n- Fellowship in Skull Base Surgery (Graz, Austria)"
+    ],
+    "journey": [
+      "- Consultant, General Hospital, Ernakulam (2005–2025)"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [
+      "- First skull base surgeon in Kerala Health Services\n- Highest number of ear, nose, head & neck and laryngeal surgeries in Kerala Health Services"
+    ],
+    "research": [],
+    "memberships": [],
+    "timings": "Mon–Thu, 9:30 AM – 1:00 PM"
+  },
+  {
+    "name": "Dr. Haseena Muhammed",
+    "department": "Emergency Medicine",
+    "qualifications": "MBBS",
+    "groups": [
+      "clinical-support"
+    ],
+    "featured": false,
+    "days": [],
+    "href": "#",
+    "order": 49,
+    "published": true,
+    "slug": "dr-haseena-muhammed",
+    "title": "Director Board Member · In charge, Emergency Department",
+    "intro": [
+      "Dr. Haseena Muhammed is a member of IGCH's Board of Directors and has headed the Emergency Department since 2022. She has 35 years in public health service, rising from Assistant Surgeon to District Medical Officer, Ernakulam. As Superintendent of District Hospital, Aluva, she started the first dialysis unit in Kerala's government sector."
+    ],
+    "experience": "35 years",
+    "languages": "Malayalam, English",
+    "education": [
+      "- MBBS (Medical College, Kottayam)"
+    ],
+    "journey": [
+      "- Assistant Surgeon / Medical Officer in charge, primary health centres, Ernakulam (1992–2007)\n- Civil Surgeon & Superintendent, District Hospital, Aluva (2007–2010)\n- Deputy Director & Additional District Medical Officer, Ernakulam (2010–2013)\n- Additional Director & District Medical Officer, Ernakulam (2013–2015)\n- District Programme Manager, National Health Mission, Ernakulam\n- Medical Officer, Dialysis Unit, District Hospital, Aluva (2017–2022)\n- Director Board Member, IGCH (2017 – present)"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [
+      "- Started the first government-sector dialysis unit at District Hospital, Aluva, a milestone in Kerala's public healthcare"
+    ],
+    "research": [],
+    "memberships": [],
+    "timings": "Emergency Department"
+  },
+  {
+    "name": "Dr. Megha Sajeendran",
+    "department": "Emergency Medicine",
+    "qualifications": "MBBS, MD Emergency Medicine",
+    "groups": [
+      "clinical-support"
+    ],
+    "featured": false,
+    "days": [],
+    "href": "#",
+    "order": 50,
+    "published": true,
+    "slug": "dr-megha-sajeendran",
+    "title": "Consultant, Emergency Medicine",
+    "intro": [
+      "Dr. Megha Sajeendran is a Consultant in Emergency Medicine with 13 years of experience. She holds an MD in Emergency Medicine from Government Medical College, Kannur. She has trained in trauma care at the JPN Apex Trauma Centre, AIIMS, and in critical care at Sir Ganga Ram Hospital, New Delhi, and is certified in advanced life support."
+    ],
+    "experience": "13 years",
+    "languages": "Malayalam, English, Hindi",
+    "education": [
+      "- MBBS (Yenepoya Medical College)\n- MD Emergency Medicine (Govt. Medical College, Kannur)",
+      "Training\n- JPN Apex Trauma Centre, AIIMS New Delhi\n- Observership in Critical Care Medicine, Sir Ganga Ram Hospital, New Delhi",
+      "Certifications\n- ATLS\n- BLS & ACLS\n- PALS\n- Laerdal Faculty Development Program on Simulation in Healthcare"
+    ],
+    "journey": [
+      "- Junior Resident, CVTS Department, Kannur Medical College\n- Assistant Surgeon / Medical Officer, Govt. CHC\n- Senior Resident, Chettinad Academy of Research and Education, Tamil Nadu (2021–2023)"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [],
+    "research": [],
+    "memberships": [],
+    "timings": "Emergency Department"
+  },
+  {
+    "name": "Dr. Ajin M.B.",
+    "department": "Emergency Medicine",
+    "qualifications": "MBBS, MRCEM",
+    "groups": [
+      "clinical-support"
+    ],
+    "featured": false,
+    "days": [],
+    "href": "#",
+    "order": 51,
+    "published": true,
+    "slug": "dr-ajin-m-b",
+    "title": "Consultant, Emergency Medicine",
+    "intro": [
+      "Dr. Ajin M.B. is a Consultant in Emergency Medicine with 7 years of experience. He holds MRCEM from the Royal College of Emergency Medicine (UK) and is registered with the UK's General Medical Council. He is certified in ACLS, BLS, ATLS and PALS."
+    ],
+    "experience": "7 years",
+    "languages": "Malayalam, English, Hindi",
+    "education": [
+      "- MBBS (MOSC Medical College, Kolenchery)\n- MRCEM (Royal College of Emergency Medicine, UK)",
+      "Certifications\n- ACLS\n- BLS\n- ATLS\n- PALS"
+    ],
+    "journey": [],
+    "expertise": [],
+    "interests": [],
+    "achievements": [],
+    "research": [],
+    "memberships": [],
+    "timings": "Emergency Department"
+  },
+  {
+    "name": "Dr. Vishaka Suvarna John",
+    "department": "Emergency Medicine",
+    "qualifications": "MBBS",
+    "groups": [
+      "clinical-support"
+    ],
+    "featured": false,
+    "days": [],
+    "href": "#",
+    "order": 52,
+    "published": true,
+    "slug": "dr-vishaka-suvarna-john",
+    "title": "CMO, Emergency Medicine",
+    "intro": [
+      "Dr. Vishaka Suvarna John is a Casualty Medical Officer (CMO) in Emergency Medicine with 6 years of experience, and has served in IGCH's emergency room since March 2023. She earned her MBBS at JNMC, Wardha. Before IGCH, she worked in hospital and ICU care, including with the National Health Mission."
+    ],
+    "experience": "6 years",
+    "languages": "Malayalam, English, Hindi, Tamil",
+    "education": [
+      "- MBBS (JNMC, Wardha)"
+    ],
+    "journey": [
+      "- RMO, Future Ace Hospital\n- ICU Medical Officer, National Health Mission (2021–2022)\n- CMO, Emergency Room, IGCH (2023 – present)"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [],
+    "research": [],
+    "memberships": [],
+    "timings": "Emergency Department"
+  },
+  {
+    "name": "Dr. Thomas Peter",
+    "department": "Emergency Medicine",
+    "qualifications": "BA Psychology, MBBS",
+    "groups": [
+      "clinical-support"
+    ],
+    "featured": false,
+    "days": [],
+    "href": "#",
+    "order": 53,
+    "published": true,
+    "slug": "dr-thomas-peter",
+    "title": "Casualty Medical Officer, Emergency Department",
+    "intro": [
+      "Dr. Thomas Peter is a Casualty Medical Officer in the Emergency Department and is currently an MRCEM trainee at IGCH. He won the ED Talk at the Kerala Emergency Medicine Conference (KEMS 2.0, 2026). He also received the Good Samaritan Award from the Amenity Lifeline Emergency Response Team (ALERT)."
+    ],
+    "experience": "3 years",
+    "languages": "Malayalam, English, Hindi, Tamil",
+    "education": [
+      "- BA Psychology (University of Perpetual Help System DALTA, Philippines)\n- MBBS (Jonelta Foundation School of Medicine, University of Perpetual Help System DALTA, Philippines)"
+    ],
+    "journey": [
+      "- Medical Officer, Manipal Hospital, Varthur, Karnataka (2021–2022)\n- CRMI, General Hospital, Ernakulam (2022–2023)\n- Casualty Medical Officer, IGCH (2023 – present)"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [
+      "- Winner, ED Talk – KEMS 2.0, Thiruvananthapuram (2026)\n- Poster presentation, KEMS 2.0 (2026)\n- Good Samaritan Award, ALERT"
+    ],
+    "research": [],
+    "memberships": [],
+    "timings": "Emergency Department"
+  },
+  {
+    "name": "Dr. Gopikrishnan G.",
+    "department": "Emergency Medicine",
+    "qualifications": "MBBS",
+    "groups": [
+      "clinical-support"
+    ],
+    "featured": false,
+    "days": [],
+    "href": "#",
+    "order": 54,
+    "published": true,
+    "slug": "dr-gopikrishnan-g",
+    "title": "MRCEM Resident / CMO, Emergency Department",
+    "intro": [
+      "Dr. Gopikrishnan G. is a CMO and MRCEM Resident in the Emergency Department. He earned his MBBS at MOSC Medical College, Kolenchery. He has worked in emergency departments in Kerala and Chhattisgarh, and is certified in BLS, ACLS and PALS."
+    ],
+    "languages": "Malayalam, English, Hindi",
+    "education": [
+      "- MBBS (MOSC Medical College, Kolenchery)",
+      "Certifications\n- BLS\n- ACLS\n- PALS"
+    ],
+    "journey": [
+      "- RMO, Emergency, St. Joseph's Hospital Trust, Manjummel\n- RMO, Emergency, Springfields KMC Hospital, Kongorpilly\n- GDMO, Emergency, NMDC Apollo Central Hospital, Bacheli, Dantewada, Chhattisgarh (2024–2025)\n- RMO, Emergency, Kinder Multispeciality Hospital, Kochi (2026)"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [],
+    "research": [],
+    "memberships": [],
+    "timings": "Emergency Department"
+  },
+  {
+    "name": "Dr. John B. Mattappillil",
+    "department": "Emergency Medicine",
+    "qualifications": "MBBS",
+    "groups": [
+      "clinical-support"
+    ],
+    "featured": false,
+    "days": [],
+    "href": "#",
+    "order": 55,
+    "published": true,
+    "slug": "dr-john-b-mattappillil",
+    "title": "CMO, Emergency Medicine",
+    "intro": [
+      "Dr. John B. Mattappillil is a Casualty Medical Officer (CMO) in Emergency Medicine with 4 years of experience, and has been with IGCH since 2024. He earned his MBBS at MOSC Medical College, Kolenchery, where he also served as CMO."
+    ],
+    "experience": "4 years",
+    "languages": "Malayalam, English, Hindi, Tamil",
+    "education": [
+      "- MBBS (MOSC Medical College, Kolenchery)"
+    ],
+    "journey": [
+      "- CMO, MOSC (2022–2023)\n- CMO, IGCH (2024 – present)"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [],
+    "research": [],
+    "memberships": [],
+    "timings": "Emergency Department"
+  },
+  {
+    "name": "Dr. Sanju Saji",
+    "department": "Emergency Medicine",
+    "qualifications": "MBBS",
+    "groups": [
+      "clinical-support"
+    ],
+    "featured": false,
+    "days": [],
+    "href": "#",
+    "order": 56,
+    "published": true,
+    "slug": "dr-sanju-saji",
+    "title": "Medical Officer, Emergency",
+    "intro": [
+      "Dr. Sanju Saji is a Medical Officer in the Emergency Department. He earned his MBBS at Sri Siddhartha Medical College, Tumkur, and previously worked as a Medical Officer at Manipal Hospital, Sarjapur, Bengaluru."
+    ],
+    "languages": "Malayalam, English, Hindi",
+    "education": [
+      "- MBBS (Sri Siddhartha Medical College, Tumkur)"
+    ],
+    "journey": [
+      "- Medical Officer, Manipal Hospital, Sarjapur, Bengaluru (2024–2025)"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [],
+    "research": [],
+    "memberships": [],
+    "timings": "Emergency Department"
+  },
+  {
+    "name": "Dr. Chandrasekharan Nair Vijesh",
+    "department": "Medical Oncology",
+    "qualifications": "",
+    "groups": [
+      "super-specialities"
+    ],
+    "featured": false,
+    "days": [
+      "Monday",
+      "Thursday"
+    ],
+    "href": "#",
+    "order": 57,
+    "published": true,
+    "slug": "dr-chandrasekharan-nair-vijesh",
+    "timings": "Mon, Thu"
+  },
+  {
+    "name": "Dr. Sisha Liz Abraham",
+    "department": "Surgical Oncology",
+    "qualifications": "",
+    "groups": [
+      "super-specialities"
+    ],
+    "featured": false,
+    "days": [
+      "Tuesday",
+      "Friday"
+    ],
+    "href": "#",
+    "order": 58,
+    "published": true,
+    "slug": "dr-sisha-liz-abraham",
+    "timings": "Tue, Fri, 3:00 PM – 5:00 PM"
+  },
+  {
+    "name": "Dr. Geo Paul C.",
+    "department": "Cardiothoracic & Vascular Surgery",
+    "qualifications": "",
+    "groups": [
+      "super-specialities"
+    ],
+    "featured": false,
+    "days": [],
+    "href": "#",
+    "order": 59,
+    "published": true,
+    "slug": "dr-geo-paul-c"
+  },
+  {
+    "name": "Dr. Anagha Rajiv",
+    "department": "Neurology",
+    "qualifications": "",
+    "groups": [
+      "super-specialities"
+    ],
+    "featured": false,
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "href": "#",
+    "order": 60,
+    "published": true,
+    "slug": "dr-anagha-rajiv",
+    "timings": "Mon–Sat, 10:00 AM – 1:00 PM and 4:30 PM – 6:00 PM"
+  },
+  {
+    "name": "Dr. Ajay Shanker",
+    "department": "Pulmonology",
+    "qualifications": "",
+    "groups": [
+      "broad-specialities"
+    ],
+    "featured": false,
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday"
+    ],
+    "href": "#",
+    "order": 61,
+    "published": true,
+    "slug": "dr-ajay-shanker",
+    "timings": "Mon–Fri, 4:00 PM – 7:00 PM"
   }
 ]
