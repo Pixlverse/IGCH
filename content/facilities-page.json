@@ -195,7 +195,8 @@
       }
     ],
     "partnersLabel": "Empanelled insurers & TPAs",
-    "partners": ["[Insurer logo]", "[Insurer logo]", "[Insurer logo]"],
+    "partners": [],
+    "partnersLink": { "label": "See the full list", "href": "/facilities/insurance#partners" },
     "badge": "CGHS & ECHS Empanelled",
     "desk": {
       "label": "Insurance desk",

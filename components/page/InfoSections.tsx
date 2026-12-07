@@ -2,6 +2,7 @@ import clsx from 'clsx'
 import type { ReactNode } from 'react'
 
 import { Icon } from '@/components/icons/Icon'
+import { LogoWall } from '@/components/page/LogoWall'
 import { Button } from '@/components/ui/Button'
 import { SmartLink } from '@/components/ui/SmartLink'
 import type { Cta, InfoSection, SiteSettings } from '@/lib/content/schemas'
@@ -96,7 +97,11 @@ type Layout = 'cta' | 'text' | 'split' | 'stack'
 function layoutOf(section: InfoSection, hasDoctors: boolean): Layout {
   const hasCards = section.cards.length > 0
   const hasTallSide = section.faqs.length > 0 || hasDoctors
-  const hasRow = section.stats.length > 0 || section.items.length > 0 || section.facts.length > 0
+  const hasRow =
+    section.stats.length > 0 ||
+    section.items.length > 0 ||
+    section.facts.length > 0 ||
+    section.logos.length > 0
   if (hasTallSide && !hasCards) return 'split'
   if (hasCards || hasRow) return 'stack'
   if (section.ctas.length > 0 && section.heading && section.tone !== 'dark' && !section.note)
@@ -278,6 +283,7 @@ export function InfoSections({
               {hasCards && note}
               {stats}
               <Tiles items={section.items} />
+              <LogoWall logos={section.logos} />
               <Facts facts={section.facts} site={site} className="info__facts" />
               {hasCards && (
                 <div className="info-cards">

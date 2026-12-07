@@ -4,13 +4,14 @@ import { RevealOnScroll } from '@/components/motion/RevealOnScroll'
 import { CtaBand } from '@/components/page/CtaBand'
 import { HeroPhoto } from '@/components/page/HeroPhoto'
 import { InfoSections } from '@/components/page/InfoSections'
+import { LogoWall } from '@/components/page/LogoWall'
 import { PageHero } from '@/components/page/PageHero'
 import { PillLinks } from '@/components/page/PillLinks'
 import { Button } from '@/components/ui/Button'
 import { ContentImage } from '@/components/ui/ContentImage'
 import { SectionHead } from '@/components/ui/SectionHead'
 import { SmartLink } from '@/components/ui/SmartLink'
-import { getFacilitiesPage, getSiteSettings, TONES } from '@/lib/content'
+import { getFacilitiesPage, getServicePage, getSiteSettings, TONES } from '@/lib/content'
 import { fill } from '@/lib/content/format'
 import { buildPageMetadata } from '@/lib/seo'
 
@@ -20,8 +21,14 @@ export async function generateMetadata() {
 }
 
 export default async function FacilitiesPage() {
-  const [site, page] = await Promise.all([getSiteSettings(), getFacilitiesPage()])
+  const [site, page, insurancePage] = await Promise.all([
+    getSiteSettings(),
+    getFacilitiesPage(),
+    getServicePage('insurance'),
+  ])
   const { hero, ambulance, critical, dialysis, insurance, canteen } = page
+  // one list of insurers and TPAs, kept on the Insurance page
+  const insurerLogos = insurancePage.sections.flatMap((section) => section.logos)
   const { callLabel } = site.emergency
 
   return (
@@ -190,9 +197,17 @@ export default async function FacilitiesPage() {
               {insurance.note}
             </p>
           )}
-          {(insurance.partners.length > 0 || insurance.badge) && (
+          {(insurance.partners.length > 0 || insurance.badge || insurerLogos.length > 0) && (
             <div className="tpa-partners" data-reveal="">
-              <strong>{insurance.partnersLabel}</strong>
+              <div className="tpa-partners__head">
+                <strong>{insurance.partnersLabel}</strong>
+                {insurance.partnersLink.label && (
+                  <SmartLink href={insurance.partnersLink.href} className="tpa-partners__more">
+                    {insurance.partnersLink.label} →
+                  </SmartLink>
+                )}
+              </div>
+              <LogoWall logos={insurerLogos} className="logo-wall logo-wall--compact" />
               <ul>
                 {insurance.partners.map((partner, i) => (
                   <li key={i}>{partner}</li>

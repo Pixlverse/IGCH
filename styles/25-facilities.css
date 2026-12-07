@@ -85,6 +85,12 @@ a.critical__card:hover .critical__link svg { transform: translateX(4px); }
 .tpa-partners strong { font-size: 15px; }
 .tpa-partners ul { display: flex; flex-wrap: wrap; gap: 10px; }
 .tpa-partners li { padding: 8px 16px; border-radius: 10px; background: var(--bg); font-size: 13.5px; color: var(--ink-2); }
+/* with insurer logos: heading row, logo wall, then the empanelment chip */
+.tpa-partners:has(.logo-wall) { display: grid; justify-items: start; gap: 18px; }
+.tpa-partners .logo-wall, .tpa-partners__head { justify-self: stretch; }
+.tpa-partners__head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 20px; }
+.tpa-partners__more { font-size: 14px; font-weight: 700; color: var(--green); }
+.tpa-partners__more:hover { text-decoration: underline; }
 .tpa-partners .tpa-partners__badge { display: inline-flex; align-items: center; gap: 8px; background: var(--green-soft); color: var(--green); font-weight: 700; }
 
 .fac-canteen {
@@ -140,4 +146,34 @@ a.tpa-desk__number:hover { background: var(--accent); color: var(--ink); }
 @media (max-width: 640px) {
   .tpa-desk { grid-template-columns: auto minmax(0, 1fr); }
   .tpa-desk__number { grid-column: 1 / -1; justify-self: start; }
+}
+
+/* logo wall: insurer / partner logos on even white tiles */
+.logo-wall,
+.tpa-partners .logo-wall { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+.logo-wall > li,
+.tpa-partners .logo-wall > li {
+  display: grid;
+  place-items: center;
+  height: 96px;
+  padding: 14px 18px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+  color: var(--ink-2);
+}
+.logo-wall img { display: block; width: auto; height: auto; max-width: 100%; max-height: 66px; object-fit: contain; }
+.logo-wall--compact img { max-height: 50px; }
+.logo-wall--compact,
+.tpa-partners .logo-wall--compact { grid-template-columns: repeat(auto-fill, minmax(118px, 1fr)); gap: 10px; }
+.logo-wall--compact > li,
+.tpa-partners .logo-wall--compact > li { height: 72px; padding: 10px 12px; }
+@media (max-width: 640px) {
+  .logo-wall { grid-template-columns: repeat(2, 1fr); }
+  .logo-wall--compact, .tpa-partners .logo-wall--compact { grid-template-columns: repeat(3, 1fr); }
+  .logo-wall--compact > li, .tpa-partners .logo-wall--compact > li { height: 60px; padding: 8px; }
+  .logo-wall--compact img { max-height: 42px; }
 }

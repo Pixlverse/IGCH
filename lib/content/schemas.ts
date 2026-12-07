@@ -569,6 +569,8 @@ export const InfoSectionSchema = z.object({
   items: list(z.string()),
   /** label/value rows (timings, course details, contacts) */
   facts: facts(),
+  /** logo wall (insurers, partners); each logo shows its name to screen readers */
+  logos: list(z.object({ name: z.string().min(1), image: image() })),
   cards: list(
     z.object({
       title: str(),
@@ -965,7 +967,9 @@ export const FacilitiesPageSchema = obj({
     steps: list(z.object({ title: str(), body: str() })),
     note: str(),
     partnersLabel: str(),
+    /** text chips; the insurer logos come from the Insurance page's "partners" section */
     partners: list(z.string()),
+    partnersLink: link(),
     badge: str(),
     /** the insurance desk's phone; `display` may stay a placeholder until known */
     desk: obj({ label: str(), body: str(), display: str(), tel: str() }),

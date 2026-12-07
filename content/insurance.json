@@ -5,12 +5,25 @@
   },
   "hero": {
     "crumbs": [
-      { "label": "Home", "href": "/" },
-      { "label": "Facilities", "href": "/facilities" },
-      { "label": "Insurance & Payment", "href": "/facilities/insurance" }
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Facilities",
+        "href": "/facilities"
+      },
+      {
+        "label": "Insurance & Payment",
+        "href": "/facilities/insurance"
+      }
     ],
     "tag": "Insurance & Payment Options",
-    "title": { "before": "Know before", "accent": "you come", "after": "" },
+    "title": {
+      "before": "Know before",
+      "accent": "you come",
+      "after": ""
+    },
     "lead": "Whether insurance will cover it is usually the first worry. The answer depends on your policy, so here is what to do if you have private insurance, a CGHS card, or are paying yourself.",
     "ctas": []
   },
@@ -87,8 +100,295 @@
     },
     {
       "id": "partners",
-      "heading": "Insurers and TPAs we work with",
-      "paragraphs": ["[List to be provided by the insurance desk]"],
+      "heading": "Insurance companies we work with",
+      "paragraphs": [
+        "IGCH works with the insurance companies and organisations below for cashless and credit treatment. Cover depends on your individual policy, so check with the insurance desk before a planned admission."
+      ],
+      "logos": [
+        {
+          "name": "Aditya Birla Health Insurance",
+          "image": {
+            "src": "/images/insurance/aditya-birla-health.jpg",
+            "alt": "Aditya Birla Health Insurance logo",
+            "width": 241,
+            "height": 240
+          }
+        },
+        {
+          "name": "Star Health and Allied Insurance",
+          "image": {
+            "src": "/images/insurance/star-health.jpg",
+            "alt": "Star Health and Allied Insurance logo",
+            "width": 480,
+            "height": 234
+          }
+        },
+        {
+          "name": "Cochin Shipyard",
+          "image": {
+            "src": "/images/insurance/cochin-shipyard.jpg",
+            "alt": "Cochin Shipyard logo",
+            "width": 240,
+            "height": 240
+          }
+        },
+        {
+          "name": "Care Health Insurance",
+          "image": {
+            "src": "/images/insurance/care-health.jpg",
+            "alt": "Care Health Insurance logo",
+            "width": 226,
+            "height": 147
+          }
+        },
+        {
+          "name": "Liberty General Insurance",
+          "image": {
+            "src": "/images/insurance/liberty-general.jpg",
+            "alt": "Liberty General Insurance logo",
+            "width": 480,
+            "height": 194
+          }
+        },
+        {
+          "name": "Future Generali (Generali Central) Insurance",
+          "image": {
+            "src": "/images/insurance/future-generali.jpg",
+            "alt": "Generali Central Insurance logo",
+            "width": 427,
+            "height": 240
+          }
+        },
+        {
+          "name": "SBI General Insurance",
+          "image": {
+            "src": "/images/insurance/sbi-general.jpg",
+            "alt": "SBI General Insurance logo",
+            "width": 301,
+            "height": 240
+          }
+        },
+        {
+          "name": "Go Digit General Insurance",
+          "image": {
+            "src": "/images/insurance/go-digit.jpg",
+            "alt": "Go Digit General Insurance logo",
+            "width": 216,
+            "height": 109
+          }
+        },
+        {
+          "name": "Navi General Insurance",
+          "image": {
+            "src": "/images/insurance/navi-general.jpg",
+            "alt": "Navi General Insurance logo",
+            "width": 427,
+            "height": 57
+          }
+        },
+        {
+          "name": "HDFC Insurance",
+          "image": {
+            "src": "/images/insurance/hdfc.jpg",
+            "alt": "HDFC Insurance logo",
+            "width": 480,
+            "height": 214
+          }
+        },
+        {
+          "name": "Reliance General Insurance",
+          "image": {
+            "src": "/images/insurance/reliance-general.jpg",
+            "alt": "Reliance General Insurance logo",
+            "width": 480,
+            "height": 133
+          }
+        },
+        {
+          "name": "Link-K Insurance TPA",
+          "image": {
+            "src": "/images/insurance/link-k.jpg",
+            "alt": "Link-K Insurance TPA logo",
+            "width": 129,
+            "height": 82
+          }
+        },
+        {
+          "name": "Tata AIG Insurance",
+          "image": {
+            "src": "/images/insurance/tata-aig.jpg",
+            "alt": "Tata AIG Insurance logo",
+            "width": 287,
+            "height": 240
+          }
+        },
+        {
+          "name": "IFFCO-Tokio General Insurance",
+          "image": {
+            "src": "/images/insurance/iffco-tokio.jpg",
+            "alt": "IFFCO-Tokio General Insurance logo",
+            "width": 429,
+            "height": 240
+          }
+        },
+        {
+          "name": "ManipalCigna Health Insurance",
+          "image": {
+            "src": "/images/insurance/manipal-cigna.jpg",
+            "alt": "ManipalCigna Health Insurance logo",
+            "width": 259,
+            "height": 53
+          }
+        },
+        {
+          "name": "Magma HDI General Insurance",
+          "image": {
+            "src": "/images/insurance/magma-hdi.jpg",
+            "alt": "Magma HDI General Insurance logo",
+            "width": 349,
+            "height": 78
+          }
+        },
+        {
+          "name": "The New India Assurance Company",
+          "image": {
+            "src": "/images/insurance/new-india-assurance.jpg",
+            "alt": "The New India Assurance Company logo",
+            "width": 234,
+            "height": 240
+          }
+        },
+        {
+          "name": "National Insurance Company",
+          "image": {
+            "src": "/images/insurance/national-insurance.jpg",
+            "alt": "National Insurance Company logo",
+            "width": 419,
+            "height": 240
+          }
+        },
+        {
+          "name": "The Oriental Insurance Company",
+          "image": {
+            "src": "/images/insurance/oriental-insurance.jpg",
+            "alt": "The Oriental Insurance Company logo",
+            "width": 480,
+            "height": 178
+          }
+        },
+        {
+          "name": "United India Insurance Company",
+          "image": {
+            "src": "/images/insurance/united-india.jpg",
+            "alt": "United India Insurance Company logo",
+            "width": 480,
+            "height": 114
+          }
+        },
+        {
+          "name": "Chola MS General Insurance",
+          "image": {
+            "src": "/images/insurance/chola-ms.jpg",
+            "alt": "Chola MS General Insurance logo",
+            "width": 378,
+            "height": 89
+          }
+        }
+      ]
+    },
+    {
+      "id": "tpas",
+      "heading": "Empanelled TPAs",
+      "paragraphs": [
+        "Third-Party Administrators (TPAs) handle cashless approval on behalf of many insurers. IGCH is empanelled with the TPAs below.",
+        "MD India TPA: policies from The Oriental Insurance Company are not covered through MD India at IGCH."
+      ],
+      "logos": [
+        {
+          "name": "Health Insurance TPA of India (HITPA)",
+          "image": {
+            "src": "/images/tpa/hitpa.jpg",
+            "alt": "Health Insurance TPA of India (HITPA) logo",
+            "width": 480,
+            "height": 76
+          }
+        },
+        {
+          "name": "Health India Insurance TPA",
+          "image": {
+            "src": "/images/tpa/health-india.jpg",
+            "alt": "Health India Insurance TPA logo",
+            "width": 196,
+            "height": 46
+          }
+        },
+        {
+          "name": "Heritage Health Insurance TPA",
+          "image": {
+            "src": "/images/tpa/heritage-health.jpg",
+            "alt": "Heritage Health Insurance TPA logo",
+            "width": 389,
+            "height": 219
+          }
+        },
+        {
+          "name": "Vidal Health Insurance TPA",
+          "image": {
+            "src": "/images/tpa/vidal-health.jpg",
+            "alt": "Vidal Health Insurance TPA logo",
+            "width": 444,
+            "height": 240
+          }
+        },
+        {
+          "name": "Family Health Plan Insurance TPA (FHPL)",
+          "image": {
+            "src": "/images/tpa/fhpl.jpg",
+            "alt": "Family Health Plan Insurance TPA (FHPL) logo",
+            "width": 426,
+            "height": 240
+          }
+        },
+        {
+          "name": "Ericson Insurance TPA"
+        },
+        {
+          "name": "Medi Assist Insurance TPA",
+          "image": {
+            "src": "/images/tpa/medi-assist.jpg",
+            "alt": "Medi Assist Insurance TPA logo",
+            "width": 457,
+            "height": 110
+          }
+        },
+        {
+          "name": "Safeway Insurance TPA",
+          "image": {
+            "src": "/images/tpa/safeway.jpg",
+            "alt": "Safeway Insurance TPA logo",
+            "width": 228,
+            "height": 240
+          }
+        },
+        {
+          "name": "MD India Health Insurance TPA",
+          "image": {
+            "src": "/images/tpa/md-india.jpg",
+            "alt": "MD India Health Insurance TPA logo",
+            "width": 312,
+            "height": 240
+          }
+        },
+        {
+          "name": "MEDISEP",
+          "image": {
+            "src": "/images/tpa/medisep.jpg",
+            "alt": "MEDISEP logo",
+            "width": 284,
+            "height": 240
+          }
+        }
+      ],
       "facts": [
         {
           "label": "Insurance desk",
@@ -99,6 +399,9 @@
   ],
   "cta": {
     "heading": "Have a question about your policy? Talk to our insurance desk before you come in.",
-    "link": { "label": "", "href": "#" }
+    "link": {
+      "label": "",
+      "href": "#"
+    }
   }
 }
