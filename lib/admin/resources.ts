@@ -232,6 +232,12 @@ export const RESOURCES: Resource[] = [
         help: 'Shown on the home and About pages and before a doctor-finder search.',
       },
       {
+        type: 'checkbox',
+        name: 'highlight',
+        label: 'Featured label',
+        help: 'Shows a "Featured" label on the doctor card and profile. Give these doctors a lower order number so they come first in their department.',
+      },
+      {
         type: 'checkboxes',
         name: 'days',
         label: 'OPD days',
@@ -291,6 +297,7 @@ export const RESOURCES: Resource[] = [
       ...Object.fromEntries(PROFILE_SECTIONS.map((key) => [key, z.array(text(5000)).default([])])),
       groups: z.array(z.enum(GROUPS.map((g) => g.value) as [string, ...string[]])),
       featured: z.boolean(),
+      highlight: z.boolean().default(false),
       days: z.array(z.string()),
       href: link(),
       ...listMeta,

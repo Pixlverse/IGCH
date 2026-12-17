@@ -35,6 +35,7 @@ const doctorSchema = new Schema(
     qualifications: { type: String, default: '', trim: true },
     groups: { type: [String], default: [] },
     featured: { type: Boolean, default: false },
+    highlight: { type: Boolean, default: false },
     days: { type: [String], default: [] },
     image: { type: image, required: false },
     href: { type: String, default: '#' },

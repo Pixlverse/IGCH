@@ -385,6 +385,8 @@ export const DoctorsSchema = obj({
       groups: list(z.string()),
       /** shown on the home page */
       featured: bool(true),
+      /** hospital-highlighted profile: a "Featured" label, listed first in its department */
+      highlight: bool(),
       /** OPD days, for the doctor finder; empty means "any day" */
       days: list(z.string()),
       /** profile page (/doctors/<slug>); only when the profile has text */
@@ -697,6 +699,8 @@ export const DoctorsPageSchema = obj({
     opd: str(),
     opdFallback: str(),
     inToday: str(),
+    /** label on hospital-highlighted doctors */
+    featured: str(),
     book: str(),
     profile: str(),
     blogs: str(),
