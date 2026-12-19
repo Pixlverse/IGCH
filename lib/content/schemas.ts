@@ -281,7 +281,13 @@ export const HomePageSchema = obj({
     tag: str(),
     heading: str(),
     /** the /faq page */
-    page: obj({ title: str(), description: str(), crumbs: list(LinkSchema), heading: accentTitle(), lead: str() }),
+    page: obj({
+      title: str(),
+      description: str(),
+      crumbs: list(LinkSchema),
+      heading: accentTitle(),
+      lead: str(),
+    }),
   }),
   nursing: obj({
     tag: tag(),
@@ -599,7 +605,7 @@ const infoSections = () => list(InfoSectionSchema)
  * A standalone service page (Karunya Hridayalaya, Dialysis, Insurance,
  * Canteen, College of Nursing): hero, then text sections, then a closing band.
  */
-export const ServicePageSchema = obj({
+const servicePageShape = () => ({
   seo: seo(),
   hero: obj({
     crumbs: crumbs(),
@@ -612,6 +618,24 @@ export const ServicePageSchema = obj({
   }),
   sections: infoSections(),
   cta: obj({ heading: str(), link: link() }),
+})
+export const ServicePageSchema = obj(servicePageShape())
+
+/**
+ * Department pages (/specialities/<slug>): the service-page layout, plus the
+ * departments whose doctors are listed and the speciality group it sits in.
+ */
+export const DepartmentPagesSchema = obj({
+  pages: list(
+    z.object({
+      ...servicePageShape(),
+      slug: z.string().min(1),
+      name: str(),
+      group: str(),
+      /** department names (as in the departments list) whose doctors are shown */
+      departments: list(z.string()),
+    }),
+  ),
 })
 
 /** Free-form labels (form field names, messages) keyed by name; missing keys fall back in code. */
@@ -1062,6 +1086,7 @@ export type ArticleItem = z.infer<typeof ArticleItemSchema>
 export type JobItem = z.infer<typeof JobItemSchema>
 export type CareersPage = z.infer<typeof CareersPageSchema>
 export type ServicePage = z.infer<typeof ServicePageSchema>
+export type DepartmentPage = z.infer<typeof DepartmentPagesSchema>['pages'][number]
 export type DoctorsPage = z.infer<typeof DoctorsPageSchema>
 export type BookingPage = z.infer<typeof BookingPageSchema>
 export type ContactPage = z.infer<typeof ContactPageSchema>

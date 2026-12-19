@@ -8,7 +8,7 @@ import { SmartLink } from '@/components/ui/SmartLink'
 import type { Cta, InfoSection, SiteSettings } from '@/lib/content/schemas'
 
 /** `booking` / `emergency` hrefs resolve to the site booking link and the emergency number. */
-function resolveHref(href: string, site: SiteSettings) {
+export function resolveHref(href: string, site: SiteSettings) {
   if (href === 'booking') return site.booking.href
   if (href === 'emergency')
     return site.emergency.phone.tel ? `tel:${site.emergency.phone.tel}` : '#'
@@ -91,19 +91,22 @@ type Layout = 'cta' | 'text' | 'split' | 'stack'
  * - cta: heading, short copy and buttons only. A bold card; consecutive CTA
  *   sections sit side by side instead of stacking as identical blocks
  * - text: paragraphs only. Heading on top, paragraphs flow in columns
- * - split: doctors or FAQs (tall). Text on the left, that content on the right
- * - stack: cards, lists, facts or stats. Heading and intro on top, content full width
+ * - split: FAQs or one or two doctors. Text on the left, that content on the right
+ * - stack: cards, lists, facts, stats or three+ doctors. Heading and intro on top, content full width
  */
-function layoutOf(section: InfoSection, hasDoctors: boolean): Layout {
+function layoutOf(section: InfoSection, doctorCount: number): Layout {
+  const hasDoctors = doctorCount > 0
   const hasCards = section.cards.length > 0
-  const hasTallSide = section.faqs.length > 0 || hasDoctors
+  // one or two doctors sit beside the text; a bigger team needs the full width
+  const wideTeam = doctorCount > 2
+  const hasTallSide = (section.faqs.length > 0 || hasDoctors) && !wideTeam
   const hasRow =
     section.stats.length > 0 ||
     section.items.length > 0 ||
     section.facts.length > 0 ||
     section.logos.length > 0
   if (hasTallSide && !hasCards) return 'split'
-  if (hasCards || hasRow) return 'stack'
+  if (hasCards || hasRow || wideTeam) return 'stack'
   if (section.ctas.length > 0 && section.heading && section.tone !== 'dark' && !section.note)
     return 'cta'
   return 'text'
@@ -113,15 +116,19 @@ export function InfoSections({
   sections,
   site,
   renderDoctors,
+  countDoctors,
 }: {
   sections: InfoSection[]
   site: SiteSettings
   /** doctor cards for a section's `doctors` departments */
   renderDoctors?: (departments: string[]) => ReactNode
+  /** how many doctors renderDoctors shows, to pick the layout */
+  countDoctors?: (departments: string[]) => number
 }) {
   const items = sections.map((section, index) => {
     const doctors = section.doctors.length > 0 ? renderDoctors?.(section.doctors) : null
-    return { section, index, doctors, layout: layoutOf(section, Boolean(doctors)) }
+    const count = doctors ? (countDoctors?.(section.doctors) ?? 1) : 0
+    return { section, index, doctors, layout: layoutOf(section, count) }
   })
 
   // runs of consecutive CTA sections share one row

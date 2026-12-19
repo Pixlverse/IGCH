@@ -12,6 +12,7 @@ import {
   CareersPageSchema,
   BlogsSchema,
   CentresSchema,
+  DepartmentPagesSchema,
   BookingPageSchema,
   ContactPageSchema,
   DoctorsPageSchema,
@@ -67,6 +68,7 @@ const COPY_SCHEMAS = {
   insurance: ServicePageSchema,
   canteen: ServicePageSchema,
   nursingCollege: ServicePageSchema,
+  departmentPages: DepartmentPagesSchema,
   booking: BookingPageSchema,
   contact: ContactPageSchema,
 } satisfies Record<DocumentKey, z.ZodType>
@@ -138,6 +140,12 @@ export const SERVICE_PAGES = {
 } as const
 export type ServicePageKey = keyof typeof SERVICE_PAGES
 export const getServicePage = (key: ServicePageKey) => loadCopy(key)
+
+/** Department pages (/specialities/<slug>), from the hospital's department copy. */
+export const getDepartmentPages = async () => (await loadCopy('departmentPages')).pages
+export async function getDepartmentPage(slug: string) {
+  return (await getDepartmentPages()).find((page) => page.slug === slug)
+}
 
 // ---------- admin-managed ----------
 

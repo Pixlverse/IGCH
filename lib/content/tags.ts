@@ -29,6 +29,7 @@ export const CONTENT_TAGS = [
   'insurance',
   'canteen',
   'nursingCollege',
+  'departmentPages',
   'booking',
   'contact',
   // admin-managed (MongoDB)

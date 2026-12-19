@@ -7,13 +7,14 @@ import {
   getServicePage,
   getSiteSettings,
   SERVICE_PAGES,
+  type ServicePage,
   type ServicePageKey,
 } from '@/lib/content'
 import { buildPageMetadata } from '@/lib/seo'
 
 import { CtaBand } from './CtaBand'
 import { HeroPhoto } from './HeroPhoto'
-import { InfoSections } from './InfoSections'
+import { InfoSections, resolveHref } from './InfoSections'
 import { PageHero } from './PageHero'
 
 export async function buildServiceMetadata(key: ServicePageKey) {
@@ -26,16 +27,36 @@ export async function buildServiceMetadata(key: ServicePageKey) {
  * College of Nursing): hero, text sections from /content, closing band.
  */
 export async function ServicePageView({ pageKey }: { pageKey: ServicePageKey }) {
-  const [site, page, doctors, doctorsPage] = await Promise.all([
+  return <ServicePageBody page={await getServicePage(pageKey)} />
+}
+
+/**
+ * Shared body of service and department pages. Sections listing doctors are
+ * dropped when no doctor matches (and so are buttons jumping to them).
+ */
+export async function ServicePageBody({ page }: { page: ServicePage }) {
+  const [site, doctors, doctorsPage] = await Promise.all([
     getSiteSettings(),
-    getServicePage(pageKey),
     getDoctors(),
     getDoctorsPage(),
   ])
-  const { hero } = page
+  const teamOf = (departments: string[]) =>
+    doctors.items.filter((doctor) => departments.includes(doctor.department))
+  const sections = page.sections.filter(
+    (section) =>
+      section.doctors.length === 0 ||
+      teamOf(section.doctors).length > 0 ||
+      section.cards.length > 0 ||
+      section.faqs.length > 0,
+  )
+  const anchors = new Set(sections.map((section) => section.id && `#${section.id}`))
+  const hero = {
+    ...page.hero,
+    ctas: page.hero.ctas.filter((cta) => !cta.href.startsWith('#') || anchors.has(cta.href)),
+  }
 
   const renderDoctors = (departments: string[]) => {
-    const team = doctors.items.filter((doctor) => departments.includes(doctor.department))
+    const team = teamOf(departments)
     if (team.length === 0) return null
     return (
       <div className="doc-grid doc-grid--inline">
@@ -63,7 +84,7 @@ export async function ServicePageView({ pageKey }: { pageKey: ServicePageKey }) 
         {hero.ctas.length > 0 && (
           <div className="btn-row page-hero__links">
             {hero.ctas.map((cta) => (
-              <Button key={cta.label} href={cta.href} variant={cta.style}>
+              <Button key={cta.label} href={resolveHref(cta.href, site)} variant={cta.style}>
                 {cta.label}
               </Button>
             ))}
@@ -71,7 +92,12 @@ export async function ServicePageView({ pageKey }: { pageKey: ServicePageKey }) 
         )}
       </PageHero>
 
-      <InfoSections sections={page.sections} site={site} renderDoctors={renderDoctors} />
+      <InfoSections
+        sections={sections}
+        site={site}
+        renderDoctors={renderDoctors}
+        countDoctors={(departments) => teamOf(departments).length}
+      />
 
       <CtaBand
         heading={page.cta.heading}

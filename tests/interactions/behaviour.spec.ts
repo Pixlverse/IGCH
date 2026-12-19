@@ -16,7 +16,7 @@ async function open(page: Page, url: string) {
 // Department counts differ on purpose: Next.js uses the Phase 1 department list.
 const DEPARTMENTS = {
   legacy: { total: 30, broad: 12, clinical: 8 },
-  next: { total: '30+', broad: 15, clinical: 3 },
+  next: { total: '30+', broad: 17, clinical: 3 },
 } as const
 
 for (const [site, url] of Object.entries(SITES)) {
@@ -88,7 +88,11 @@ for (const [site, url] of Object.entries(SITES)) {
       await expect(page.locator('#journey-step')).toHaveText('2')
       await expect(steps.nth(0)).toHaveClass(/is-done/)
 
-      const dept = page.locator('.spec-group').nth(1).locator('.dept').nth(3)
+      const dept = page
+        .locator('.spec-group')
+        .nth(1)
+        .locator('.dept')
+        .nth(site === 'next' ? 4 : 3)
       await dept.hover()
       await expect(page.locator('#journey-dept')).toHaveText('Paediatrics')
       await expect(page.locator('#journey-step')).toHaveText('3')
@@ -106,9 +110,9 @@ for (const [site, url] of Object.entries(SITES)) {
         await expect(page.locator('#journey-step')).toHaveText('3')
         await expect(page.locator('#journey-bar')).toHaveAttribute('style', /width:\s*100%/)
       } else {
-        // the rebuild links each department to its doctors (step 3: meet doctors & book)
+        // the rebuild links each department to its page (or to its doctors when it has none)
         await dept.click()
-        await expect(page).toHaveURL(/\/doctors\?speciality=Paediatrics$/)
+        await expect(page).toHaveURL(/\/specialities\/paediatrics$/)
       }
     })
 

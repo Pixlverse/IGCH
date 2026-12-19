@@ -6,6 +6,7 @@ import canteen from '@/content/canteen.json'
 import careers from '@/content/careers.json'
 import centres from '@/content/centres.json'
 import contact from '@/content/contact.json'
+import departmentPages from '@/content/department-pages.json'
 import dialysis from '@/content/dialysis.json'
 import doctorsPage from '@/content/doctors-page.json'
 import facilities from '@/content/facilities.json'
@@ -73,6 +74,7 @@ const COPY_DOCUMENTS = {
   insurance,
   canteen,
   nursingCollege,
+  departmentPages,
   booking,
   contact,
 } as const
