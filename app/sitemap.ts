@@ -6,7 +6,6 @@ import {
   getLibrary,
   getNewsItems,
   getSiteSettings,
-  getSpecialities,
   SERVICE_PAGES,
 } from '@/lib/content'
 
@@ -23,9 +22,8 @@ const PAGES = [
 ]
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const [site, specialities, news, library, doctors, departments] = await Promise.all([
+  const [site, news, library, doctors, departments] = await Promise.all([
     getSiteSettings(),
-    getSpecialities(),
     getNewsItems(),
     getLibrary(),
     getDoctors(),
@@ -33,12 +31,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   ])
   const url = process.env.NEXT_PUBLIC_SITE_URL || site.seo.siteUrl
   const abs = (path: string) => new URL(path, url).toString()
-  const groups = [
-    ...specialities.groups
-      .filter((group) => group.slug)
-      .map((group) => `/specialities/${group.slug}`),
-    ...departments.map((page) => `/specialities/${page.slug}`),
-  ]
+  const departmentPages = departments.map((page) => `/specialities/${page.slug}`)
   // items with a full story / article text have their own page
   const stories = [...news, ...library.articles]
     .map((item) => item.href)
@@ -48,7 +41,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     .filter((href) => href.startsWith('/doctors/'))
   return [
     { url: abs('/'), changeFrequency: 'weekly', priority: 1 },
-    ...[...PAGES, ...groups, ...stories, ...profiles].map((path) => ({
+    ...[...PAGES, ...departmentPages, ...stories, ...profiles].map((path) => ({
       url: abs(path),
       changeFrequency: path === '/news' ? ('weekly' as const) : ('monthly' as const),
       priority: 0.8,

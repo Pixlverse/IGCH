@@ -34,7 +34,6 @@ import {
   SiteSettingsSchema,
   SpecialitiesHubSchema,
   SpecialitiesSchema,
-  SpecialityGroupPagesSchema,
   PROFILE_SECTIONS,
   type ArticleItem,
   type JobItem,
@@ -57,13 +56,12 @@ const COPY_SCHEMAS = {
   notices: NoticesSchema,
   about: AboutPageSchema,
   specialitiesHub: SpecialitiesHubSchema,
-  specialityGroups: SpecialityGroupPagesSchema,
   library: LibrarySchema,
   newsPage: NewsPageSchema,
   facilitiesPage: FacilitiesPageSchema,
   careers: CareersPageSchema,
   doctorsPage: DoctorsPageSchema,
-  karunya: ServicePageSchema,
+  heartCare: ServicePageSchema,
   dialysis: ServicePageSchema,
   insurance: ServicePageSchema,
   canteen: ServicePageSchema,
@@ -122,7 +120,6 @@ export const getGuide = () => loadCopy('guide')
 export const getFacilities = () => loadCopy('facilities')
 export const getAboutPage = () => loadCopy('about')
 export const getSpecialitiesHub = () => loadCopy('specialitiesHub')
-export const getSpecialityGroupPages = () => loadCopy('specialityGroups')
 export const getNewsPage = () => loadCopy('newsPage')
 export const getFacilitiesPage = () => loadCopy('facilitiesPage')
 export const getCareersPage = () => loadCopy('careers')
@@ -132,7 +129,7 @@ export const getContactPage = () => loadCopy('contact')
 
 /** Standalone service pages that share one layout (components/page/ServicePageView). */
 export const SERVICE_PAGES = {
-  karunya: '/specialities/karunya-hridayalaya',
+  heartCare: '/specialities/advanced-heart-care',
   dialysis: '/facilities/dialysis',
   insurance: '/facilities/insurance',
   canteen: '/facilities/canteen',

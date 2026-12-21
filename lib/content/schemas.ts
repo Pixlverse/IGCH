@@ -153,8 +153,6 @@ export const SiteSettingsSchema = obj({
     ambulance: obj({ label: str(), display: str(), tel: str() }),
   }),
   booking: link(),
-  languages: list(z.object({ code: z.string().min(1), label: z.string().min(1) })),
-  languageGroupLabel: str(),
   menuLabel: str(),
   accreditations: list(z.string().min(1)),
   social: list(LinkSchema),
@@ -602,7 +600,7 @@ export const InfoSectionSchema = z.object({
 const infoSections = () => list(InfoSectionSchema)
 
 /**
- * A standalone service page (Karunya Hridayalaya, Dialysis, Insurance,
+ * A standalone service page (Centre for Advanced Heart Care, Dialysis, Insurance,
  * Canteen, College of Nursing): hero, then text sections, then a closing band.
  */
 const servicePageShape = () => ({
@@ -827,11 +825,10 @@ export const SpecialitiesHubSchema = obj({
     image: image(),
   }),
   steps: list(z.object({ title: str(), hint: str(), href: href() })),
-  groups: obj({
+  /** every department, A–Z, as tiles (departments are not grouped on the site) */
+  departments: obj({
     head: sectionHead(),
-    /** `{count}` is replaced with the number of departments in the group */
-    viewAllLabel: str(),
-    moreLabel: str(),
+    linkLabel: str(),
   }),
   centres: obj({ head: sectionHead(), items: list(z.object(centreCard)) }),
   finder: obj({
@@ -850,55 +847,6 @@ export const SpecialitiesHubSchema = obj({
   }),
   quickCheck: quickCheck(),
   emergency: obj({ tag: str(), heading: str() }),
-})
-
-export const SpecialityGroupPagesSchema = obj({
-  pages: list(
-    z.object({
-      slug: z.string().min(1),
-      seo: seo(),
-      hero: obj({ title: accentTitle(), lead: str() }),
-      count: obj({ label: str(), tone: oneOf(['lime', 'cream', 'sky'], 'lime') }),
-      /** small card under the count: the emergency number, a note, or nothing */
-      aside: obj({
-        kind: oneOf(['emergency', 'info', 'none'], 'none'),
-        eyebrow: str(),
-        text: str(),
-      }),
-      emergency: obj({ tag: str(), heading: str(), body: str() }),
-      /** text sections between the hero and the department grid */
-      intro: infoSections(),
-      departments: obj({ eyebrow: str(), heading: str(), lead: str(), linkLabel: str() }),
-      centres: list(z.object({ ...centreCard, tone: oneOf(['white', 'lavender'], 'white') })),
-      camp: obj({
-        tag: str(),
-        heading: str(),
-        body: str(),
-        cta: link(),
-        image: image(),
-      }),
-      how: obj({
-        eyebrow: str(),
-        heading: str(),
-        lead: str(),
-        note: str(),
-        steps: list(z.object({ title: str(), body: str() })),
-      }),
-      opd: obj({
-        eyebrow: str(),
-        heading: str(),
-        slots: list(z.object({ title: str(), text: str() })),
-        bookingTitle: str(),
-      }),
-      doctors: sectionHead(),
-      /** text sections after the doctors */
-      sections: infoSections(),
-      /** article ids from library.json */
-      wellness: obj({ heading: str(), articles: list(z.string()) }),
-      quickCheck: quickCheck(),
-      cta: obj({ heading: str() }),
-    }),
-  ),
 })
 
 export const LibrarySchema = obj({
@@ -1075,7 +1023,6 @@ export type AccentTitle = z.infer<ReturnType<typeof accentTitle>>
 export type QuickCheck = z.infer<ReturnType<typeof quickCheck>>
 export type AboutPage = z.infer<typeof AboutPageSchema>
 export type SpecialitiesHub = z.infer<typeof SpecialitiesHubSchema>
-export type SpecialityGroupPage = z.infer<typeof SpecialityGroupPagesSchema>['pages'][number]
 export type Department = SpecialityGroup['departments'][number]
 export type Doctor = Doctors['items'][number]
 export type Library = z.infer<typeof LibrarySchema>

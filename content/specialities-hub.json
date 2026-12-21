@@ -29,15 +29,15 @@
     "chips": [
       {
         "label": "Cardiology",
-        "href": "/specialities/super-specialities"
+        "href": "/specialities/advanced-heart-care"
       },
       {
         "label": "Cancer Care",
-        "href": "/specialities/super-specialities"
+        "href": "/specialities/oncology"
       },
       {
         "label": "Paediatric Cancer Care",
-        "href": "/specialities/super-specialities"
+        "href": "/specialities/oncology"
       },
       {
         "label": "Dialysis",
@@ -49,21 +49,21 @@
       },
       {
         "label": "Psychiatry",
-        "href": "/specialities/broad-specialities"
+        "href": "/doctors?speciality=Psychiatry"
       }
     ],
-    "countLabel": "departments across three groups."
+    "countLabel": "departments under one roof."
   },
   "steps": [
     {
-      "title": "Choose a group.",
-      "hint": "Super specialities, broad specialities or clinical support.",
-      "href": "#"
+      "title": "Search or browse.",
+      "hint": "Search above, or browse every department below.",
+      "href": "#departments"
     },
     {
       "title": "Pick a department.",
       "hint": "Find out more about each department and the care it provides.",
-      "href": "#"
+      "href": "#departments"
     },
     {
       "title": "Meet doctors & book.",
@@ -71,18 +71,17 @@
       "href": "/doctors"
     }
   ],
-  "groups": {
+  "departments": {
     "head": {
-      "eyebrow": "Step 1 · Choose a group",
-      "heading": "{{departments}} departments across three groups.",
+      "eyebrow": "All departments",
+      "heading": "{{departments}} departments under one roof.",
       "wide": false,
       "link": {
         "label": "",
         "href": "#"
       }
     },
-    "viewAllLabel": "View all {count} departments",
-    "moreLabel": "+{count} more"
+    "linkLabel": "Learn more"
   },
   "centres": {
     "head": {
@@ -106,11 +105,11 @@
           "width": 1400,
           "height": 1050
         },
-        "title": "Karunya Hridayalaya Cardiac Centre",
+        "title": "Centre for Advanced Heart Care",
         "body": "Interventional cardiology and cardiothoracic surgery in one team, including the leadless pacemaker.",
         "link": {
           "label": "Meet the cardiac team",
-          "href": "/specialities/karunya-hridayalaya"
+          "href": "/specialities/advanced-heart-care"
         }
       },
       {
@@ -128,7 +127,7 @@
         "body": "Medical and surgical oncology - diagnosis, chemotherapy and surgery coordinated by one team.",
         "link": {
           "label": "Meet the oncology team",
-          "href": "/specialities/super-specialities"
+          "href": "/specialities/oncology"
         }
       },
       {

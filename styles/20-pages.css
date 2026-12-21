@@ -20,7 +20,7 @@
   user-select: none;
 }
 /* blocks without a photo collapse to their text column */
-.split-banner.split-banner--text, .group-centre.group-centre--text { grid-template-columns: 1fr; }
+.split-banner.split-banner--text { grid-template-columns: 1fr; }
 .library-feature:not(:has(.library-feature__art)) { grid-template-columns: 1fr; }
 .article-card--text .article-card__body { padding-top: 22px; }
 .article-card--text { border-top: 4px solid var(--green-soft); }

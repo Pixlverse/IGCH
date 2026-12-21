@@ -109,8 +109,13 @@ export function Footer({ site, nav }: { site: SiteSettings; nav: Navigation }) {
           )}
           <p className="footer__credit">
             <span>Developed by</span>
-            <a href="https://pixlverse.in" target="_blank" rel="noopener noreferrer">
-              <NextImage src="/images/pixlverse-logo.png" alt="Pixlverse" width={95} height={24} />
+            <a href="https://betweenglobal.com/" target="_blank" rel="noopener noreferrer">
+              <NextImage
+                src="/images/between-global-logo.png"
+                alt="Between Global"
+                width={119}
+                height={28}
+              />
             </a>
           </p>
         </div>

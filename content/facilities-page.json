@@ -305,7 +305,7 @@
       "ctas": [
         {
           "label": "Explore Clinical Support Services",
-          "href": "/specialities/clinical-support",
+          "href": "/specialities#departments",
           "style": "primary"
         }
       ]

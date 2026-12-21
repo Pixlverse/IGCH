@@ -1,7 +1,7 @@
 import { buildServiceMetadata, ServicePageView } from '@/components/page/ServicePageView'
 
-export const generateMetadata = () => buildServiceMetadata('karunya')
+export const generateMetadata = () => buildServiceMetadata('heartCare')
 
 export default function Page() {
-  return <ServicePageView pageKey="karunya" />
+  return <ServicePageView pageKey="heartCare" />
 }

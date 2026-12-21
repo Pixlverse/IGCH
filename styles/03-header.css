@@ -70,17 +70,6 @@
 
 .header__actions { display: flex; align-items: center; gap: 12px; }
 
-.lang { display: inline-flex; align-items: center; margin-right: 6px; }
-.lang button {
-  padding: 4px 2px;
-  font-size: 13px;
-  font-weight: 600;
-  color: var(--muted);
-  transition: color .2s;
-}
-.lang button + button::before { content: "·"; margin-right: 5px; color: var(--muted); }
-.lang button:hover,
-.lang button.is-on { color: var(--ink); }
 
 .emergency-pill {
   display: inline-flex;
@@ -199,7 +188,6 @@
 
 @media (max-width: 960px) {
   .topbar__address { display: none; }
-  .lang { display: none; }
   .header__top { border-bottom: 0; padding-bottom: 6px; }
   .header .nav { display: none; }
   .header__bar { padding-top: 0; }
@@ -238,9 +226,6 @@
 .header.is-scrolled { background: var(--deep); color: var(--white); box-shadow: 0 16px 36px -22px rgba(6,40,32,.7); }
 .header.is-scrolled .header__top { border-bottom-color: rgba(255,255,255,.14); }
 .header.is-scrolled .brand__loc { color: rgba(255,255,255,.7); }
-.header.is-scrolled .lang button { color: rgba(255,255,255,.65); }
-.header.is-scrolled .lang button:hover, .header.is-scrolled .lang button.is-on { color: var(--white); }
-.header.is-scrolled .lang button + button::before { color: rgba(255,255,255,.5); }
 .header.is-scrolled .nav__link:hover { background: rgba(255,255,255,.1); }
 .header.is-scrolled .nav__link.is-current { background: rgba(255,255,255,.14); color: var(--accent); }
 .header.is-scrolled .header__book.btn--dark { background: var(--accent); color: var(--ink); }

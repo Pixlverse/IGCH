@@ -14,7 +14,7 @@ import facilitiesPage from '@/content/facilities-page.json'
 import guide from '@/content/guide.json'
 import home from '@/content/home.json'
 import insurance from '@/content/insurance.json'
-import karunya from '@/content/karunya.json'
+import heartCare from '@/content/heart-care.json'
 import library from '@/content/library.json'
 import navigation from '@/content/navigation.json'
 import news from '@/content/news.json'
@@ -34,7 +34,6 @@ import noticesSeed from '@/content/seed/notices.json'
 import settingsSeed from '@/content/seed/settings.json'
 import specialities from '@/content/specialities.json'
 import specialitiesHub from '@/content/specialities-hub.json'
-import specialityGroups from '@/content/speciality-groups.json'
 import { connectDb, isDbConfigured } from '@/lib/db/mongo'
 import { collectionModel, Setting, type CollectionName } from '@/lib/db/models'
 
@@ -63,13 +62,12 @@ const COPY_DOCUMENTS = {
   notices,
   about,
   specialitiesHub,
-  specialityGroups,
   library,
   newsPage,
   facilitiesPage,
   careers,
   doctorsPage,
-  karunya,
+  heartCare,
   dialysis,
   insurance,
   canteen,

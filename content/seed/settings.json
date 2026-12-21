@@ -47,17 +47,6 @@
     "label": "Book appointment",
     "href": "/book-appointment"
   },
-  "languages": [
-    {
-      "code": "en",
-      "label": "EN"
-    },
-    {
-      "code": "ml",
-      "label": "മലയാളം"
-    }
-  ],
-  "languageGroupLabel": "Language",
   "menuLabel": "Open menu",
   "accreditations": ["NABH", "CGHS Empanelled", "ECHS Empanelled"],
   "social": [

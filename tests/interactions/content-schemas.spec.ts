@@ -23,7 +23,6 @@ import noticesSeed from '../../content/seed/notices.json'
 import settings from '../../content/seed/settings.json'
 import specialitiesHub from '../../content/specialities-hub.json'
 import specialities from '../../content/specialities.json'
-import specialityGroups from '../../content/speciality-groups.json'
 import { RESOURCES } from '../../lib/admin/resources'
 import * as S from '../../lib/content/schemas'
 
@@ -40,7 +39,6 @@ const DOCS = [
   ['notices', S.NoticesSchema, notices],
   ['about', S.AboutPageSchema, about],
   ['specialities-hub', S.SpecialitiesHubSchema, specialitiesHub],
-  ['speciality-groups', S.SpecialityGroupPagesSchema, specialityGroups],
   ['library', S.LibrarySchema, library],
   ['news-page', S.NewsPageSchema, newsPage],
   ['facilities-page', S.FacilitiesPageSchema, facilitiesPage],

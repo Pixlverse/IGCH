@@ -1,12 +1,11 @@
 import clsx from 'clsx'
 
-import { Icon } from '@/components/icons/Icon'
+import { DeptCard } from '@/components/page/DeptCard'
 import { ContentImage } from '@/components/ui/ContentImage'
 import { SectionHead } from '@/components/ui/SectionHead'
 import { SmartLink } from '@/components/ui/SmartLink'
 import { Tag } from '@/components/ui/Tag'
 import { TextLink } from '@/components/ui/TextLink'
-import { fill } from '@/lib/content/format'
 import type { Specialities, SpecialitiesHub } from '@/lib/content/schemas'
 
 /** 1 · 2 · 3 journey strip under the hero. The last step is highlighted. */
@@ -32,51 +31,25 @@ export function HubSteps({ steps }: { steps: SpecialitiesHub['steps'] }) {
   )
 }
 
-/** Department chips per group card before "+N more". */
-const CHIPS = 6
-
-export function GroupCards({
+/** Every department A–Z, each tile opening its page (or its doctors). */
+export function AllDepartments({
   copy,
   specialities,
 }: {
-  copy: SpecialitiesHub['groups']
+  copy: SpecialitiesHub['departments']
   specialities: Specialities
 }) {
-  if (specialities.groups.length === 0) return null
+  const departments = specialities.groups
+    .flatMap((group) => group.departments)
+    .sort((a, b) => (a.shortName || a.name).localeCompare(b.shortName || b.name))
+  if (departments.length === 0) return null
   return (
-    <section className="section" id="groups">
+    <section className="section" id="departments">
       <SectionHead head={copy.head} />
-      <div className="group-cards" data-reveal="">
-        {specialities.groups.map((group) => {
-          const href = group.viewAll.href
-          // up to six chips, featured departments first, so short groups list them all
-          const chips = [
-            ...group.departments.filter((d) => d.featured),
-            ...group.departments.filter((d) => !d.featured),
-          ].slice(0, CHIPS)
-          const more = group.departments.length - chips.length
-          return (
-            <article key={group.title} className={`group-card group-card--${group.color}`}>
-              <div className="group-card__body">
-                <h3>
-                  <SmartLink href={href}>{group.title}</SmartLink>
-                  <span className="group-card__count">{group.departments.length}</span>
-                </h3>
-                <p>{group.summary}</p>
-                <ul className="group-card__chips">
-                  {chips.map((dept) => (
-                    <li key={dept.name}>{dept.shortName || dept.name}</li>
-                  ))}
-                  {more > 0 && <li>{fill(copy.moreLabel, { count: more })}</li>}
-                </ul>
-                <SmartLink href={href} className="group-card__link">
-                  {fill(copy.viewAllLabel, { count: group.departments.length })}{' '}
-                  <Icon name="arrow" />
-                </SmartLink>
-              </div>
-            </article>
-          )
-        })}
+      <div className="dept-grid" data-reveal="">
+        {departments.map((dept, i) => (
+          <DeptCard key={dept.name} department={dept} index={i} linkLabel={copy.linkLabel} />
+        ))}
       </div>
     </section>
   )

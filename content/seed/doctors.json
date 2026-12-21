@@ -2535,18 +2535,26 @@
   {
     "name": "Dr. K.T. Beena",
     "department": "Ayurveda",
-    "qualifications": "",
+    "qualifications": "BAMS",
     "groups": [
       "broad-specialities"
     ],
     "featured": false,
-    "days": [],
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
     "href": "#",
     "order": 55,
     "published": true,
     "slug": "dr-k-t-beena",
-    "timings": "",
-    "highlight": true
+    "timings": "Mon–Sat, 11:00 AM – 1:00 PM and 2:00 PM – 4:00 PM",
+    "highlight": true,
+    "languages": "Malayalam, English, Hindi, Tamil"
   },
   {
     "name": "Dr. Asha Mathew",

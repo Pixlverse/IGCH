@@ -1,6 +1,6 @@
 {
   "seo": {
-    "title": "Karunya Hridayalaya Cardiac Centre, Kochi | Cardiology & Heart Surgery at IGCH",
+    "title": "Centre for Advanced Heart Care, Kochi | Cardiology & Heart Surgery at IGCH",
     "description": "Interventional cardiology and cardiothoracic surgery at Indira Gandhi Co-operative Hospital, Kadavanthra, Kochi. Angioplasty, pacemaker implantation, heart surgery and 24-hour cardiac emergency care."
   },
   "hero": {
@@ -13,11 +13,10 @@
     "crumbs": [
       { "label": "Home", "href": "/" },
       { "label": "Specialities", "href": "/specialities" },
-      { "label": "Heart Care", "href": "/specialities/super-specialities#departments" },
-      { "label": "Karunya Hridayalaya", "href": "/specialities/karunya-hridayalaya" }
+      { "label": "Centre for Advanced Heart Care", "href": "/specialities/advanced-heart-care" }
     ],
     "tag": "",
-    "title": { "before": "", "accent": "Karunya Hridayalaya", "after": " Cardiac Centre, Kochi" },
+    "title": { "before": "Centre for ", "accent": "Advanced Heart Care", "after": ", Kochi" },
     "lead": "Interventional cardiology and cardiothoracic surgery at Indira Gandhi Co-operative Hospital, Kadavanthra.",
     "ctas": []
   },
@@ -25,7 +24,7 @@
     {
       "heading": "Both working together",
       "paragraphs": [
-        "Looking for a cardiologist in Kochi? Karunya Hridayalaya Cardiac Centre at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, brings together interventional cardiology and cardiothoracic surgery under one cardiac team.",
+        "Looking for a cardiologist in Kochi? The Centre for Advanced Heart Care at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, brings together interventional cardiology and cardiothoracic surgery under one cardiac team.",
         "From diagnosing heart conditions and performing catheter-based procedures to surgical treatment, the centre provides cardiac care based on each patient's condition and medical needs.",
         "Patients can access cardiology consultations, cardiac investigations and specialist evaluation for conditions that may require angioplasty, pacemaker implantation or heart surgery."
       ],
@@ -43,7 +42,7 @@
       "eyebrow": "A significant step in cardiac care",
       "heading": "Leadless Pacemaker Implantation at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi",
       "paragraphs": [
-        "Karunya Hridayalaya has successfully performed a leadless pacemaker implantation at Indira Gandhi Co-operative Hospital, Kochi in 2026.",
+        "The Centre for Advanced Heart Care has successfully performed a leadless pacemaker implantation at Indira Gandhi Co-operative Hospital, Kochi in 2026.",
         "Unlike a conventional pacemaker, a leadless pacemaker is a small device placed directly inside the heart through a catheter-based procedure. It does not require a traditional chest incision or leads running through veins to the heart.",
         "This procedure represents an important development in the cardiac services available at IGCH and adds to the range of treatment options offered by its cardiac team."
       ],
@@ -60,7 +59,7 @@
       "id": "services",
       "heading": "Cardiac care under one team",
       "paragraphs": [
-        "Karunya Hridayalaya brings together two important areas of cardiac treatment: interventional cardiology and cardiothoracic surgery."
+        "The Centre for Advanced Heart Care brings together two important areas of cardiac treatment: interventional cardiology and cardiothoracic surgery."
       ],
       "cards": [
         {
@@ -128,7 +127,7 @@
       "heading": "Meet Our Cardiac Specialists",
       "paragraphs": [
         "Choosing the right cardiologist is an important step in managing a heart condition.",
-        "At Karunya Hridayalaya, patients can consult specialists in interventional cardiology and cardiothoracic and vascular surgery. The cardiac team evaluates each patient's condition, explains available treatment options and helps plan the next steps."
+        "At the Centre for Advanced Heart Care, patients can consult specialists in interventional cardiology and cardiothoracic and vascular surgery. The cardiac team evaluates each patient's condition, explains available treatment options and helps plan the next steps."
       ],
       "doctors": ["Cardiology", "Cardiothoracic & Vascular Surgery"],
       "ctas": [
@@ -169,7 +168,7 @@
       "id": "plan",
       "heading": "Plan your cardiac consultation",
       "paragraphs": [
-        "If you are looking for a cardiologist or cardiac treatment in Kochi, contact Karunya Hridayalaya at Indira Gandhi Co-operative Hospital, Kadavanthra, Kochi",
+        "If you are looking for a cardiologist or cardiac treatment in Kochi, contact the Centre for Advanced Heart Care at Indira Gandhi Co-operative Hospital, Kadavanthra, Kochi",
         "Our team can help you with specialist consultation enquiries, appointment details and information about available cardiac services."
       ],
       "facts": [
@@ -181,7 +180,7 @@
         { "label": "Emergency", "value": "0484 294 1600", "href": "emergency" }
       ],
       "after": [
-        "Karunya Hridayalaya Cardiac Centre",
+        "Centre for Advanced Heart Care",
         "Indira Gandhi Co-operative Hospital, Kochi."
       ],
       "ctas": [{ "label": "Book a cardiology appointment", "href": "booking", "style": "primary" }]

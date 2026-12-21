@@ -96,9 +96,9 @@
   flex-wrap: wrap;
   gap: 12px 28px;
 }
-/* "Developed by" + Pixlverse logo (white artwork on the deep green) */
+/* "Developed by" + Between Global logo (white artwork on the deep green) */
 .footer__credit { display: inline-flex; align-items: center; gap: 10px; margin: 0; }
-.footer__credit img { width: auto; height: 24px; }
+.footer__credit img { width: auto; height: 28px; }
 .footer__social { display: flex; gap: 20px; }
 .footer__social a { color: rgba(255,255,255,.85); transition: color .2s; }
 .footer__social a:hover { color: var(--accent); }

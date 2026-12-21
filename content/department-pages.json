@@ -22,10 +22,6 @@
             "href": "/specialities"
           },
           {
-            "label": "Broad Specialities",
-            "href": "/specialities/broad-specialities"
-          },
-          {
             "label": "Paediatrics and Neonatology",
             "href": "/specialities/paediatrics"
           }
@@ -259,10 +255,6 @@
           {
             "label": "Specialities",
             "href": "/specialities"
-          },
-          {
-            "label": "Broad Specialities",
-            "href": "/specialities/broad-specialities"
           },
           {
             "label": "Clinical Psychology",
@@ -535,10 +527,6 @@
             "href": "/specialities"
           },
           {
-            "label": "Clinical Support",
-            "href": "/specialities/clinical-support"
-          },
-          {
             "label": "Physiotherapy and Rehabilitation",
             "href": "/specialities/physiotherapy"
           }
@@ -738,10 +726,6 @@
           {
             "label": "Specialities",
             "href": "/specialities"
-          },
-          {
-            "label": "Clinical Support",
-            "href": "/specialities/clinical-support"
           },
           {
             "label": "Dietetics and Clinical Nutrition",
@@ -972,10 +956,6 @@
           {
             "label": "Specialities",
             "href": "/specialities"
-          },
-          {
-            "label": "Broad Specialities",
-            "href": "/specialities/broad-specialities"
           },
           {
             "label": "ENT",
@@ -1233,10 +1213,6 @@
           {
             "label": "Specialities",
             "href": "/specialities"
-          },
-          {
-            "label": "Clinical Support",
-            "href": "/specialities/clinical-support"
           },
           {
             "label": "Emergency Medicine",
@@ -1516,10 +1492,6 @@
             "href": "/specialities"
           },
           {
-            "label": "Super Specialities",
-            "href": "/specialities/super-specialities"
-          },
-          {
             "label": "Gastroenterology",
             "href": "/specialities/gastroenterology"
           }
@@ -1773,10 +1745,6 @@
           {
             "label": "Specialities",
             "href": "/specialities"
-          },
-          {
-            "label": "Super Specialities",
-            "href": "/specialities/super-specialities"
           },
           {
             "label": "Neurology",
@@ -2062,10 +2030,6 @@
             "href": "/specialities"
           },
           {
-            "label": "Super Specialities",
-            "href": "/specialities/super-specialities"
-          },
-          {
             "label": "Urology",
             "href": "/specialities/urology"
           }
@@ -2297,10 +2261,6 @@
           {
             "label": "Specialities",
             "href": "/specialities"
-          },
-          {
-            "label": "Broad Specialities",
-            "href": "/specialities/broad-specialities"
           },
           {
             "label": "Dermatology",
@@ -2538,10 +2498,6 @@
           {
             "label": "Specialities",
             "href": "/specialities"
-          },
-          {
-            "label": "Broad Specialities",
-            "href": "/specialities/broad-specialities"
           },
           {
             "label": "Diabetology",
@@ -2816,10 +2772,6 @@
             "href": "/specialities"
           },
           {
-            "label": "Clinical Support",
-            "href": "/specialities/clinical-support"
-          },
-          {
             "label": "Radiology and Imaging",
             "href": "/specialities/radiology"
           }
@@ -3090,10 +3042,6 @@
             "href": "/specialities"
           },
           {
-            "label": "Broad Specialities",
-            "href": "/specialities/broad-specialities"
-          },
-          {
             "label": "Pain and Palliative Care",
             "href": "/specialities/pain-and-palliative-care"
           }
@@ -3346,10 +3294,6 @@
             "href": "/specialities"
           },
           {
-            "label": "Broad Specialities",
-            "href": "/specialities/broad-specialities"
-          },
-          {
             "label": "Plastic Surgery",
             "href": "/specialities/plastic-surgery"
           }
@@ -3584,10 +3528,6 @@
             "href": "/specialities"
           },
           {
-            "label": "Broad Specialities",
-            "href": "/specialities/broad-specialities"
-          },
-          {
             "label": "Ophthalmology",
             "href": "/specialities/ophthalmology"
           }
@@ -3810,10 +3750,6 @@
           {
             "label": "Specialities",
             "href": "/specialities"
-          },
-          {
-            "label": "Clinical Support",
-            "href": "/specialities/clinical-support"
           },
           {
             "label": "Microbiology",
@@ -4073,10 +4009,6 @@
           {
             "label": "Specialities",
             "href": "/specialities"
-          },
-          {
-            "label": "Broad Specialities",
-            "href": "/specialities/broad-specialities"
           },
           {
             "label": "Pulmonary Medicine",
@@ -4357,10 +4289,6 @@
             "href": "/specialities"
           },
           {
-            "label": "Broad Specialities",
-            "href": "/specialities/broad-specialities"
-          },
-          {
             "label": "Dental and Maxillofacial Surgery",
             "href": "/specialities/dental"
           }
@@ -4611,10 +4539,6 @@
           {
             "label": "Specialities",
             "href": "/specialities"
-          },
-          {
-            "label": "Broad Specialities",
-            "href": "/specialities/broad-specialities"
           },
           {
             "label": "Obstetrics and Gynaecology",
@@ -4897,10 +4821,6 @@
             "href": "/specialities"
           },
           {
-            "label": "Broad Specialities",
-            "href": "/specialities/broad-specialities"
-          },
-          {
             "label": "Orthopaedics",
             "href": "/specialities/orthopaedics"
           }
@@ -5160,10 +5080,6 @@
             "href": "/specialities"
           },
           {
-            "label": "Broad Specialities",
-            "href": "/specialities/broad-specialities"
-          },
-          {
             "label": "General Medicine",
             "href": "/specialities/general-medicine"
           }
@@ -5415,10 +5331,6 @@
             "href": "/specialities"
           },
           {
-            "label": "Broad Specialities",
-            "href": "/specialities/broad-specialities"
-          },
-          {
             "label": "Anaesthesiology",
             "href": "/specialities/anaesthesiology"
           }
@@ -5640,6 +5552,263 @@
       }
     },
     {
+      "slug": "ayurveda",
+      "name": "Ayurveda",
+      "group": "broad-specialities",
+      "departments": [
+        "Ayurveda"
+      ],
+      "seo": {
+        "title": "Ayurveda Doctor in Kochi | Back Pain, Postnatal Care and Traditional Therapies at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi",
+        "description": "The Department of Ayurveda at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi provides traditional Kerala Ayurvedic consultation, medicines and doctor-supervised therapies within a multi-specialty hospital. Care covers persistent back pain, neck and joint stiffness, stress and poor sl"
+      },
+      "hero": {
+        "crumbs": [
+          {
+            "label": "Home",
+            "href": "/"
+          },
+          {
+            "label": "Specialities",
+            "href": "/specialities"
+          },
+          {
+            "label": "Ayurveda",
+            "href": "/specialities/ayurveda"
+          }
+        ],
+        "tag": "Department",
+        "title": {
+          "before": "Ayurveda",
+          "accent": "in Kochi",
+          "after": ""
+        },
+        "lead": "The Department of Ayurveda at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi provides traditional Kerala Ayurvedic consultation, medicines and doctor-supervised therapies within a multi-specialty hospital. Care covers persistent back pain, neck and joint stiffness, stress and poor sleep, postnatal recovery, and Ayurvedic skin and hair care. Therapies including Abhyanga, Shirodhara, Kizhi and Pizhichil are provided by experienced male and female therapists at IGCH, under the supervision of the Ayurveda physician.",
+        "ctas": [
+          {
+            "label": "Book an Ayurveda Consultation",
+            "href": "booking",
+            "style": "primary"
+          },
+          {
+            "label": "Meet Our Ayurveda Doctor",
+            "href": "#team",
+            "style": "light"
+          },
+          {
+            "label": "Call 0484 294 1600",
+            "href": "tel:04842941600",
+            "style": "light"
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "",
+          "heading": "When should you see an Ayurveda doctor?",
+          "paragraphs": [
+            "An Ayurveda doctor assesses symptoms, medical history, current medicines and lifestyle before recommending medicines, external therapies or lifestyle changes. Consider a consultation if you have:"
+          ],
+          "items": [
+            "Persistent back pain.",
+            "Neck stiffness or tension headaches.",
+            "Aching or stiff joints.",
+            "Muscle tightness or everyday physical fatigue.",
+            "Stress or mental exhaustion.",
+            "Poor or restless sleep.",
+            "Recovery needs after childbirth, including postnatal care (Prasava Raksha).",
+            "Skin or hair concerns where Ayurvedic personal care may be suitable.",
+            "Questions about Ayurvedic medicines or ongoing therapies, or a need for a second opinion."
+          ],
+          "note": "Urgent care: Ayurvedic therapies are not meant for emergencies. Seek immediate medical care for sudden severe pain, chest pain, trouble breathing, sudden weakness or a serious injury. For life-threatening emergencies, call 112.",
+          "after": [
+            "Related department: Emergency Medicine"
+          ]
+        },
+        {
+          "id": "",
+          "heading": "Ayurveda Services at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi",
+          "cards": [
+            {
+              "title": "Ayurveda consultations and medicines",
+              "paragraphs": [
+                "Assessment of symptoms, medical history and current medications, followed by advice on Ayurvedic medicines, external therapies, lifestyle adjustments, follow-up or referral to another department where needed. Therapies are provided by experienced male and female therapists under the doctor’s supervision. After examination, the doctor decides the oil or herb mix, duration and number of sessions."
+              ],
+              "items": [],
+              "after": [],
+              "ctas": []
+            },
+            {
+              "title": "Spine and joint care",
+              "paragraphs": [
+                "Assessment and doctor-supervised therapy for lower back pain, neck stiffness, knee discomfort and joint stiffness linked to posture, wear and tear or physical strain. Treatment may include targeted oil applications and herbal bundle therapies, depending on examination findings."
+              ],
+              "items": [],
+              "after": [],
+              "ctas": []
+            },
+            {
+              "title": "Stress and sleep support",
+              "paragraphs": [
+                "Calming external therapies may be recommended when stress is linked with tight shoulders, mental fatigue, tension headaches or restless sleep. The doctor will first check medical history and current medicines to decide what is suitable."
+              ],
+              "items": [],
+              "after": [],
+              "ctas": []
+            },
+            {
+              "title": "Postnatal care (Prasava Raksha)",
+              "paragraphs": [
+                "Individualised postnatal care after delivery, planned after checking overall health, delivery history, recovery stage and breastfeeding status. Care may include gentle oils, internal medicines or traditional postnatal routines, only where suitable for the mother.",
+                "Related department: Obstetrics and Gynaecology"
+              ],
+              "items": [],
+              "after": [],
+              "ctas": []
+            },
+            {
+              "title": "Ayurvedic skin and hair care",
+              "paragraphs": [
+                "Traditional skin and hair care treatments selected after assessing skin type, sensitivity, current products and any underlying skin or scalp condition.",
+                "Related department: Dermatology"
+              ],
+              "items": [],
+              "after": [],
+              "ctas": []
+            },
+            {
+              "title": "Abhyanga (oil massage)",
+              "paragraphs": [
+                "A full-body rhythmic massage using warm medicated oil chosen for your health needs. It is commonly chosen to ease muscle tension and support relaxation."
+              ],
+              "items": [],
+              "after": [],
+              "ctas": []
+            },
+            {
+              "title": "Shirodhara",
+              "paragraphs": [
+                "Warm medicated oil, or a suitable decoction, poured in a steady and gentle stream across the forehead. It is commonly used for stress, mental fatigue and sleep difficulties."
+              ],
+              "items": [],
+              "after": [],
+              "ctas": []
+            },
+            {
+              "title": "Kizhi (herbal bundle therapy)",
+              "paragraphs": [
+                "Warm linen bundles packed with medicinal herbs or powders, applied with firm and rhythmic pressure. It is often recommended for localised pain, joint stiffness and spine discomfort."
+              ],
+              "items": [],
+              "after": [],
+              "ctas": []
+            },
+            {
+              "title": "Pizhichil (warm oil bath)",
+              "paragraphs": [
+                "Continuous streams of warm medicated oil poured over the body along with gentle massage. It is frequently used for deeper relaxation, joint discomfort and stiffness."
+              ],
+              "items": [],
+              "after": [],
+              "ctas": []
+            }
+          ]
+        },
+        {
+          "id": "",
+          "heading": "What happens during your first Ayurveda consultation?",
+          "paragraphs": [
+            "The doctor asks about your symptoms, reviews existing health conditions and checks the medicines, supplements and Ayurvedic products you currently use. Please mention allergies, pregnancy or breastfeeding early in the consultation. Based on assessment, the doctor will explain whether medicines, external therapies, lifestyle changes or further medical evaluation are appropriate. Ayurvedic care should work alongside essential modern medicine, not in place of it and prescribed tablets should not be stopped without speaking to your treating doctor first."
+          ]
+        },
+        {
+          "id": "",
+          "heading": "What should you bring?",
+          "items": [
+            "Past prescriptions and medical records, if available.",
+            "Recent blood test or scan reports.",
+            "List of current medicines, supplements and Ayurvedic products.",
+            "Discharge summaries from previous surgeries or hospital stays.",
+            "Details of allergies, pregnancy or breastfeeding, where relevant."
+          ]
+        },
+        {
+          "id": "team",
+          "heading": "Meet Our Ayurveda Doctor in Kochi",
+          "doctors": [
+            "Ayurveda"
+          ]
+        },
+        {
+          "id": "faq",
+          "heading": "Frequently asked questions",
+          "faqs": [
+            {
+              "question": "Where can I consult an Ayurveda doctor in Kochi?",
+              "answer": [
+                "You can consult Dr. Beena K. T., BAMS at the Department of Ayurveda, Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi."
+              ]
+            },
+            {
+              "question": "What is the difference between Abhyanga and Pizhichil?",
+              "answer": [
+                "Abhyanga is a therapeutic full-body massage using warm medicated oil. Pizhichil combines a continuous pour of warm medicated oil over the body with gentle massage and is usually recommended for deeper relaxation and joint support."
+              ]
+            },
+            {
+              "question": "Do you offer treatment for back pain, neck pain and joint stiffness?",
+              "answer": [
+                "Yes. Spine and joint care at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi, may include doctor-supervised therapies such as Kizhi, Abhyanga and Pizhichil, depending on examination findings."
+              ]
+            },
+            {
+              "question": "Is Shirodhara available at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi?",
+              "answer": [
+                "Yes. Shirodhara is available at IGCH, Kadavanthra, after an initial consultation with Dr. Beena K. T."
+              ]
+            },
+            {
+              "question": "Do you provide Ayurvedic postnatal care?",
+              "answer": [
+                "Yes. Postnatal care (Prasava Raksha) is planned around each mother’s recovery stage, health and breastfeeding status."
+              ]
+            },
+            {
+              "question": "Are both male and female therapists available?",
+              "answer": [
+                "Yes. Experienced male and female therapists are available and therapies are provided under the doctor’s supervision."
+              ]
+            },
+            {
+              "question": "Can I take Ayurvedic medicines with my regular tablets?",
+              "answer": [
+                "Some herbs can interact with prescription medicines. Share a full list of current medicines and supplements with Dr. Beena and your primary doctor before starting anything new."
+              ]
+            },
+            {
+              "question": "How many therapy sessions will I need?",
+              "answer": [
+                "It depends on your condition and response to treatment. Short-term tension may need only a few sessions, while long-term spine or joint problems may need a structured course. The doctor will advise after examination."
+              ]
+            },
+            {
+              "question": "How can I book an Ayurveda appointment at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi?",
+              "answer": [
+                "Call 0484 294 1600 or use the Book an Ayurveda Consultation button on this page."
+              ]
+            }
+          ]
+        }
+      ],
+      "cta": {
+        "heading": "Looking for an Ayurveda Doctor in Kochi?",
+        "link": {
+          "label": "Get directions",
+          "href": "https://www.google.com/maps/search/?api=1&query=Indira+Gandhi+Co-operative+Hospital+Kadavanthra+Kochi"
+        }
+      }
+    },
+    {
       "slug": "oncology",
       "name": "Oncology",
       "group": "super-specialities",
@@ -5661,10 +5830,6 @@
           {
             "label": "Specialities",
             "href": "/specialities"
-          },
-          {
-            "label": "Super Specialities",
-            "href": "/specialities/super-specialities"
           },
           {
             "label": "Oncology",

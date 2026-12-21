@@ -1,7 +1,6 @@
 import { expect, test, type Page } from '@playwright/test'
 
 import departmentsSeed from '../../content/seed/departments.json'
-import doctorsSeed from '../../content/seed/doctors.json'
 import { PAGES, SITES } from '../support/sites'
 
 /* Phase 1 inner pages (Next.js only: there is no legacy original). */
@@ -34,7 +33,7 @@ for (const path of PAGES) {
 }
 
 test('header nav marks the current section and opens dropdowns', async ({ page }) => {
-  await open(page, '/specialities/clinical-support')
+  await open(page, '/specialities/oncology')
   const current = page.locator('.nav__link[aria-current=page]')
   await expect(current).toHaveCount(1)
   await expect(current).toHaveText('Specialities')
@@ -68,21 +67,42 @@ test('doctor finder filters by speciality and name', async ({ page }) => {
   await expect(page.locator('.finder__empty')).toBeVisible()
 })
 
-test('group pages list their own departments and doctors', async ({ page }) => {
-  await open(page, '/specialities/broad-specialities')
-  // published broad-speciality departments in the department data
-  const broad = departmentsSeed.filter(
-    (d) => d.published !== false && d.group === 'broad-specialities',
-  ).length
-  await expect(page.locator('.dept-card')).toHaveCount(broad)
-  await expect(page.locator('.count-card strong')).toHaveText(String(broad))
-  await expect(page.locator('.pills [aria-current=page]')).toHaveText('Broad Specialities')
-  // every published doctor listed under this group in the doctor data
-  const listed = doctorsSeed.filter(
-    (d) => d.published !== false && d.groups.includes('broad-specialities'),
-  ).length
-  expect(listed).toBeGreaterThan(0)
-  await expect(page.locator('#doctors .doctor')).toHaveCount(listed)
+test('the old speciality group pages redirect to the specialities hub', async ({ page }) => {
+  for (const group of ['super-specialities', 'broad-specialities', 'clinical-support']) {
+    await open(page, `/specialities/${group}`)
+    await expect(page).toHaveURL(/\/specialities$/)
+  }
+})
+
+test('the Karunya Hridayalaya address opens the Centre for Advanced Heart Care', async ({
+  page,
+}) => {
+  await open(page, '/specialities/karunya-hridayalaya')
+  await expect(page).toHaveURL(/\/specialities\/advanced-heart-care$/)
+  await expect(page.locator('h1')).toContainText('Advanced Heart Care')
+})
+
+test('the specialities hub lists every department A-Z', async ({ page }) => {
+  await open(page, '/specialities')
+  const published = departmentsSeed.filter((d) => d.published !== false).length
+  const cards = page.locator('#departments .dept-card')
+  await expect(cards).toHaveCount(published)
+  const names = await cards.locator('h3').allInnerTexts()
+  expect(names).toEqual([...names].sort((a, b) => a.localeCompare(b)))
+  // a department with its own page links to it
+  await expect(page.locator('#dept-urology')).toHaveAttribute('href', '/specialities/urology')
+})
+
+test('the specialities menu lists departments, heart care and doctors', async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 })
+  await open(page, '/')
+  const menu = page.locator('.nav__item--menu', { hasText: 'Specialities' })
+  await menu.hover()
+  await expect(menu.locator('.nav__menu a')).toHaveText([
+    'All departments',
+    'Centre for Advanced Heart Care',
+    'Find a doctor',
+  ])
 })
 
 test('news filters show only the chosen kind of update', async ({ page }) => {

@@ -23,7 +23,7 @@ export async function buildServiceMetadata(key: ServicePageKey) {
 }
 
 /**
- * Standalone service pages (Karunya Hridayalaya, Dialysis, Insurance, Canteen,
+ * Standalone service pages (Centre for Advanced Heart Care, Dialysis, Insurance, Canteen,
  * College of Nursing): hero, text sections from /content, closing band.
  */
 export async function ServicePageView({ pageKey }: { pageKey: ServicePageKey }) {

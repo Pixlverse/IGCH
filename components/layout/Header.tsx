@@ -8,7 +8,6 @@ import { SmartLink } from '@/components/ui/SmartLink'
 import type { Navigation, SiteSettings } from '@/lib/content/schemas'
 
 import { HeaderShell, MenuToggle } from './HeaderShell'
-import { LanguageToggle } from './LanguageToggle'
 import { MainNav, MainNavFallback } from './MainNav'
 
 export function Header({ site, nav }: { site: SiteSettings; nav: Navigation }) {
@@ -37,7 +36,6 @@ export function Header({ site, nav }: { site: SiteSettings; nav: Navigation }) {
         <div className="header__top">
           <Brand site={site} />
           <div className="header__actions">
-            <LanguageToggle languages={site.languages} label={site.languageGroupLabel} />
             {/* phones: icon-only emergency button beside the menu toggle */}
             {emergency.phone.tel && (
               <EmergencyPill site={site} className="emergency-pill--mobile" />

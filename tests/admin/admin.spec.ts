@@ -70,8 +70,8 @@ test('adding a doctor shows them on the website straight away', async ({ page })
   await expect(page).toHaveURL(/\/admin\/doctors\?saved=\w+&page=2$/)
   await expect(page.locator('tr.is-saved')).toContainText('Dr. Test Physician')
 
-  await page.goto('/specialities/super-specialities')
-  const card = page.locator('#doctors .doctor', { hasText: 'Dr. Test Physician' })
+  await page.goto('/doctors?q=Test%20Physician')
+  const card = page.locator('.doc-card', { hasText: 'Dr. Test Physician' })
   await expect(card).toBeVisible()
   await expect(card.locator('img')).toHaveAttribute('alt', 'Portrait of Dr. Test Physician')
   // the uploaded file is actually served (next/image fetches it from /uploads)
@@ -140,7 +140,7 @@ test('editing a department updates the speciality page', async ({ page }) => {
   await page.getByLabel('One-line description').fill('Kidney stones, prostate and bladder care.')
   await page.getByRole('button', { name: 'Save changes' }).click()
   await expect(page).toHaveURL(/saved=\w+/)
-  await page.goto('/specialities/super-specialities')
+  await page.goto('/specialities')
   await expect(page.locator('#dept-urology')).toContainText(
     'Kidney stones, prostate and bladder care.',
   )
@@ -257,10 +257,10 @@ test('an image can be removed from the form', async ({ page }) => {
   await expect(page.locator('.admin-upload__status')).toContainText('will be removed')
   await page.getByRole('button', { name: 'Save changes' }).click()
   await expect(page).toHaveURL(/saved=\w+/)
-  await page.goto('/specialities/super-specialities')
-  const card = page.locator('#doctors .doctor', { hasText: 'Dr. Test Physician' })
+  await page.goto('/doctors?q=Test%20Physician')
+  const card = page.locator('.doc-card', { hasText: 'Dr. Test Physician' })
   await expect(card.locator('img')).toHaveCount(0)
-  await expect(card.locator('svg.illus')).toHaveCount(1)
+  await expect(card.locator('.initials')).toHaveCount(1)
 })
 
 test('job openings appear on the Careers page with an apply link', async ({ page }) => {

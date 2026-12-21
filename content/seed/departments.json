@@ -9,7 +9,7 @@
       "label": "",
       "tone": "green"
     },
-    "href": "#",
+    "href": "/specialities/advanced-heart-care",
     "order": 1,
     "published": true
   },
@@ -23,7 +23,7 @@
       "label": "",
       "tone": "green"
     },
-    "href": "#",
+    "href": "/specialities/advanced-heart-care",
     "order": 2,
     "published": true
   },
@@ -359,7 +359,7 @@
       "label": "Traditional",
       "tone": "lime"
     },
-    "href": "#",
+    "href": "/specialities/ayurveda",
     "order": 26,
     "published": true
   },

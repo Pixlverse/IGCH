@@ -18,10 +18,23 @@ const nextConfig: NextConfig = {
     // admin image/PDF uploads go through server actions (3 MB files + form overhead)
     serverActions: { bodySizeLimit: '4mb' },
   },
-  // The original site is a single page with fragment links only, so no
-  // redirects are required. Add any future URL changes here.
+  // URL changes, so old links and bookmarks keep working
   async redirects() {
-    return [{ source: '/index.html', destination: '/', permanent: true }]
+    return [
+      { source: '/index.html', destination: '/', permanent: true },
+      // the speciality group pages were removed: departments are not grouped on the site
+      ...['super-specialities', 'broad-specialities', 'clinical-support'].map((group) => ({
+        source: `/specialities/${group}`,
+        destination: '/specialities',
+        permanent: true,
+      })),
+      // Karunya Hridayalaya was merged into the Centre for Advanced Heart Care
+      {
+        source: '/specialities/karunya-hridayalaya',
+        destination: '/specialities/advanced-heart-care',
+        permanent: true,
+      },
+    ]
   },
 }
 

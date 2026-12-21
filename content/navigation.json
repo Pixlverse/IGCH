@@ -37,20 +37,16 @@
       "hasMenu": true,
       "children": [
         {
-          "label": "Super Specialities",
-          "href": "/specialities/super-specialities"
+          "label": "All departments",
+          "href": "/specialities#departments"
         },
         {
-          "label": "Broad Specialities",
-          "href": "/specialities/broad-specialities"
+          "label": "Centre for Advanced Heart Care",
+          "href": "/specialities/advanced-heart-care"
         },
         {
-          "label": "Clinical Support",
-          "href": "/specialities/clinical-support"
-        },
-        {
-          "label": "Karunya Hridayalaya",
-          "href": "/specialities/karunya-hridayalaya"
+          "label": "Find a doctor",
+          "href": "/doctors"
         }
       ]
     },
@@ -155,16 +151,8 @@
       "heading": "Specialities",
       "links": [
         {
-          "label": "Super Specialities",
-          "href": "/specialities/super-specialities"
-        },
-        {
-          "label": "Broad Specialities",
-          "href": "/specialities/broad-specialities"
-        },
-        {
-          "label": "Clinical Support",
-          "href": "/specialities/clinical-support"
+          "label": "All departments",
+          "href": "/specialities#departments"
         },
         {
           "label": "Find a doctor",

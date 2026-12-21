@@ -9,7 +9,7 @@
       "color": "green",
       "viewAll": {
         "label": "View all super specialities",
-        "href": "/specialities/super-specialities"
+        "href": "/specialities#departments"
       }
     },
     {
@@ -21,7 +21,7 @@
       "color": "amber",
       "viewAll": {
         "label": "View all broad specialities",
-        "href": "/specialities/broad-specialities"
+        "href": "/specialities#departments"
       }
     },
     {
@@ -33,7 +33,7 @@
       "color": "blue",
       "viewAll": {
         "label": "View all clinical support",
-        "href": "/specialities/clinical-support"
+        "href": "/specialities#departments"
       }
     }
   ]

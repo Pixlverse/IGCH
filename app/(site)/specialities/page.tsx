@@ -4,7 +4,7 @@ import { HeroPhoto } from '@/components/page/HeroPhoto'
 import { PageHero } from '@/components/page/PageHero'
 import { QuickCheck } from '@/components/page/QuickCheck'
 import { DoctorFinder } from '@/components/specialities/DoctorFinder'
-import { CentreCards, GroupCards, HubSteps } from '@/components/specialities/HubSections'
+import { AllDepartments, CentreCards, HubSteps } from '@/components/specialities/HubSections'
 import { SpecialitySearch } from '@/components/specialities/SpecialitySearch'
 import { SmartLink } from '@/components/ui/SmartLink'
 import { getDoctors, getSiteSettings, getSpecialities, getSpecialitiesHub } from '@/lib/content'
@@ -60,7 +60,7 @@ export default async function SpecialitiesPage() {
         </div>
       </PageHero>
       <HubSteps steps={hub.steps} />
-      <GroupCards copy={hub.groups} specialities={specialities} />
+      <AllDepartments copy={hub.departments} specialities={specialities} />
       <CentreCards centres={hub.centres} />
       <DoctorFinder copy={hub.finder} doctors={doctors.items} />
       <section className="section">

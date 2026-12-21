@@ -43,6 +43,11 @@ for (const [site, url] of Object.entries(SITES)) {
     test('language toggle swaps pressed state', async ({ page }) => {
       await page.setViewportSize({ width: 1440, height: 900 })
       await open(page, url)
+      if (site === 'next') {
+        // the rebuild has no language switch (English only)
+        await expect(page.locator('.lang')).toHaveCount(0)
+        return
+      }
       const [en, ml] = [page.locator('.lang button').nth(0), page.locator('.lang button').nth(1)]
       await expect(en).toHaveAttribute('aria-pressed', 'true')
       await ml.click()
