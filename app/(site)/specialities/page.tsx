@@ -25,7 +25,8 @@ export default async function SpecialitiesPage() {
   ])
   const { hero } = hub
   const entries = searchEntries(specialities, doctors)
-  const deptCount = specialities.groups.reduce((n, g) => n + g.departments.length, 0)
+  const deptCount = specialities.departments.length
+  const departmentNames = specialities.departments.map((d) => d.name)
 
   return (
     <main>
@@ -62,7 +63,7 @@ export default async function SpecialitiesPage() {
       <HubSteps steps={hub.steps} />
       <AllDepartments copy={hub.departments} specialities={specialities} />
       <CentreCards centres={hub.centres} />
-      <DoctorFinder copy={hub.finder} doctors={doctors.items} />
+      <DoctorFinder copy={hub.finder} doctors={doctors.items} specialities={departmentNames} />
       <section className="section">
         <div className="help-row" data-reveal="">
           <QuickCheck content={hub.quickCheck} name="hub-faq" />

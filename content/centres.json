@@ -23,7 +23,7 @@
       "tag": { "label": "Oncology", "tone": "purple" },
       "title": "Cancer care led by Dr.\u00a0V.P.\u00a0Gangadharan.",
       "body": "Medical and surgical oncology - diagnosis, chemotherapy and surgery coordinated by one team.",
-      "link": { "label": "Meet the oncology team", "href": "/doctors?q=Oncology" }
+      "link": { "label": "Meet the oncology team", "href": "/specialities/oncology" }
     },
     {
       "variant": "cream",

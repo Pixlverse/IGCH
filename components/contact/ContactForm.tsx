@@ -156,10 +156,7 @@ export function ContactForm({ copy }: { copy: Pick<ContactPage, 'form' | 'succes
         {consent.error}
       </div>
       <div className="hp" aria-hidden="true">
-        <label>
-          Website
-          <input tabIndex={-1} autoComplete="off" {...register('website')} />
-        </label>
+        <input tabIndex={-1} autoComplete="off" {...register('website')} />
       </div>
       {serverError && (
         <p className="booking__error field--wide" role="alert">
@@ -169,7 +166,7 @@ export function ContactForm({ copy }: { copy: Pick<ContactPage, 'form' | 'succes
       <div className="field--wide">
         <button type="submit" className="btn btn--primary" disabled={isSubmitting}>
           {isSubmitting && <span className="btn-spinner" aria-hidden="true" />}
-              {isSubmitting ? t('sending') : t('submit')}
+          {isSubmitting ? t('sending') : t('submit')}
         </button>
       </div>
     </form>

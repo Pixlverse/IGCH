@@ -5,17 +5,39 @@
   },
   "hero": {
     "crumbs": [
-      { "label": "Home", "href": "/" },
-      { "label": "Book an Appointment", "href": "/book-appointment" }
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Book an Appointment",
+        "href": "/book-appointment"
+      }
     ],
-    "title": { "before": "Book an", "accent": "appointment", "after": "" },
+    "title": {
+      "before": "Book an",
+      "accent": "appointment",
+      "after": ""
+    },
     "lead": "Choose a doctor and a preferred time. Our appointment desk will call you to confirm your slot."
   },
   "steps": [
-    { "title": "Select the doctor", "hint": "Speciality and doctor" },
-    { "title": "Date and time", "hint": "Your preferred slot" },
-    { "title": "Patient details", "hint": "Who is the appointment for" },
-    { "title": "Confirm", "hint": "Review and send" }
+    {
+      "title": "Select the doctor",
+      "hint": "Speciality and doctor"
+    },
+    {
+      "title": "Date and time",
+      "hint": "Your preferred slot"
+    },
+    {
+      "title": "Patient details",
+      "hint": "Who is the appointment for"
+    },
+    {
+      "title": "Confirm",
+      "hint": "Review and send"
+    }
   ],
   "labels": {
     "doctorSearch": "Know the doctor's name?",
@@ -67,9 +89,18 @@
     ],
     "hoursTitle": "OPD hours",
     "hours": [
-      { "label": "Monday - Saturday", "value": "[OPD hours]" },
-      { "label": "Sunday", "value": "[OPD hours]" },
-      { "label": "Emergency", "value": "24 hours, every day" }
+      {
+        "label": "Monday – Saturday",
+        "value": "7:30 AM – 7:00 PM (timings vary by doctor)"
+      },
+      {
+        "label": "Sunday",
+        "value": "No OPD"
+      },
+      {
+        "label": "Emergency",
+        "value": "24 hours, every day"
+      }
     ]
   },
   "success": {

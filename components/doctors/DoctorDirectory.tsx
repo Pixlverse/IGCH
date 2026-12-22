@@ -1,7 +1,7 @@
 'use client'
 
 import clsx from 'clsx'
-import { useMemo, useState, useSyncExternalStore } from 'react'
+import { useState, useSyncExternalStore } from 'react'
 
 import { Icon } from '@/components/icons/Icon'
 import { SmartLink } from '@/components/ui/SmartLink'
@@ -49,12 +49,15 @@ export function DoctorDirectory({
   copy,
   labels,
   doctors,
+  specialities,
   bookingHref,
   blogCounts = {},
 }: {
   copy: DoctorsPage['directory']
   labels: DoctorsPage['card']
   doctors: Doctor[]
+  /** the department list, in the hospital's priority order */
+  specialities: string[]
   bookingHref: string
   /** articles per doctor (by search key of the name) */
   blogCounts?: Record<string, number>
@@ -73,10 +76,6 @@ export function DoctorDirectory({
     speciality: state.speciality ?? urlSpeciality,
   }
 
-  const specialities = useMemo(
-    () => [...new Set(doctors.map((d) => d.department).filter(Boolean))].sort(),
-    [doctors],
-  )
   const shown = doctors.filter((doctor) => matches(doctor, filters, today))
   const filtered = Object.values(filters).some(Boolean)
   const set = (patch: Partial<Filters>) => setFilters((current) => ({ ...current, ...patch }))

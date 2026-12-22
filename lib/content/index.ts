@@ -49,7 +49,6 @@ const COPY_SCHEMAS = {
   navigation: NavigationSchema,
   home: HomePageSchema,
   centres: CentresSchema,
-  specialities: SpecialitiesSchema,
   guide: GuideSchema,
   facilities: FacilitiesSchema,
   news: NewsCopySchema,
@@ -184,18 +183,9 @@ export async function getDoctor(slug: string) {
   return items.find((doctor) => doctor.slug === slug && doctor.href === `/doctors/${slug}`)
 }
 
-/** Speciality groups (copy) with their departments (collection). */
+/** Published departments, in display (priority) order. */
 export async function getSpecialities() {
-  const [copy, departments] = await Promise.all([
-    loadCopy('specialities'),
-    loadCollection('departments'),
-  ])
-  return SpecialitiesSchema.parse({
-    groups: copy.groups.map((group) => ({
-      ...group,
-      departments: departments.filter((dept) => dept.group === group.slug),
-    })),
-  })
+  return SpecialitiesSchema.parse({ departments: await loadCollection('departments') })
 }
 
 const asText = (value: unknown) => (typeof value === 'string' ? value : '')
@@ -264,6 +254,21 @@ export async function getNotices() {
       status: asText(row.status),
     }
   }
+  const tenderRows = rows.filter((row) => row.kind === 'tender')
+  const tender = (row: Row) => {
+    // the date box and "Closes" show the closing date when there is one
+    const close = asText(row.closeDate)
+    const base = item(close ? { ...row, date: close } : row)
+    const open = asText(row.openDate)
+    const number = asText(row.tenderNo)
+    return {
+      ...base,
+      number: number ? fill(copy.tenders.numberLabel, { number }) : '',
+      lastDate: base.date ? fill(copy.tenders.lastDateLabel, { date: base.date }) : '',
+      openDate: open ? fill(copy.tenders.openDateLabel, { date: formatDate(open) }) : '',
+      closesOn: close ? kochiDay(close) : '',
+    }
+  }
   return NoticesSchema.parse({
     ...copy,
     announcements: {
@@ -274,22 +279,12 @@ export async function getNotices() {
     },
     tenders: {
       ...copy.tenders,
-      items: rows
-        .filter((row) => row.kind === 'tender')
-        // closed tenders leave the site (the page also re-checks in the browser)
-        .filter((row) => !isClosed(asText(row.closeDate)))
-        .map((row) => {
-          // the date box and "Closes" show the closing date when there is one
-          const close = asText(row.closeDate)
-          const base = item(close ? { ...row, date: close } : row)
-          const open = asText(row.openDate)
-          return {
-            ...base,
-            lastDate: base.date ? fill(copy.tenders.lastDateLabel, { date: base.date }) : '',
-            openDate: open ? fill(copy.tenders.openDateLabel, { date: formatDate(open) }) : '',
-            closesOn: close ? kochiDay(close) : '',
-          }
-        }),
+      // closed tenders move to the archive (the page also re-checks in the browser)
+      items: tenderRows.filter((row) => !isClosed(asText(row.closeDate))).map(tender),
+      archive: tenderRows
+        .filter((row) => isClosed(asText(row.closeDate)))
+        .sort((a, b) => asText(b.closeDate).localeCompare(asText(a.closeDate)))
+        .map(tender),
     },
   })
 }

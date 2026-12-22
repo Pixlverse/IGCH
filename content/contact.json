@@ -5,10 +5,20 @@
   },
   "hero": {
     "crumbs": [
-      { "label": "Home", "href": "/" },
-      { "label": "Contact", "href": "/contact" }
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact"
+      }
     ],
-    "title": { "before": "We're here to", "accent": "help", "after": "" },
+    "title": {
+      "before": "We're here to",
+      "accent": "help",
+      "after": ""
+    },
     "lead": "Call us, visit us at Kadavanthra or send a message. For a medical emergency, call the emergency line at any time."
   },
   "cards": [
@@ -43,6 +53,14 @@
       "href": "tel:04842941600",
       "tone": "purple",
       "icon": "clipboard"
+    },
+    {
+      "title": "Email",
+      "body": "General enquiries and feedback",
+      "value": "igchhospitalcochin@yahoo.com",
+      "href": "mailto:igchhospitalcochin@yahoo.com",
+      "tone": "green",
+      "icon": "doc"
     },
     {
       "title": "Insurance desk",
@@ -81,10 +99,26 @@
     "directionsLabel": "Get directions",
     "hoursTitle": "Opening hours",
     "hours": [
-      { "label": "Emergency", "value": "24 hours, every day" },
-      { "label": "OPD", "value": "[OPD hours]" },
-      { "label": "Visiting hours", "value": "12 noon – 2 pm and 5 pm – 7 pm" },
-      { "label": "Open 24×7", "value": "Emergency, Pharmacy, X-ray, Laboratory, MRI & CT scan" }
+      {
+        "label": "Emergency",
+        "value": "24 hours, every day"
+      },
+      {
+        "label": "OPD",
+        "value": "Monday – Saturday, 7:30 AM – 7:00 PM (timings vary by doctor). No OPD on Sundays."
+      },
+      {
+        "label": "Visiting hours",
+        "value": "12 noon – 2 pm and 5 pm – 7 pm"
+      },
+      {
+        "label": "Open 24×7",
+        "value": "Emergency, Pharmacy, X-ray, Laboratory, MRI & CT scan"
+      },
+      {
+        "label": "Valet parking",
+        "value": "KOKO Valet Parking, 8:00 AM – 6:00 PM, ₹100. Request your car through the KOKO app."
+      }
     ]
   },
   "form": {

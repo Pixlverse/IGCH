@@ -3,7 +3,13 @@ import { RevealOnScroll } from '@/components/motion/RevealOnScroll'
 import { CtaBand } from '@/components/page/CtaBand'
 import { HeroPhoto } from '@/components/page/HeroPhoto'
 import { PageHero } from '@/components/page/PageHero'
-import { getDoctors, getDoctorsPage, getLibrary, getSiteSettings } from '@/lib/content'
+import {
+  getDoctors,
+  getDoctorsPage,
+  getLibrary,
+  getSiteSettings,
+  getSpecialities,
+} from '@/lib/content'
 import { searchKey } from '@/lib/content/format'
 import { buildPageMetadata } from '@/lib/seo'
 
@@ -14,11 +20,12 @@ export async function generateMetadata() {
 
 /** Doctor directory: search, speciality chips and filters, profile cards. */
 export default async function DoctorsPage() {
-  const [site, page, doctors, library] = await Promise.all([
+  const [site, page, doctors, library, specialities] = await Promise.all([
     getSiteSettings(),
     getDoctorsPage(),
     getDoctors(),
     getLibrary(),
+    getSpecialities(),
   ])
   // how many Wellness Library articles each doctor wrote
   const blogCounts: Record<string, number> = {}
@@ -39,6 +46,7 @@ export default async function DoctorsPage() {
         copy={page.directory}
         labels={page.card}
         doctors={doctors.items}
+        specialities={specialities.departments.map((d) => d.name)}
         bookingHref={site.booking.href}
         blogCounts={blogCounts}
       />

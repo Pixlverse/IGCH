@@ -7,7 +7,7 @@
       "height": 1536
     },
     "title": "Everything you'd ask at the front desk, in one place.",
-    "body": "Five short guides - from reaching us to what you'll find on campus."
+    "body": "Short guides - from reaching us to what you'll find on campus."
   },
   "cards": [
     {
@@ -28,16 +28,9 @@
       "icon": "parking",
       "tone": "lime",
       "title": "Parking",
-      "body": "Limited parking on campus.",
-      "href": "#",
-      "tag": "Valet available"
-    },
-    {
-      "icon": "bed",
-      "tone": "yellow",
-      "title": "Nearby accommodation",
-      "body": "Hotels and lodges close to the hospital for families travelling in.",
-      "href": "#"
+      "body": "KOKO Valet Parking, 8:00 AM – 6:00 PM, ₹100. Request your car through the KOKO app.",
+      "href": "/facilities",
+      "tag": "Valet parking"
     },
     {
       "icon": "plus",

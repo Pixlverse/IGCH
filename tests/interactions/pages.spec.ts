@@ -1,6 +1,7 @@
 import { expect, test, type Page } from '@playwright/test'
 
 import departmentsSeed from '../../content/seed/departments.json'
+import doctorsSeed from '../../content/seed/doctors.json'
 import { PAGES, SITES } from '../support/sites'
 
 /* Phase 1 inner pages (Next.js only: there is no legacy original). */
@@ -59,8 +60,10 @@ test('doctor finder filters by speciality and name', async ({ page }) => {
   await expect(cards).toHaveCount(4) // featured doctors before a search
   await page.locator('.finder__form select').first().selectOption('Cardiology')
   await page.getByRole('button', { name: 'Find a doctor' }).click()
-  await expect(cards).toHaveCount(2)
-  await expect(cards.locator('h3')).toHaveText(['Dr. Nigil Cletus', 'Dr. Sobin S. Joseph'])
+  // cardiologists and heart surgeons: Cardiothoracic & Vascular Surgery is part of Cardiology
+  const cardiac = doctorsSeed.filter((d) => d.department === 'Cardiology' && d.published)
+  await expect(cards).toHaveCount(cardiac.length)
+  await expect(cards.locator('h3').first()).toBeVisible()
   await page.locator('.finder__form select').first().selectOption('')
   await page.locator('.finder__form input').fill('zzz')
   await page.getByRole('button', { name: 'Find a doctor' }).click()
@@ -82,13 +85,18 @@ test('the Karunya Hridayalaya address opens the Centre for Advanced Heart Care',
   await expect(page.locator('h1')).toContainText('Advanced Heart Care')
 })
 
-test('the specialities hub lists every department A-Z', async ({ page }) => {
+test("the specialities hub lists every department in the hospital's order", async ({ page }) => {
   await open(page, '/specialities')
-  const published = departmentsSeed.filter((d) => d.published !== false).length
+  const published = departmentsSeed
+    .filter((d) => d.published !== false)
+    .sort((a, b) => a.order - b.order)
   const cards = page.locator('#departments .dept-card')
-  await expect(cards).toHaveCount(published)
-  const names = await cards.locator('h3').allInnerTexts()
-  expect(names).toEqual([...names].sort((a, b) => a.localeCompare(b)))
+  await expect(cards).toHaveCount(published.length)
+  await expect(cards.locator('h3')).toHaveText(published.map((d) => d.shortName || d.name))
+  // no grouping anywhere on the page
+  await expect(page.locator('main')).not.toContainText(
+    /super specialit|broad specialit|clinical support/i,
+  )
   // a department with its own page links to it
   await expect(page.locator('#dept-urology')).toHaveAttribute('href', '/specialities/urology')
 })
@@ -118,7 +126,9 @@ test('news filters show only the chosen kind of update', async ({ page }) => {
   await expect(page.locator('#tenders')).toBeVisible()
   await page.getByRole('button', { name: 'News', exact: true }).click()
   await expect(page.locator('.board-col')).toHaveCount(0)
-  await expect(page.locator('.news-latest .article-card')).toHaveCount(6)
+  // a featured story and two highlights, then the rest under "Latest news" (no pagination yet)
+  await expect(page.locator('.news-latest .article-card')).toHaveCount(1)
+  await expect(page.locator('.pagination')).toHaveCount(0)
 })
 
 test('wellness library filters, searches and pages', async ({ page }) => {

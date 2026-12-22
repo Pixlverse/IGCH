@@ -28,6 +28,13 @@ const nextConfig: NextConfig = {
         destination: '/specialities',
         permanent: true,
       })),
+      { source: '/specialities/pulmonology', destination: '/specialities/pulmonary-medicine', permanent: true },
+      // the leadless pacemaker story's address now matches its title
+      {
+        source: '/news/worlds-smallest-pacemaker',
+        destination: '/news/leadless-pacemaker-kochi',
+        permanent: true,
+      },
       // Karunya Hridayalaya was merged into the Centre for Advanced Heart Care
       {
         source: '/specialities/karunya-hridayalaya',

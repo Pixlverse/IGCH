@@ -1,38 +1,32 @@
 [
   {
-    "group": "super-specialities",
-    "name": "Cardiology",
+    "name": "Medical Oncology",
     "shortName": "",
-    "description": "Diagnosis and management of heart conditions, including coronary artery disease, hypertension, heart failure and heart rhythm disorders. The department also provides cardiac services such as pacemaker implantation, where clinically indicated.",
-    "featured": true,
+    "description": "Medical treatment for different types of cancer, including chemotherapy and other drug-based therapies. Treatment plans are based on the type and stage of cancer and the individual patient's needs.",
     "badge": {
       "label": "",
       "tone": "green"
     },
-    "href": "/specialities/advanced-heart-care",
+    "href": "/specialities/oncology",
     "order": 1,
     "published": true
   },
   {
-    "group": "super-specialities",
-    "name": "Cardiothoracic & Vascular Surgery",
-    "shortName": "CTVS",
-    "description": "Surgical treatment for conditions affecting the heart, chest and major blood vessels. This includes heart surgery, chest (thoracic) surgery, and vascular and endovascular procedures such as stenting and EVAR, a repair of a swollen aorta from inside the blood vessel.",
-    "featured": true,
+    "name": "Surgical Oncology",
+    "shortName": "",
+    "description": "Surgical treatment for cancer, with procedures planned according to the type, location and stage of the disease. Care may be coordinated with medical oncology and other specialists as part of the patient's treatment plan.",
     "badge": {
       "label": "",
       "tone": "green"
     },
-    "href": "/specialities/advanced-heart-care",
+    "href": "/specialities/oncology",
     "order": 2,
     "published": true
   },
   {
-    "group": "super-specialities",
-    "name": "Medical Oncology",
+    "name": "Paediatric Oncology",
     "shortName": "",
-    "description": "Medical treatment for different types of cancer, including chemotherapy and other drug-based therapies. Treatment plans are based on the type and stage of cancer and the individual patient's needs.",
-    "featured": true,
+    "description": "Specialist care for infants, children and adolescents diagnosed with cancer. The department focuses on diagnosis, treatment planning and ongoing care for childhood cancers.",
     "badge": {
       "label": "",
       "tone": "green"
@@ -42,81 +36,69 @@
     "published": true
   },
   {
-    "group": "super-specialities",
-    "name": "Surgical Oncology",
+    "name": "Cardiology",
     "shortName": "",
-    "description": "Surgical treatment for cancer, with procedures planned according to the type, location and stage of the disease. Care may be coordinated with medical oncology and other specialists as part of the patient's treatment plan.",
-    "featured": true,
+    "description": "Diagnosis and treatment of heart conditions, including coronary artery disease, heart failure and heart rhythm disorders, with angioplasty, pacemaker implantation and heart, chest and vascular surgery under one cardiac team at the Centre for Advanced Heart Care.",
     "badge": {
-      "label": "",
-      "tone": "green"
+      "label": "Centre for Advanced Heart Care",
+      "tone": "lime"
     },
-    "href": "/specialities/oncology",
+    "href": "/specialities/advanced-heart-care",
     "order": 4,
     "published": true
   },
   {
-    "group": "super-specialities",
-    "name": "Paediatric Oncology",
-    "shortName": "",
-    "description": "Specialist care for infants, children and adolescents diagnosed with cancer. The department focuses on diagnosis, treatment planning and ongoing care for childhood cancers.",
-    "featured": true,
-    "badge": {
-      "label": "",
-      "tone": "green"
-    },
-    "href": "/specialities/oncology",
-    "order": 5,
-    "published": true
-  },
-  {
-    "group": "super-specialities",
     "name": "Neurology",
     "shortName": "",
     "description": "Diagnosis and medical treatment of conditions affecting the brain, spinal cord and nerves, including stroke, epilepsy, headaches and migraine, nerve damage (neuropathy) and movement disorders such as Parkinson's disease. The team also provides care for patients with urgent neurological conditions in the emergency department and intensive care unit.",
-    "featured": true,
     "badge": {
       "label": "",
       "tone": "green"
     },
     "href": "/specialities/neurology",
-    "order": 6,
+    "order": 5,
     "published": true
   },
   {
-    "group": "super-specialities",
     "name": "Neurosurgery",
     "shortName": "",
     "description": "Surgical treatment for conditions affecting the brain, spine and nervous system, including brain and spinal tumours, head injuries and spinal disorders.",
-    "featured": false,
     "badge": {
       "label": "",
       "tone": "green"
     },
     "href": "#",
-    "order": 7,
+    "order": 6,
     "published": true
   },
   {
-    "group": "super-specialities",
     "name": "Gastroenterology",
     "shortName": "",
     "description": "Diagnosis and treatment of problems with the food pipe (oesophagus), stomach, intestines, liver, pancreas and gallbladder, including endoscopy, which uses a thin camera to look inside the digestive tract.",
-    "featured": false,
     "badge": {
       "label": "",
       "tone": "green"
     },
     "href": "/specialities/gastroenterology",
+    "order": 7,
+    "published": true
+  },
+  {
+    "name": "Nephrology",
+    "shortName": "",
+    "description": "Medical care for acute and chronic kidney disease, kidney-related high blood pressure and complications of kidney failure. The department also manages the hospital’s Dialysis Unit, providing regular haemodialysis and dialysis support for critically ill patients in intensive care.",
+    "badge": {
+      "label": "",
+      "tone": "green"
+    },
+    "href": "#",
     "order": 8,
     "published": true
   },
   {
-    "group": "super-specialities",
-    "name": "Nephrology",
+    "name": "General & Laparoscopic Surgery",
     "shortName": "",
-    "description": "Medical care for acute and chronic kidney disease, kidney-related high blood pressure and complications of kidney failure. The department also manages the hospital’s Dialysis Unit, providing regular haemodialysis and dialysis support for critically ill patients in intensive care.",
-    "featured": false,
+    "description": "Surgical care for conditions that may require conventional or minimally invasive procedures.",
     "badge": {
       "label": "",
       "tone": "green"
@@ -126,109 +108,93 @@
     "published": true
   },
   {
-    "group": "super-specialities",
-    "name": "Urology",
-    "shortName": "",
-    "description": "Diagnosis and treatment of conditions affecting the kidneys, bladder and urinary tract, as well as the male reproductive system. These include kidney stones, urinary tract infections and prostate conditions. The department also provides care for urinary problems in women and children, along with reconstructive urological procedures.",
-    "featured": false,
-    "badge": {
-      "label": "",
-      "tone": "green"
-    },
-    "href": "/specialities/urology",
-    "order": 10,
-    "published": true
-  },
-  {
-    "group": "broad-specialities",
-    "name": "General Medicine",
-    "shortName": "",
-    "description": "Diagnosis and treatment of common illnesses, infections, chronic conditions and other adult health concerns.",
-    "featured": true,
-    "badge": {
-      "label": "",
-      "tone": "green"
-    },
-    "href": "/specialities/general-medicine",
-    "order": 11,
-    "published": true
-  },
-  {
-    "group": "broad-specialities",
-    "name": "General & Laparoscopic Surgery",
-    "shortName": "",
-    "description": "Surgical care for conditions that may require conventional or minimally invasive procedures.",
-    "featured": false,
-    "badge": {
-      "label": "",
-      "tone": "green"
-    },
-    "href": "#",
-    "order": 12,
-    "published": true
-  },
-  {
-    "group": "broad-specialities",
     "name": "Plastic Surgery",
     "shortName": "",
     "description": "Reconstructive and cosmetic surgery to restore form and function after injury, illness or surgery.",
-    "featured": false,
     "badge": {
       "label": "",
       "tone": "green"
     },
     "href": "/specialities/plastic-surgery",
-    "order": 13,
+    "order": 10,
     "published": true
   },
   {
-    "group": "broad-specialities",
-    "name": "Obstetrics & Gynaecology",
+    "name": "Pulmonary Medicine",
     "shortName": "",
-    "description": "Healthcare for women at different stages of life, including pregnancy, childbirth and gynaecological conditions.",
-    "featured": true,
+    "description": "Diagnosis and treatment of conditions affecting the lungs and respiratory system, including asthma and other breathing disorders.",
     "badge": {
       "label": "",
       "tone": "green"
     },
-    "href": "/specialities/obstetrics-gynaecology",
-    "order": 14,
+    "href": "/specialities/pulmonary-medicine",
+    "order": 11,
     "published": true
   },
   {
-    "group": "broad-specialities",
-    "name": "Paediatrics",
+    "name": "Paediatrics & Neonatology",
     "shortName": "",
     "description": "Medical care for infants, children and adolescents, including the diagnosis and treatment of childhood illnesses.",
-    "featured": true,
     "badge": {
       "label": "",
       "tone": "green"
     },
     "href": "/specialities/paediatrics",
-    "order": 15,
+    "order": 12,
     "published": true
   },
   {
-    "group": "broad-specialities",
+    "name": "Obstetrics & Gynaecology",
+    "shortName": "",
+    "description": "Healthcare for women at different stages of life, including pregnancy, childbirth and gynaecological conditions.",
+    "badge": {
+      "label": "",
+      "tone": "green"
+    },
+    "href": "/specialities/obstetrics-gynaecology",
+    "order": 13,
+    "published": true
+  },
+  {
     "name": "Orthopaedics",
     "shortName": "",
     "description": "Treatment and management of conditions affecting bones, joints, muscles and the musculoskeletal system, including injuries and fractures.",
-    "featured": true,
     "badge": {
       "label": "",
       "tone": "green"
     },
     "href": "/specialities/orthopaedics",
+    "order": 14,
+    "published": true
+  },
+  {
+    "name": "Urology",
+    "shortName": "",
+    "description": "Diagnosis and treatment of conditions affecting the kidneys, bladder and urinary tract, as well as the male reproductive system. These include kidney stones, urinary tract infections and prostate conditions. The department also provides care for urinary problems in women and children, along with reconstructive urological procedures.",
+    "badge": {
+      "label": "",
+      "tone": "green"
+    },
+    "href": "/specialities/urology",
+    "order": 15,
+    "published": true
+  },
+  {
+    "name": "General Medicine",
+    "shortName": "",
+    "description": "Diagnosis and treatment of common illnesses, infections, chronic conditions and other adult health concerns.",
+    "badge": {
+      "label": "",
+      "tone": "green"
+    },
+    "href": "/specialities/general-medicine",
     "order": 16,
     "published": true
   },
   {
-    "group": "broad-specialities",
     "name": "Diabetology",
     "shortName": "",
     "description": "Care for people with diabetes, including blood sugar management, monitoring and guidance on preventing complications.",
-    "featured": false,
     "badge": {
       "label": "",
       "tone": "green"
@@ -238,234 +204,177 @@
     "published": true
   },
   {
-    "group": "broad-specialities",
-    "name": "Pulmonology",
-    "shortName": "",
-    "description": "Diagnosis and treatment of conditions affecting the lungs and respiratory system, including asthma and other breathing disorders.",
-    "featured": false,
-    "badge": {
-      "label": "",
-      "tone": "green"
-    },
-    "href": "/specialities/pulmonology",
-    "order": 18,
-    "published": true
-  },
-  {
-    "group": "broad-specialities",
-    "name": "ENT",
-    "shortName": "",
-    "description": "Medical and surgical care for conditions affecting the ear, nose and throat.",
-    "featured": false,
-    "badge": {
-      "label": "",
-      "tone": "green"
-    },
-    "href": "/specialities/ent",
-    "order": 19,
-    "published": true
-  },
-  {
-    "group": "broad-specialities",
-    "name": "Ophthalmology",
-    "shortName": "",
-    "description": "Eye examinations, vision care and treatment of eye conditions.",
-    "featured": false,
-    "badge": {
-      "label": "",
-      "tone": "green"
-    },
-    "href": "/specialities/ophthalmology",
-    "order": 20,
-    "published": true
-  },
-  {
-    "group": "broad-specialities",
-    "name": "Dermatology",
-    "shortName": "",
-    "description": "Diagnosis and treatment of skin, hair and nail conditions.",
-    "featured": false,
-    "badge": {
-      "label": "",
-      "tone": "green"
-    },
-    "href": "/specialities/dermatology",
-    "order": 21,
-    "published": true
-  },
-  {
-    "group": "broad-specialities",
-    "name": "Dental & Maxillofacial Surgery",
-    "shortName": "",
-    "description": "Dental care and treatment of conditions affecting the teeth, mouth, jaw and facial structures.",
-    "featured": true,
-    "badge": {
-      "label": "",
-      "tone": "green"
-    },
-    "href": "/specialities/dental",
-    "order": 22,
-    "published": true
-  },
-  {
-    "group": "broad-specialities",
-    "name": "Psychiatry",
-    "shortName": "",
-    "description": "Assessment and treatment of mental health conditions, with support for emotional and psychological wellbeing.",
-    "featured": false,
-    "badge": {
-      "label": "",
-      "tone": "green"
-    },
-    "href": "#",
-    "order": 23,
-    "published": true
-  },
-  {
-    "group": "broad-specialities",
-    "name": "Clinical Psychology",
-    "shortName": "",
-    "description": "Psychological assessment, counselling and therapy for adults, children, adolescents, couples and families.",
-    "featured": false,
-    "badge": {
-      "label": "",
-      "tone": "green"
-    },
-    "href": "/specialities/clinical-psychology",
-    "order": 24,
-    "published": true
-  },
-  {
-    "group": "broad-specialities",
-    "name": "Palliative Medicine",
-    "shortName": "",
-    "description": "Care focused on relieving pain and other symptoms, improving comfort and supporting patients and families living with serious illnesses.",
-    "featured": false,
-    "badge": {
-      "label": "New",
-      "tone": "lime"
-    },
-    "href": "/specialities/pain-and-palliative-care",
-    "order": 25,
-    "published": true
-  },
-  {
-    "group": "broad-specialities",
-    "name": "Ayurveda",
-    "shortName": "",
-    "description": "Traditional Ayurvedic healthcare and treatment based on individual health needs.",
-    "featured": true,
-    "badge": {
-      "label": "Traditional",
-      "tone": "lime"
-    },
-    "href": "/specialities/ayurveda",
-    "order": 26,
-    "published": true
-  },
-  {
-    "group": "clinical-support",
     "name": "Emergency Medicine",
     "shortName": "",
     "description": "Round-the-clock medical attention for accidents, injuries and sudden illnesses. Our emergency team is available 24 hours a day.",
-    "featured": true,
     "badge": {
       "label": "24/7",
       "tone": "emergency"
     },
     "href": "/specialities/emergency-medicine",
-    "order": 27,
-    "published": false,
+    "order": 18,
+    "published": true,
     "tone": "red"
   },
   {
-    "group": "broad-specialities",
     "name": "Anaesthesiology",
     "shortName": "",
     "description": "Anaesthesia and pain management services for patients undergoing surgical and other medical procedures.",
-    "featured": true,
     "badge": {
       "label": "",
       "tone": "green"
     },
     "href": "/specialities/anaesthesiology",
-    "order": 28,
+    "order": 19,
     "published": true,
     "tone": "purple"
   },
   {
-    "group": "clinical-support",
-    "name": "Radiology & Imaging",
+    "name": "ENT",
     "shortName": "",
-    "description": "Diagnostic imaging services, including X-rays, ultrasound and CT scans, to help doctors investigate and assess medical conditions.",
-    "featured": true,
+    "description": "Medical and surgical care for conditions affecting the ear, nose and throat.",
     "badge": {
       "label": "",
       "tone": "green"
     },
-    "href": "/specialities/radiology",
-    "order": 29,
-    "published": false,
-    "tone": "blue"
+    "href": "/specialities/ent",
+    "order": 20,
+    "published": true
   },
   {
-    "group": "clinical-support",
+    "name": "Dental & Maxillofacial Surgery",
+    "shortName": "",
+    "description": "Dental care and treatment of conditions affecting the teeth, mouth, jaw and facial structures.",
+    "badge": {
+      "label": "",
+      "tone": "green"
+    },
+    "href": "/specialities/dental",
+    "order": 21,
+    "published": true
+  },
+  {
+    "name": "Ophthalmology",
+    "shortName": "",
+    "description": "Eye examinations, vision care and treatment of eye conditions.",
+    "badge": {
+      "label": "",
+      "tone": "green"
+    },
+    "href": "/specialities/ophthalmology",
+    "order": 22,
+    "published": true
+  },
+  {
+    "name": "Dermatology",
+    "shortName": "",
+    "description": "Diagnosis and treatment of skin, hair and nail conditions.",
+    "badge": {
+      "label": "",
+      "tone": "green"
+    },
+    "href": "/specialities/dermatology",
+    "order": 23,
+    "published": true
+  },
+  {
     "name": "Microbiology",
     "shortName": "",
     "description": "Laboratory testing to identify bacteria, viruses, fungi and other microorganisms that may cause infections.",
-    "featured": true,
     "badge": {
       "label": "",
       "tone": "green"
     },
     "href": "/specialities/microbiology",
-    "order": 30,
+    "order": 24,
     "published": false,
     "tone": "green"
   },
   {
-    "group": "clinical-support",
-    "name": "EECP",
+    "name": "Psychiatry",
     "shortName": "",
-    "description": "Enhanced External Counterpulsation (EECP) is a non-invasive treatment used for selected patients with certain heart conditions. Treatment suitability is assessed by a cardiologist.",
-    "featured": true,
+    "description": "Assessment and treatment of mental health conditions, with support for emotional and psychological wellbeing.",
     "badge": {
       "label": "",
       "tone": "green"
     },
     "href": "#",
-    "order": 31,
-    "published": true,
-    "tone": "yellow"
+    "order": 25,
+    "published": true
   },
   {
-    "group": "clinical-support",
-    "name": "Physiotherapy",
+    "name": "Pain & Palliative Care",
     "shortName": "",
-    "description": "Rehabilitation and physical therapy to help patients improve movement, strength and function after illness, injury or surgery.",
-    "featured": false,
+    "description": "Care focused on relieving pain and other symptoms, improving comfort and supporting patients and families living with serious illnesses.",
+    "badge": {
+      "label": "New",
+      "tone": "lime"
+    },
+    "href": "/specialities/pain-and-palliative-care",
+    "order": 26,
+    "published": true
+  },
+  {
+    "name": "Ayurveda",
+    "shortName": "",
+    "description": "Traditional Ayurvedic healthcare and treatment based on individual health needs.",
+    "badge": {
+      "label": "Traditional",
+      "tone": "lime"
+    },
+    "href": "/specialities/ayurveda",
+    "order": 27,
+    "published": true
+  },
+  {
+    "name": "Radiology & Imaging",
+    "shortName": "",
+    "description": "Diagnostic imaging services, including X-rays, ultrasound and CT scans, to help doctors investigate and assess medical conditions.",
     "badge": {
       "label": "",
       "tone": "green"
     },
-    "href": "/specialities/physiotherapy",
-    "order": 32,
-    "published": true,
-    "tone": "red"
+    "href": "/specialities/radiology",
+    "order": 28,
+    "published": false,
+    "tone": "blue"
   },
   {
-    "group": "clinical-support",
+    "name": "Clinical Psychology",
+    "shortName": "",
+    "description": "Psychological assessment, counselling and therapy for adults, children, adolescents, couples and families.",
+    "badge": {
+      "label": "",
+      "tone": "green"
+    },
+    "href": "/specialities/clinical-psychology",
+    "order": 29,
+    "published": true
+  },
+  {
     "name": "Dietetics",
     "shortName": "",
     "description": "Personalised nutritional guidance to support patients with medical conditions, during treatment and throughout recovery.",
-    "featured": false,
     "badge": {
       "label": "",
       "tone": "green"
     },
     "href": "/specialities/dietetics",
-    "order": 33,
+    "order": 30,
     "published": true,
     "tone": "purple"
+  },
+  {
+    "name": "Physiotherapy",
+    "shortName": "",
+    "description": "Rehabilitation and physical therapy to help patients improve movement, strength and function after illness, injury or surgery.",
+    "badge": {
+      "label": "",
+      "tone": "green"
+    },
+    "href": "/specialities/physiotherapy",
+    "order": 31,
+    "published": true,
+    "tone": "red"
   }
 ]

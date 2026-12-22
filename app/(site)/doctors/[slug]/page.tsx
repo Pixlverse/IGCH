@@ -86,7 +86,9 @@ async function Profile({ params }: Props) {
           <Breadcrumbs crumbs={crumbs} />
           {(doctor.department || doctor.highlight) && (
             <p className="profile-hero__tags">
-              {doctor.department && <span className="tag profile-hero__dept">{doctor.department}</span>}
+              {doctor.department && (
+                <span className="tag profile-hero__dept">{doctor.department}</span>
+              )}
               {doctor.highlight && card.featured && (
                 <span className="tag tag--yellow profile-hero__featured">{card.featured}</span>
               )}

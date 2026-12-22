@@ -80,7 +80,7 @@ export const TONES = ['green', 'purple', 'yellow', 'red', 'blue'] as const
 export type Tone = (typeof TONES)[number]
 
 /** Button styles content may choose for a CTA. */
-const ctaStyle = () => oneOf(['primary', 'light', 'white', 'outline', 'dark'], 'primary')
+const ctaStyle = () => oneOf(['primary', 'light', 'white', 'outline', 'dark', 'red'], 'primary')
 const cta = () => z.object({ label: z.string().min(1), href: href(), style: ctaStyle() })
 
 export const ImageSchema = z.object({
@@ -229,8 +229,6 @@ export const HomePageSchema = obj({
     filterAriaLabel: str(),
     /** `{phone}` becomes a tel: link */
     helpText: str(),
-    countSuffix: str(),
-    countOf: str(),
     emptyText: str(),
   }),
   doctors: obj({ head: sectionHead() }),
@@ -310,32 +308,18 @@ export const CentresSchema = obj({
   cards: list(z.object({ ...centreBase, variant: oneOf(['purple', 'cream'], 'purple') })),
 })
 
+/** Every published department, in the hospital's priority order (departments are not grouped). */
 export const SpecialitiesSchema = obj({
-  groups: list(
+  departments: list(
     z.object({
-      /** URL segment under /specialities; also the key for speciality-groups.json */
-      slug: str(),
-      title: str(),
-      tagline: str(),
-      /** one-line description on the /specialities group cards */
-      summary: str(),
-      icon: oneOf(ICONS, 'pulse'),
-      color: oneOf(['green', 'amber', 'blue'], 'green'),
-      viewAll: link(),
-      departments: list(
-        z.object({
-          name: z.string().min(1),
-          /** compact label for cards and chips, e.g. "CTVS" */
-          shortName: str(),
-          description: str(),
-          href: href(),
-          /** listed as a chip on the /specialities group card */
-          featured: bool(),
-          badge: tag(),
-          /** icon-box colour; falls back to a repeating palette */
-          tone: oneOf(TONES, 'green').optional().catch(undefined),
-        }),
-      ),
+      name: z.string().min(1),
+      /** compact label for cards and chips, e.g. "CTVS" */
+      shortName: str(),
+      description: str(),
+      href: href(),
+      badge: tag(),
+      /** icon-box colour; falls back to a repeating palette */
+      tone: oneOf(TONES, 'green').optional().catch(undefined),
     }),
   ),
 })
@@ -385,8 +369,6 @@ export const DoctorsSchema = obj({
       qualifications: str(),
       href: href(),
       image: image(),
-      /** speciality group slugs this doctor is listed under */
-      groups: list(z.string()),
       /** shown on the home page */
       featured: bool(true),
       /** hospital-highlighted profile: a "Featured" label, listed first in its department */
@@ -496,6 +478,17 @@ const boardItem = {
   title: str(),
   href: href(),
 }
+const tenderItem = () =>
+  z.object({
+    ...boardItem,
+    status: str(),
+    /** "Tender No. …", or empty */
+    number: str(),
+    lastDate: str(),
+    openDate: str(),
+    /** YYYY-MM-DD, so the browser can move tenders that have closed to the archive */
+    closesOn: str(),
+  })
 export const NoticesSchema = obj({
   title: str(),
   ariaLabel: str(),
@@ -514,16 +507,13 @@ export const NoticesSchema = obj({
     lastDateLabel: str(),
     /** `{date}` is replaced with the opening date */
     openDateLabel: str(),
-    items: list(
-      z.object({
-        ...boardItem,
-        status: str(),
-        lastDate: str(),
-        openDate: str(),
-        /** YYYY-MM-DD, so the browser can drop tenders that have closed */
-        closesOn: str(),
-      }),
-    ),
+    /** `{number}` is replaced with the tender number */
+    numberLabel: str(),
+    /** heading of the list of closed tenders */
+    archiveLabel: str(),
+    items: list(tenderItem()),
+    /** tenders whose closing date has passed, newest first */
+    archive: list(tenderItem()),
   }),
 })
 
@@ -613,6 +603,10 @@ const servicePageShape = () => ({
     /** photo beside the heading; without one the hero is full width */
     image: image(),
     ctas: ctas(),
+    /** `feature`: the bigger full-colour hero of a flagship page */
+    variant: oneOf(['default', 'feature'], 'default'),
+    /** highlight boxes under a feature hero */
+    highlights: list(z.object({ value: str(), label: str() })),
   }),
   sections: infoSections(),
   cta: obj({ heading: str(), link: link() }),
@@ -621,7 +615,7 @@ export const ServicePageSchema = obj(servicePageShape())
 
 /**
  * Department pages (/specialities/<slug>): the service-page layout, plus the
- * departments whose doctors are listed and the speciality group it sits in.
+ * departments whose doctors are listed.
  */
 export const DepartmentPagesSchema = obj({
   pages: list(
@@ -629,7 +623,6 @@ export const DepartmentPagesSchema = obj({
       ...servicePageShape(),
       slug: z.string().min(1),
       name: str(),
-      group: str(),
       /** department names (as in the departments list) whose doctors are shown */
       departments: list(z.string()),
     }),
@@ -1009,7 +1002,6 @@ export type HomePage = z.infer<typeof HomePageSchema>
 export type SectionHead = HomePage['centres']['head']
 export type Centres = z.infer<typeof CentresSchema>
 export type Specialities = z.infer<typeof SpecialitiesSchema>
-export type SpecialityGroup = Specialities['groups'][number]
 export type Doctors = z.infer<typeof DoctorsSchema>
 export type Guide = z.infer<typeof GuideSchema>
 export type Facilities = z.infer<typeof FacilitiesSchema>
@@ -1023,7 +1015,7 @@ export type AccentTitle = z.infer<ReturnType<typeof accentTitle>>
 export type QuickCheck = z.infer<ReturnType<typeof quickCheck>>
 export type AboutPage = z.infer<typeof AboutPageSchema>
 export type SpecialitiesHub = z.infer<typeof SpecialitiesHubSchema>
-export type Department = SpecialityGroup['departments'][number]
+export type Department = Specialities['departments'][number]
 export type Doctor = Doctors['items'][number]
 export type Library = z.infer<typeof LibrarySchema>
 export type NewsPage = z.infer<typeof NewsPageSchema>

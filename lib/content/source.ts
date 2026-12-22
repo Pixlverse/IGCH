@@ -32,7 +32,6 @@ import figuresSeed from '@/content/seed/figures.json'
 import newsSeed from '@/content/seed/news.json'
 import noticesSeed from '@/content/seed/notices.json'
 import settingsSeed from '@/content/seed/settings.json'
-import specialities from '@/content/specialities.json'
 import specialitiesHub from '@/content/specialities-hub.json'
 import { connectDb, isDbConfigured } from '@/lib/db/mongo'
 import { collectionModel, Setting, type CollectionName } from '@/lib/db/models'
@@ -55,7 +54,6 @@ const COPY_DOCUMENTS = {
   navigation,
   home,
   centres,
-  specialities,
   guide,
   facilities,
   news,

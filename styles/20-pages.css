@@ -588,3 +588,59 @@ a.dept-card:hover .dept-card__link svg { transform: translateX(4px); }
 .section > .h2,
 .library__title,
 .news-body__title { padding-inline: clamp(4px, 2.4vw, 36px); }
+
+/* ---------- Feature hero (Centre for Advanced Heart Care) ---------- */
+.feature-hero {
+  position: relative;
+  overflow: hidden;
+  display: grid;
+  gap: 40px;
+  padding: 56px 64px 40px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(120deg, #5a0f16 0%, #8f1d26 45%, #b4232f 100%);
+  color: var(--white);
+  isolation: isolate;
+}
+.feature-hero__art { position: absolute; inset: 0 0 0 auto; width: 52%; z-index: -1; }
+.feature-hero__art img { width: 100%; height: 100%; object-fit: cover; opacity: .45; mix-blend-mode: luminosity; }
+.feature-hero__art::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #8f1d26 0%, rgba(143,29,38,.35) 55%, rgba(143,29,38,.1) 100%); }
+.feature-hero__body { max-width: 760px; }
+.feature-hero .crumbs ol, .feature-hero .crumbs [aria-current] { color: rgba(255,255,255,.88); }
+.feature-hero .crumbs li + li::before { color: rgba(255,255,255,.55); }
+.feature-hero .crumbs a:hover { color: var(--white); }
+.feature-hero__tag {
+  display: inline-block;
+  margin-top: 22px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(255,255,255,.14);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: .02em;
+}
+.feature-hero__title { margin: 18px 0 16px; font-size: clamp(44px, 5.2vw, 80px); line-height: .98; font-weight: 800; letter-spacing: -0.035em; }
+.feature-hero__title .accent { color: #ffd2cf; }
+.feature-hero__lead { max-width: 620px; font-size: 18px; line-height: 1.55; color: rgba(255,255,255,.9); }
+.feature-hero .page-hero__links { margin-top: 28px; }
+.feature-hero__highlights { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; list-style: none; margin: 0; padding: 0; }
+.feature-hero__highlights li {
+  display: grid;
+  align-content: start;
+  gap: 6px;
+  padding: 22px 22px 20px;
+  border-radius: 20px;
+  background: rgba(255,255,255,.12);
+  backdrop-filter: blur(6px);
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.18);
+}
+.feature-hero__highlights strong { font-size: clamp(26px, 2.4vw, 36px); line-height: 1; font-weight: 800; letter-spacing: -0.03em; color: #ffd2cf; }
+.feature-hero__highlights span { font-size: 14px; line-height: 1.4; color: rgba(255,255,255,.88); }
+@media (max-width: 1100px) {
+  .feature-hero { padding: 44px 40px 32px; }
+  .feature-hero__highlights { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .feature-hero__art { width: 100%; opacity: .6; }
+}
+@media (max-width: 640px) {
+  .feature-hero { padding: 32px 22px 24px; }
+  .feature-hero__highlights { grid-template-columns: 1fr; }
+}

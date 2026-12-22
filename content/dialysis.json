@@ -11,12 +11,25 @@
       "height": 1500
     },
     "crumbs": [
-      { "label": "Home", "href": "/" },
-      { "label": "Facilities", "href": "/facilities" },
-      { "label": "Dialysis Centre", "href": "/facilities/dialysis" }
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Facilities",
+        "href": "/facilities"
+      },
+      {
+        "label": "Dialysis Centre",
+        "href": "/facilities/dialysis"
+      }
     ],
     "tag": "Dialysis Centre in Kochi",
-    "title": { "before": "Care in", "accent": "Every Cycle.", "after": "" },
+    "title": {
+      "before": "Care in",
+      "accent": "Every Cycle.",
+      "after": ""
+    },
     "lead": "Making dialysis accessible for everyone with free sessions for patients who need financial help.",
     "ctas": []
   },
@@ -29,11 +42,22 @@
         "The unit in numbers as of December 2026"
       ],
       "stats": [
-        { "value": "{{haemodialysis-sessions}}", "label": "haemodialysis sessions completed" },
-        { "value": "{{free-dialysis.number}}", "label": "sessions provided free" },
-        { "value": "24/7", "label": "ICU, emergency care and blood storage on the same campus" }
+        {
+          "value": "{{haemodialysis-sessions}}",
+          "label": "haemodialysis sessions completed"
+        },
+        {
+          "value": "{{free-dialysis.number}}",
+          "label": "sessions provided free"
+        },
+        {
+          "value": "24/7",
+          "label": "ICU, emergency care and blood storage on the same campus"
+        }
       ],
-      "after": ["For dialysis enquiries, contact our team."]
+      "after": [
+        "For dialysis enquiries, contact our team."
+      ]
     },
     {
       "id": "treatments",
@@ -74,7 +98,9 @@
       "paragraphs": [
         "Dialysis care involves more than the treatment itself. At IGCH, our nephrologist, Dr. Bibin Johny (MBBS, MD General Medicine, DM Nephrology), works alongside a team of dialysis nurses, renal dietitians and social workers. Together, they provide medical care, dietary guidance and practical support throughout your treatment."
       ],
-      "doctors": ["Nephrology"],
+      "doctors": [
+        "Nephrology"
+      ],
       "after": [
         "To consult a kidney specialist in Kochi, contact our team for appointment details."
       ]
@@ -107,11 +133,11 @@
       "id": "know-before-you-book",
       "heading": "Know Before You Book",
       "facts": [
-        { "label": "Timings", "value": "[To be provided by hospital]" },
-        { "label": "Number of machines", "value": "[To be provided by hospital]" },
-        { "label": "How to book", "value": "[To be provided by hospital]" },
-        { "label": "Cost per session", "value": "[To be provided by hospital]" },
-        { "label": "Dialysis Enquiries", "value": "+91 89437 61439", "href": "tel:+918943761439" }
+        {
+          "label": "Dialysis Enquiries",
+          "value": "+91 89437 61439",
+          "href": "tel:+918943761439"
+        }
       ]
     },
     {
@@ -142,6 +168,9 @@
   ],
   "cta": {
     "heading": "Need dialysis or a kidney consultation? Talk to our team.",
-    "link": { "label": "", "href": "#" }
+    "link": {
+      "label": "",
+      "href": "#"
+    }
   }
 }

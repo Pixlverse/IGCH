@@ -22,14 +22,8 @@ export default async function BookAppointmentPage() {
   const bookable = doctors.items
     .filter((d) => !d.name.startsWith('['))
     .map((d) => ({ name: d.name, department: d.department }))
-  const departments = [
-    ...new Set([
-      ...specialities.groups.flatMap((g) => g.departments.map((d) => d.name)),
-      ...bookable.map((d) => d.department),
-    ]),
-  ]
-    .filter(Boolean)
-    .sort()
+  // the hospital's department list, in its priority order
+  const departments = specialities.departments.map((d) => d.name)
 
   return (
     <main>

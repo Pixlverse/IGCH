@@ -111,20 +111,20 @@
       "steps": [
         {
           "label": "Step 01",
-          "title": "Choose a group",
-          "hint": "Hover a column below",
-          "icon": "grid"
-        },
-        {
-          "label": "Step 02",
-          "title": "Pick a department",
-          "hint": "Point to any department",
+          "title": "Find your department",
+          "hint": "Search or point to a department",
           "icon": "search"
         },
         {
+          "label": "Step 02",
+          "title": "Meet the doctors",
+          "hint": "Profiles and OP timings",
+          "icon": "grid"
+        },
+        {
           "label": "Step 03",
-          "title": "Meet doctors & book",
-          "hint": "Profiles, OP timings, booking",
+          "title": "Book an appointment",
+          "hint": "Online or by phone",
           "icon": "calendar"
         }
       ]
@@ -132,9 +132,7 @@
     "filterPlaceholder": "Search {{departments}} departments",
     "filterAriaLabel": "Search departments",
     "helpText": "Not sure? Call {phone} and we'll guide you.",
-    "countSuffix": "departments",
-    "countOf": "of",
-    "emptyText": "No matches in this group."
+    "emptyText": "No department matches your search."
   },
   "doctors": {
     "head": {

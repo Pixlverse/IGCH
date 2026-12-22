@@ -33,7 +33,6 @@ const doctorSchema = new Schema(
     name: { type: String, required: true, trim: true },
     department: { type: String, default: '', trim: true },
     qualifications: { type: String, default: '', trim: true },
-    groups: { type: [String], default: [] },
     featured: { type: Boolean, default: false },
     highlight: { type: Boolean, default: false },
     days: { type: [String], default: [] },
@@ -63,11 +62,9 @@ const doctorSchema = new Schema(
 
 const departmentSchema = new Schema(
   {
-    group: { type: String, required: true, index: true },
     name: { type: String, required: true, trim: true },
     shortName: { type: String, default: '', trim: true },
     description: { type: String, default: '', trim: true },
-    featured: { type: Boolean, default: false },
     badge: { type: tag, default: () => ({}) },
     tone: { type: String, required: false },
     href: { type: String, default: '#' },
@@ -102,7 +99,9 @@ const noticeSchema = new Schema(
     /** announcement date */
     date: { type: Date, required: false },
     /** tenders: bids open / close. After closeDate the tender leaves the site
-     *  and is listed under "Archived tenders" in the admin */
+     *  and moves to the tender archive (site and admin) */
+    /** tender reference number, e.g. IGCH/T/2026/014 */
+    tenderNo: { type: String, default: '', trim: true },
     openDate: { type: Date, required: false },
     closeDate: { type: Date, required: false, index: true },
     status: { type: String, default: '' },

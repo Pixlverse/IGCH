@@ -78,7 +78,7 @@
     "facts": [
       {
         "label": "Service Area",
-        "value": "Ernakulam and surrounding regions [Will confirm]"
+        "value": "Ernakulam and nearby regions"
       },
       {
         "label": "24/7 Ambulance Booking",
@@ -195,8 +195,13 @@
       }
     ],
     "partnersLabel": "Empanelled insurers & TPAs",
-    "partners": [],
-    "partnersLink": { "label": "See the full list", "href": "/facilities/insurance#partners" },
+    "partners": [
+      "MEDISEP"
+    ],
+    "partnersLink": {
+      "label": "See the full list",
+      "href": "/facilities/insurance#partners"
+    },
     "badge": "CGHS & ECHS Empanelled",
     "desk": {
       "label": "Insurance desk",
@@ -274,41 +279,63 @@
       "heading": "Rehabilitation & Supportive Care",
       "paragraphs": [
         "Care that continues beyond medical treatment.",
-        "Recovery and long-term health management may require support beyond consultations and medication. IGCH offers clinical support services to address patients' physical, nutritional and psychological needs."
+        "Recovery and long-term health management may require support beyond consultations and medication. IGCH offers services to address patients' physical, nutritional and psychological needs."
       ],
       "cards": [
         {
           "title": "Physiotherapy",
           "paragraphs": [
             "Physiotherapy services support rehabilitation, mobility and recovery following illness, injury or surgery."
+          ],
+          "ctas": [
+            {
+              "label": "About Physiotherapy",
+              "href": "/specialities/physiotherapy",
+              "style": "light"
+            }
           ]
         },
         {
           "title": "Dietetics",
           "paragraphs": [
             "Dietary guidance to help patients manage nutritional requirements in line with their medical conditions and treatment plans."
+          ],
+          "ctas": [
+            {
+              "label": "About Dietetics",
+              "href": "/specialities/dietetics",
+              "style": "light"
+            }
           ]
         },
         {
           "title": "Clinical Psychology",
           "paragraphs": [
             "Psychological assessment and support for patients who need help managing emotional and psychological concerns."
+          ],
+          "ctas": [
+            {
+              "label": "About Clinical Psychology",
+              "href": "/specialities/clinical-psychology",
+              "style": "light"
+            }
           ]
         },
         {
           "title": "Pain & Palliative Care",
           "paragraphs": [
             "Support for patients living with serious or long-term illnesses, with attention to pain management, symptom relief and quality of life."
+          ],
+          "ctas": [
+            {
+              "label": "About Pain & Palliative Care",
+              "href": "/specialities/pain-and-palliative-care",
+              "style": "light"
+            }
           ]
         }
       ],
-      "ctas": [
-        {
-          "label": "Explore Clinical Support Services",
-          "href": "/specialities#departments",
-          "style": "primary"
-        }
-      ]
+      "ctas": []
     },
     {
       "id": "pharmacy",
@@ -329,12 +356,15 @@
       "cards": [
         {
           "title": "Patient Waiting Areas",
-          "paragraphs": ["Waiting spaces for patients' families and visitors."]
+          "paragraphs": [
+            "Waiting spaces for patients' families and visitors."
+          ]
         },
         {
-          "title": "Parking",
+          "title": "Parking & Valet Parking",
           "paragraphs": [
-            "Parking arrangements for patients and visitors. Wallet parking is also available."
+            "Parking for patients and visitors on campus.",
+            "KOKO Valet Parking is available from 8:00 AM to 6:00 PM for ₹100. Request your car through the KOKO app."
           ]
         },
         {
@@ -345,7 +375,9 @@
         },
         {
           "title": "Billing & Payment Assistance",
-          "paragraphs": ["Guidance on billing, payment procedures and related enquiries."]
+          "paragraphs": [
+            "Guidance on billing, payment procedures and related enquiries."
+          ]
         }
       ]
     }

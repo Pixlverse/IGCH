@@ -27,34 +27,24 @@ import { buildHomeMetadata, buildJsonLd } from '@/lib/seo'
 export const generateMetadata = buildHomeMetadata
 
 export default async function HomePage() {
-  const [
-    site,
-    home,
-    centres,
-    specialities,
-    doctors,
-    guide,
-    facilities,
-    news,
-    notices,
-    blogs,
-  ] = await Promise.all([
-    getSiteSettings(),
-    getHomePage(),
-    getCentres(),
-    getSpecialities(),
-    getDoctors(),
-    getGuide(),
-    getFacilities(),
-    getNews(),
-    getNotices(),
-    getBlogs(),
-  ])
+  const [site, home, centres, specialities, doctors, guide, facilities, news, notices, blogs] =
+    await Promise.all([
+      getSiteSettings(),
+      getHomePage(),
+      getCentres(),
+      getSpecialities(),
+      getDoctors(),
+      getGuide(),
+      getFacilities(),
+      getNews(),
+      getNotices(),
+      getBlogs(),
+    ])
 
   const jsonLd = buildJsonLd({
     site,
     faqs: [],
-    specialities: specialities.groups.flatMap((g) => g.departments.map((d) => d.name)),
+    specialities: specialities.departments.map((d) => d.name),
   })
 
   return (

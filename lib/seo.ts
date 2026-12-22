@@ -56,7 +56,11 @@ export function buildJsonLd({
       mainEntity: faqs.map((faq) => ({
         '@type': 'Question',
         name: faq.question,
-        acceptedAnswer: { '@type': 'Answer', text: faq.answer.join('\n\n') },
+        acceptedAnswer: {
+          '@type': 'Answer',
+          // `[label](/href)` links read as their label
+          text: faq.answer.join('\n\n').replace(/\[([^\]]+)\]\([^)\s]+\)/g, '$1'),
+        },
       })),
     })
   }

@@ -31,7 +31,7 @@ export function HubSteps({ steps }: { steps: SpecialitiesHub['steps'] }) {
   )
 }
 
-/** Every department A–Z, each tile opening its page (or its doctors). */
+/** Every department in the hospital's priority order, each tile opening its page (or its doctors). */
 export function AllDepartments({
   copy,
   specialities,
@@ -39,9 +39,7 @@ export function AllDepartments({
   copy: SpecialitiesHub['departments']
   specialities: Specialities
 }) {
-  const departments = specialities.groups
-    .flatMap((group) => group.departments)
-    .sort((a, b) => (a.shortName || a.name).localeCompare(b.shortName || b.name))
+  const { departments } = specialities
   if (departments.length === 0) return null
   return (
     <section className="section" id="departments">

@@ -2,7 +2,9 @@ import type { Doctor } from '@/lib/content/schemas'
 
 const DAY = '(?:Mon|Tue|Wed|Thu|Fri|Sat|Sun)'
 /** leading day list: "Mon–Fri, " or "Mon, Wed, Fri, " (or the whole text) */
-const DAYS_RE = new RegExp(`^((?:${DAY}(?:–${DAY})?)(?:\\s*,\\s*${DAY}(?:–${DAY})?)*)(?:\\s*,\\s*|$)`)
+const DAYS_RE = new RegExp(
+  `^((?:${DAY}(?:–${DAY})?)(?:\\s*,\\s*${DAY}(?:–${DAY})?)*)(?:\\s*,\\s*|$)`,
+)
 
 export type OpdRow = { days: string; times: string[] }
 export type OpdParsed = { rows: OpdRow[]; notes: string[] }

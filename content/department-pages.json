@@ -3,9 +3,8 @@
     {
       "slug": "paediatrics",
       "name": "Paediatrics and Neonatology",
-      "group": "broad-specialities",
       "departments": [
-        "Paediatrics"
+        "Paediatrics & Neonatology"
       ],
       "seo": {
         "title": "Paediatrician in Kochi | Newborn and Child Care at IGCH Kochi",
@@ -163,7 +162,7 @@
           "id": "team",
           "heading": "Meet Our Paediatricians and Neonatologists in Kochi",
           "doctors": [
-            "Paediatrics"
+            "Paediatrics & Neonatology"
           ]
         },
         {
@@ -238,7 +237,6 @@
     {
       "slug": "clinical-psychology",
       "name": "Clinical Psychology",
-      "group": "broad-specialities",
       "departments": [
         "Clinical Psychology"
       ],
@@ -508,7 +506,6 @@
     {
       "slug": "physiotherapy",
       "name": "Physiotherapy and Rehabilitation",
-      "group": "clinical-support",
       "departments": [
         "Physiotherapy"
       ],
@@ -709,7 +706,6 @@
     {
       "slug": "dietetics",
       "name": "Dietetics and Clinical Nutrition",
-      "group": "clinical-support",
       "departments": [
         "Dietetics"
       ],
@@ -939,7 +935,6 @@
     {
       "slug": "ent",
       "name": "ENT",
-      "group": "broad-specialities",
       "departments": [
         "ENT"
       ],
@@ -1196,7 +1191,6 @@
     {
       "slug": "emergency-medicine",
       "name": "Emergency Medicine",
-      "group": "clinical-support",
       "departments": [
         "Emergency Medicine"
       ],
@@ -1473,7 +1467,6 @@
     {
       "slug": "gastroenterology",
       "name": "Gastroenterology",
-      "group": "super-specialities",
       "departments": [
         "Gastroenterology"
       ],
@@ -1728,9 +1721,9 @@
     {
       "slug": "neurology",
       "name": "Neurology",
-      "group": "super-specialities",
       "departments": [
-        "Neurology"
+        "Neurology",
+        "Neurosurgery"
       ],
       "seo": {
         "title": "Neurologist in Kochi | Brain, Nerve and Spine Care at IGCH Kochi",
@@ -1918,7 +1911,8 @@
           "id": "team",
           "heading": "Meet Our Neurology Specialists in Kochi",
           "doctors": [
-            "Neurology"
+            "Neurology",
+            "Neurosurgery"
           ]
         },
         {
@@ -2011,7 +2005,6 @@
     {
       "slug": "urology",
       "name": "Urology",
-      "group": "super-specialities",
       "departments": [
         "Urology"
       ],
@@ -2244,7 +2237,6 @@
     {
       "slug": "dermatology",
       "name": "Dermatology",
-      "group": "broad-specialities",
       "departments": [
         "Dermatology"
       ],
@@ -2481,7 +2473,6 @@
     {
       "slug": "diabetology",
       "name": "Diabetology",
-      "group": "broad-specialities",
       "departments": [
         "Diabetology"
       ],
@@ -2753,7 +2744,6 @@
     {
       "slug": "radiology",
       "name": "Radiology and Imaging",
-      "group": "clinical-support",
       "departments": [
         "Radiology & Imaging"
       ],
@@ -3023,9 +3013,8 @@
     {
       "slug": "pain-and-palliative-care",
       "name": "Pain and Palliative Care",
-      "group": "broad-specialities",
       "departments": [
-        "Palliative Medicine"
+        "Pain & Palliative Care"
       ],
       "seo": {
         "title": "Pain Management and Palliative Care in Kochi | Supportive Care at IGCH Kochi",
@@ -3188,7 +3177,7 @@
           "id": "team",
           "heading": "Meet Our Pain and Palliative Care Specialist in Kochi",
           "doctors": [
-            "Palliative Medicine"
+            "Pain & Palliative Care"
           ]
         },
         {
@@ -3275,7 +3264,6 @@
     {
       "slug": "plastic-surgery",
       "name": "Plastic Surgery",
-      "group": "broad-specialities",
       "departments": [
         "Plastic Surgery"
       ],
@@ -3509,7 +3497,6 @@
     {
       "slug": "ophthalmology",
       "name": "Ophthalmology",
-      "group": "broad-specialities",
       "departments": [
         "Ophthalmology"
       ],
@@ -3733,7 +3720,6 @@
     {
       "slug": "microbiology",
       "name": "Microbiology",
-      "group": "clinical-support",
       "departments": [
         "Microbiology"
       ],
@@ -3990,11 +3976,10 @@
       }
     },
     {
-      "slug": "pulmonology",
+      "slug": "pulmonary-medicine",
       "name": "Pulmonary Medicine",
-      "group": "broad-specialities",
       "departments": [
-        "Pulmonology"
+        "Pulmonary Medicine"
       ],
       "seo": {
         "title": "Pulmonologist in Kochi | Lung, Asthma and COPD Care at IGCH Kochi",
@@ -4012,7 +3997,7 @@
           },
           {
             "label": "Pulmonary Medicine",
-            "href": "/specialities/pulmonology"
+            "href": "/specialities/pulmonary-medicine"
           }
         ],
         "tag": "Department",
@@ -4183,7 +4168,7 @@
           "id": "team",
           "heading": "Meet Our Pulmonologist in Kochi",
           "doctors": [
-            "Pulmonology"
+            "Pulmonary Medicine"
           ]
         },
         {
@@ -4270,7 +4255,6 @@
     {
       "slug": "dental",
       "name": "Dental and Maxillofacial Surgery",
-      "group": "broad-specialities",
       "departments": [
         "Dental & Maxillofacial Surgery"
       ],
@@ -4522,7 +4506,6 @@
     {
       "slug": "obstetrics-gynaecology",
       "name": "Obstetrics and Gynaecology",
-      "group": "broad-specialities",
       "departments": [
         "Obstetrics & Gynaecology"
       ],
@@ -4802,7 +4785,6 @@
     {
       "slug": "orthopaedics",
       "name": "Orthopaedics",
-      "group": "broad-specialities",
       "departments": [
         "Orthopaedics"
       ],
@@ -5061,7 +5043,6 @@
     {
       "slug": "general-medicine",
       "name": "General Medicine",
-      "group": "broad-specialities",
       "departments": [
         "General Medicine"
       ],
@@ -5312,7 +5293,6 @@
     {
       "slug": "anaesthesiology",
       "name": "Anaesthesiology",
-      "group": "broad-specialities",
       "departments": [
         "Anaesthesiology"
       ],
@@ -5554,7 +5534,6 @@
     {
       "slug": "ayurveda",
       "name": "Ayurveda",
-      "group": "broad-specialities",
       "departments": [
         "Ayurveda"
       ],
@@ -5811,7 +5790,6 @@
     {
       "slug": "oncology",
       "name": "Oncology",
-      "group": "super-specialities",
       "departments": [
         "Medical Oncology",
         "Surgical Oncology",

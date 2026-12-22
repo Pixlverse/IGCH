@@ -17,7 +17,11 @@ export function Specialities({ copy, specialities, site }: Props) {
   return (
     <section className="section" id="specialities">
       <SectionHead head={copy.head} />
-      <SpecialitiesExplorer groups={specialities.groups} copy={copy} phone={site.emergency.phone} />
+      <SpecialitiesExplorer
+        departments={specialities.departments}
+        copy={copy}
+        phone={site.emergency.phone}
+      />
     </section>
   )
 }

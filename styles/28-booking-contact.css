@@ -34,7 +34,7 @@
 .field .check { display: flex; gap: 12px; align-items: flex-start; font-size: 14.5px; font-weight: 500; line-height: 1.5; color: var(--ink-2); cursor: pointer; }
 .check input { flex-shrink: 0; width: 20px; height: 20px; margin-top: 1px; accent-color: var(--green); }
 /* honeypot */
-.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); opacity: 0; pointer-events: none; }
 
 /* ---------- Booking layout ---------- */
 

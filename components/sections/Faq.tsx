@@ -1,3 +1,4 @@
+import { inline } from '@/components/page/StoryBlocks'
 import type { Faqs, HomePage } from '@/lib/content/schemas'
 
 /** Native exclusive accordion (<details name>), no JavaScript, as in the original. */
@@ -15,7 +16,7 @@ export function Faq({ copy, faqs }: { copy: HomePage['faq']; faqs: Faqs }) {
             <details key={item.question} name="faq" open={item.open || undefined}>
               <summary>{item.question}</summary>
               {item.answer.map((paragraph, i) => (
-                <p key={i}>{paragraph}</p>
+                <p key={i}>{inline(paragraph)}</p>
               ))}
             </details>
           ))}

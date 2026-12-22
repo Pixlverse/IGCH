@@ -13,6 +13,7 @@ import {
 import { buildPageMetadata } from '@/lib/seo'
 
 import { CtaBand } from './CtaBand'
+import { FeatureHero } from './FeatureHero'
 import { HeroPhoto } from './HeroPhoto'
 import { InfoSections, resolveHref } from './InfoSections'
 import { PageHero } from './PageHero'
@@ -55,6 +56,16 @@ export async function ServicePageBody({ page }: { page: ServicePage }) {
     ctas: page.hero.ctas.filter((cta) => !cta.href.startsWith('#') || anchors.has(cta.href)),
   }
 
+  const heroLinks = hero.ctas.length > 0 && (
+    <div className="btn-row page-hero__links">
+      {hero.ctas.map((cta) => (
+        <Button key={cta.label} href={resolveHref(cta.href, site)} variant={cta.style}>
+          {cta.label}
+        </Button>
+      ))}
+    </div>
+  )
+
   const renderDoctors = (departments: string[]) => {
     const team = teamOf(departments)
     if (team.length === 0) return null
@@ -74,23 +85,28 @@ export async function ServicePageBody({ page }: { page: ServicePage }) {
 
   return (
     <main>
-      <PageHero
-        crumbs={hero.crumbs}
-        tag={hero.tag}
-        title={hero.title}
-        lead={hero.lead}
-        aside={hero.image && <HeroPhoto image={hero.image} />}
-      >
-        {hero.ctas.length > 0 && (
-          <div className="btn-row page-hero__links">
-            {hero.ctas.map((cta) => (
-              <Button key={cta.label} href={resolveHref(cta.href, site)} variant={cta.style}>
-                {cta.label}
-              </Button>
-            ))}
-          </div>
-        )}
-      </PageHero>
+      {hero.variant === 'feature' ? (
+        <FeatureHero
+          crumbs={hero.crumbs}
+          tag={hero.tag}
+          title={hero.title}
+          lead={hero.lead}
+          image={hero.image}
+          highlights={hero.highlights}
+        >
+          {heroLinks}
+        </FeatureHero>
+      ) : (
+        <PageHero
+          crumbs={hero.crumbs}
+          tag={hero.tag}
+          title={hero.title}
+          lead={hero.lead}
+          aside={hero.image && <HeroPhoto image={hero.image} />}
+        >
+          {heroLinks}
+        </PageHero>
+      )}
 
       <InfoSections
         sections={sections}

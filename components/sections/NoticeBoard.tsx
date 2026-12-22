@@ -107,7 +107,7 @@ export function NoticeBoard({ notices }: { notices: Notices }) {
                   <strong>{item.title}</strong>
                   <small>
                     {item.status && <span className="status">{item.status}</span>}{' '}
-                    {[item.openDate, item.lastDate].filter(Boolean).join(' · ')}
+                    {[item.number, item.openDate, item.lastDate].filter(Boolean).join(' · ')}
                   </small>
                 </span>
                 <Icon name="arrow" />

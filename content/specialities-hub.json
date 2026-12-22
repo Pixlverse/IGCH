@@ -19,7 +19,7 @@
       "accent": "specialities",
       "after": " at Indira Gandhi Co-operative Hospital, Kochi"
     },
-    "lead": "Find the right specialist in three steps. {{departments}} departments under one roof at our multi-speciality hospital at Kadavanthra. From heart and cancer care to children's health and emergency medicine.",
+    "lead": "30+ departments under one roof at our multi-speciality hospital at Kadavanthra. From heart and cancer care to children's health and emergency medicine.",
     "search": {
       "label": "What do you need help with?",
       "placeholder": "A condition, treatment or doctor's name",
@@ -54,27 +54,11 @@
     ],
     "countLabel": "departments under one roof."
   },
-  "steps": [
-    {
-      "title": "Search or browse.",
-      "hint": "Search above, or browse every department below.",
-      "href": "#departments"
-    },
-    {
-      "title": "Pick a department.",
-      "hint": "Find out more about each department and the care it provides.",
-      "href": "#departments"
-    },
-    {
-      "title": "Meet doctors & book.",
-      "hint": "View doctor profiles, consultation timings and appointment options.",
-      "href": "/doctors"
-    }
-  ],
+  "steps": [],
   "departments": {
     "head": {
-      "eyebrow": "All departments",
-      "heading": "{{departments}} departments under one roof.",
+      "eyebrow": "Our departments",
+      "heading": "Our departments",
       "wide": false,
       "link": {
         "label": "",
@@ -141,7 +125,7 @@
           "width": 800,
           "height": 521
         },
-        "title": "Onco Surgery",
+        "title": "Surgery for cancer, planned around you.",
         "body": "Our cancer surgery team plans your treatment based on the type, location and stage of your cancer. We work closely with your medical oncology team at every step, so your surgery and further treatment follow one clear plan.",
         "link": {
           "label": "Meet the onco surgery team",
@@ -151,7 +135,7 @@
     ]
   },
   "finder": {
-    "eyebrow": "Step 3 · Meet your doctor",
+    "eyebrow": "Meet your doctor",
     "heading": "Already know who you need?",
     "specialityLabel": "Speciality",
     "allSpecialities": "All specialities",
@@ -159,7 +143,15 @@
     "namePlaceholder": "Search by name",
     "dayLabel": "Day",
     "anyDay": "Any day",
-    "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+    "days": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
     "buttonLabel": "Find a doctor",
     "resultsLabel": "Doctors found: {count}",
     "emptyText": "No doctors match those filters yet. Try another speciality or call us."
@@ -171,19 +163,21 @@
       {
         "question": "I have chest pain. Where do I go?",
         "answer": [
-          "Go straight to Emergency, open 24 hours. For a planned check-up, book Cardiology. [Medical review pending]"
+          "Go straight to Emergency, open 24 hours. For a planned check-up, book an appointment at the Centre for Advanced Heart Care. [Medical review pending]"
         ],
         "open": true
       },
       {
         "question": "Can I see a doctor without a referral?",
-        "answer": ["[Referral and walk-in policy - to confirm.]"],
+        "answer": [
+          "Yes. You can book an appointment with any department directly, without a referral. If you are using a CGHS card for planned treatment, bring the referral letter from your CGHS wellness centre."
+        ],
         "open": false
       },
       {
         "question": "Do you treat children with cancer?",
         "answer": [
-          "Yes - our Paediatric Oncology department treats childhood cancers. [Details to confirm.]"
+          "Yes. IGCH offers paediatric cancer care in Kochi. Dr. Anupama Gopalakrishna Bhakthan, a paediatric oncologist with an MD in Paediatrics and a DM in Medical Oncology, treats children with cancer. Paediatrics and neonatology, a 24-hour ICU, operation theatre and blood storage are in the same hospital, with counselling and nutrition support for children and parents."
         ],
         "open": false
       }

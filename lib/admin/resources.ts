@@ -1,7 +1,6 @@
 import { z } from 'zod'
 
 import library from '@/content/library.json'
-import specialities from '@/content/specialities.json'
 import { PROFILE_SECTIONS, TAG_TONES, TONES } from '@/lib/content/schemas'
 import type { CollectionName } from '@/lib/db/models'
 
@@ -75,7 +74,6 @@ export type Resource = {
 const opts = (values: readonly string[]): Option[] =>
   values.map((value) => ({ value, label: value[0]!.toUpperCase() + value.slice(1) }))
 
-const GROUPS: Option[] = specialities.groups.map((g) => ({ value: g.slug, label: g.title }))
 const CATEGORIES: Option[] = library.categories.map((c) => ({ value: c.key, label: c.label }))
 const DAYS = opts(['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'])
 /** Tone choices for the badge/tag field. */
@@ -133,7 +131,7 @@ export const RESOURCES: Resource[] = [
     label: 'Doctors',
     singular: 'Doctor',
     description:
-      'Doctor cards on the home, About, Specialities and group pages, the /doctors directory and doctor profile pages.',
+      'Doctor cards on the home, About, Specialities and department pages, the /doctors directory and doctor profile pages.',
     titleField: 'name',
     columns: [
       { field: 'department', label: 'Speciality' },
@@ -219,13 +217,6 @@ export const RESOURCES: Resource[] = [
         help: 'Portrait, at least 600 px wide. Without a photo an illustrated avatar is shown.',
       },
       {
-        type: 'checkboxes',
-        name: 'groups',
-        label: 'Listed under',
-        options: GROUPS,
-        help: 'Speciality group pages that show this doctor.',
-      },
-      {
         type: 'checkbox',
         name: 'featured',
         label: 'Featured doctor',
@@ -295,7 +286,6 @@ export const RESOURCES: Resource[] = [
         .default(''),
       intro: z.array(text(3000)).default([]),
       ...Object.fromEntries(PROFILE_SECTIONS.map((key) => [key, z.array(text(5000)).default([])])),
-      groups: z.array(z.enum(GROUPS.map((g) => g.value) as [string, ...string[]])),
       featured: z.boolean(),
       highlight: z.boolean().default(false),
       days: z.array(z.string()),
@@ -305,18 +295,14 @@ export const RESOURCES: Resource[] = [
   },
   {
     key: 'departments',
-    sort: { group: 1, order: 1, createdAt: -1 },
+    sort: { order: 1, createdAt: -1 },
     label: 'Departments',
     singular: 'Department',
     description:
       'Department cards on the Specialities pages and the home-page department explorer.',
     titleField: 'name',
-    columns: [
-      { field: 'group', label: 'Group' },
-      { field: 'featured', label: 'On hub card' },
-    ],
+    columns: [{ field: 'order', label: 'Order' }],
     fields: [
-      { type: 'select', name: 'group', half: true, label: 'Group', options: GROUPS },
       { type: 'text', name: 'name', half: true, label: 'Name', required: true },
       {
         type: 'text',
@@ -326,11 +312,6 @@ export const RESOURCES: Resource[] = [
         help: 'Optional, e.g. "CTVS". Used on cards and chips.',
       },
       { type: 'textarea', name: 'description', label: 'Description', rows: 4 },
-      {
-        type: 'checkbox',
-        name: 'featured',
-        label: 'Show as a chip on the /specialities group card',
-      },
       {
         type: 'tag',
         name: 'badge',
@@ -348,15 +329,19 @@ export const RESOURCES: Resource[] = [
         help: 'Leave as automatic to follow the page palette.',
       },
       { type: 'text', name: 'href', half: true, label: 'Department page link', help: 'Optional.' },
-      { type: 'number', name: 'order', half: true, label: 'Display order' },
+      {
+        type: 'number',
+        name: 'order',
+        half: true,
+        label: 'Display order',
+        help: 'Departments are listed in this order everywhere on the website.',
+      },
       { type: 'checkbox', name: 'published', half: true, label: 'Visible on the website' },
     ],
     schema: z.object({
-      group: z.enum(GROUPS.map((g) => g.value) as [string, ...string[]]),
       name: required('Name', 120),
       shortName: text(40),
       description: text(500),
-      featured: z.boolean(),
       badge: tag(),
       tone: z.enum(TONES).optional(),
       href: link(),
@@ -450,6 +435,7 @@ export const RESOURCES: Resource[] = [
     titleField: 'title',
     columns: [
       { field: 'kind', label: 'Type' },
+      { field: 'tenderNo', label: 'Tender No.' },
       { field: 'openDate', label: 'Opens' },
       { field: 'closeDate', label: 'Closes' },
     ],
@@ -470,7 +456,7 @@ export const RESOURCES: Resource[] = [
       {
         key: 'archive',
         label: 'Archived tenders',
-        help: 'Tenders whose closing date has passed. They are no longer shown on the website.',
+        help: 'Tenders whose closing date has passed. The website lists them under "Tender archive".',
         filter: () => ({ kind: 'tender', closeDate: { $lt: startOfTodayKochi() } }),
       },
     ],
@@ -491,6 +477,13 @@ export const RESOURCES: Resource[] = [
         help: 'Announcements: the date shown on the notice.',
       },
       {
+        type: 'text',
+        name: 'tenderNo',
+        half: true,
+        label: 'Tender number',
+        help: 'Tenders only, e.g. IGCH/T/2026/014.',
+      },
+      {
         type: 'date',
         name: 'openDate',
         half: true,
@@ -502,7 +495,7 @@ export const RESOURCES: Resource[] = [
         name: 'closeDate',
         half: true,
         label: 'Tender closing date',
-        help: 'Tenders only. The day after this the tender leaves the website and moves to Archived tenders.',
+        help: 'Tenders only. The day after this the tender moves to the tender archive.',
       },
       {
         type: 'text',
@@ -532,6 +525,7 @@ export const RESOURCES: Resource[] = [
       kind: z.enum(['announcement', 'tender']),
       title: required('Title', 200),
       date: z.date().nullable(),
+      tenderNo: text(60).default(''),
       openDate: z.date().nullable().default(null),
       closeDate: z.date().nullable().default(null),
       status: text(30),

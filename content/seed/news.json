@@ -1,8 +1,8 @@
 [
   {
-    "slug": "worlds-smallest-pacemaker",
+    "slug": "leadless-pacemaker-kochi",
     "title": "Leadless Pacemaker in Kochi",
-    "summary": "A leadless pacemaker implanted without open surgery, bringing a new standard of heart care to Kochi. [Story summary to be supplied.]",
+    "summary": "Indira Gandhi Co-operative Hospital, Kadavanthra, has implanted a leadless pacemaker: a capsule-sized device placed directly inside the heart through a vein, with no chest pocket, no wires and no chest scar.",
     "body": [
       "On [Insert Date], Indira Gandhi Co-operative Hospital, Kadavanthra, has achieved a new milestone in advanced cardiac care with the successful implantation of a leadless pacemaker, a device often described as the world's smallest permanent pacemaker. According to the hospital, this is the first time such a procedure has been performed at a co-operative hospital in Kerala.",
       "The leadless pacemaker is approximately the size of a large vitamin capsule. It is placed directly inside the heart, with no chest pocket and no wires.",
@@ -10,14 +10,14 @@
       "A conventional pacemaker has two main parts. A small generator sits in a pocket under the skin below the collarbone, and one or more thin wires called 'leads' run through a vein into the heart. A leadless pacemaker is different because it is one single capsule. It is implanted through a vein in the groin and positioned directly inside the right ventricle of the heart, the lower right chamber.",
       "Because there is no chest pocket and no leads, there is no chest incision, no chest scar and no bump under the skin. The risk of pocket infection and lead-related problems is lower, though not zero.",
       "## Why doctors chose leadless in this case",
-      "The patient, from Ernakulam, had a conventional dual-chamber pacemaker implanted at another hospital about two years ago to manage an irregular heartbeat. Later, the patient developed an infection related to the previously implanted pacemaker and sought emergency care at IGCH, Kadavanthra. Because the old pacemaker site was infected, placing another traditional device would have meant a new chest pocket and new leads in an infected area. The team also considered the patient's bleeding risk linked to blood-thinning medicine. For these reasons, Dr Nigil Cleetus recommended a leadless pacemaker.",
-      "The procedure was led by senior interventional cardiologists Dr Praveen Sreekumar, Dr Nigil Cleetus and Dr Stanley George, with senior anaesthesiology consultant Dr Shedin Bharathan also part of the team. The patient recovered well and was discharged the following day. Recovery is often simpler because there is no chest wound to heal. There is also no arm movement restriction linked to a chest pocket. Patients still need to look after the groin site, keep it clean and dry, avoid heavy lifting and avoid strenuous exercise until the doctor says it is okay. Recovery time is different for every patient. The cardiology team will advise on medicines, wound care and follow-up checks.",
+      "The patient, from Ernakulam, had a conventional dual-chamber pacemaker implanted at another hospital about two years ago to manage an irregular heartbeat. Later, the patient developed an infection related to the previously implanted pacemaker and sought emergency care at IGCH, Kadavanthra. Because the old pacemaker site was infected, placing another traditional device would have meant a new chest pocket and new leads in an infected area. The team also considered the patient's bleeding risk linked to blood-thinning medicine. For these reasons, Dr Nigil Cletus recommended a leadless pacemaker.",
+      "The procedure was led by senior interventional cardiologists Dr Praveen Sreekumar, Dr Nigil Cletus and Dr Stanley George, with senior anaesthesiology consultant Dr Shedin Bharathan also part of the team. The patient recovered well and was discharged the following day. Recovery is often simpler because there is no chest wound to heal. There is also no arm movement restriction linked to a chest pocket. Patients still need to look after the groin site, keep it clean and dry, avoid heavy lifting and avoid strenuous exercise until the doctor says it is okay. Recovery time is different for every patient. The cardiology team will advise on medicines, wound care and follow-up checks.",
       "A leadless pacemaker is not for every patient. Doctors may consider it when a patient needs single-chamber pacing, has had a previous pocket infection or lead problem, has a higher risk of infection or has difficult vein access in the chest that makes lead placement hard. Only a cardiologist can decide if it is right for you after checking your heart rhythm, medical history, and medicines.",
       "## Why choose IGCH for cardiac care",
       "- 24/7 emergency services at Kadavanthra, Kochi.\n- Specialists in cardiology, oncology, neurology and nephrology.\n- Senior interventional cardiology team.\n- Co-operative hospital focused on affordable, accessible care.",
       "To consult the cardiology team at IGCH, Kadavanthra, contact the hospital appointment desk. For emergency care, contact the IGCH emergency desk.",
       "## Related pages",
-      "- [Centre for Advanced Heart Care](/specialities/advanced-heart-care)\n- [Cardiology](/doctors?speciality=Cardiology)\n- [Emergency Care](/facilities#emergency)\n- [5G Smart Ambulance](/news/kerala-first-5g-smart-ambulance)\n- [Contact IGCH](/contact)"
+      "- [Centre for Advanced Heart Care](/specialities/advanced-heart-care)\n- [Emergency Care](/facilities#emergency)\n- [5G Smart Ambulance](/news/kerala-first-5g-smart-ambulance)\n- [Contact IGCH](/contact)"
     ],
     "tag": {
       "label": "Cardiology",
@@ -38,7 +38,7 @@
   {
     "slug": "kerala-first-5g-smart-ambulance",
     "title": "Kerala's First Homegrown 5G Smart Ambulance",
-    "summary": "",
+    "summary": "IGCH has launched Kerala's first homegrown 5G Smart Ambulance, which shares live video and the patient's vital signs with hospital specialists in real time, so the emergency team is ready before the patient arrives.",
     "body": [
       "IGCH 5G Smart Ambulance, launched on [Insert Date], features a purpose-built system developed in Kerala, rather than an off-the-shelf ambulance technology platform. It enables real-time patient monitoring, live video communication and remote medical guidance, connecting the ambulance team with hospital specialists during transit.",
       "The ambulance connects the patient, the team inside the ambulance and the doctors at Indira Gandhi Co-operative Hospital in real time, so the emergency team can prepare before the patient arrives.",
@@ -56,7 +56,7 @@
       "- 24/7 emergency services at Kadavanthra, Kochi.\n- Specialists in cardiology, neurology, oncology and nephrology.\n- Emergency team prepared before the patient arrives.\n- Co-operative hospital focused on affordable, accessible care.",
       "For emergency ambulance service, contact the IGCH emergency desk. For non-emergency appointments, contact the IGCH appointment desk.",
       "## Related pages",
-      "- [Emergency Care](/facilities#emergency)\n- [Cardiology](/doctors?speciality=Cardiology)\n- [Neurology](/doctors?speciality=Neurology)\n- [Contact IGCH](/contact)"
+      "- [5G Smart Ambulance](/facilities#ambulance)\n- [Emergency Care](/facilities#emergency)\n- [Centre for Advanced Heart Care](/specialities/advanced-heart-care)\n- [Neurology](/doctors?speciality=Neurology)\n- [Contact IGCH](/contact)"
     ],
     "tag": {
       "label": "Emergency",
@@ -77,7 +77,7 @@
   {
     "slug": "200-cardiothoracic-surgeries",
     "title": "200 Cardiothoracic Surgeries in 15 Months",
-    "summary": "",
+    "summary": "The Centre for Advanced Heart Care at IGCH, Kadavanthra, has completed 200 cardiothoracic surgeries in 15 months, half of them under the KASP state health insurance scheme.",
     "body": [
       "Indira Gandhi Co-operative Hospital, Kadavanthra, has achieved a significant milestone in cardiac care by completing 200 cardiothoracic surgeries in 15 months. According to the hospital, half of the surgeries were performed under Karunya Arogya Suraksha Padhathi, KASP, Kerala state-run health insurance scheme and other cases were offered at subsidised rates for economically disadvantaged patients.",
       "## How the milestone was achieved",
@@ -85,7 +85,7 @@
       "According to the hospital, 50 percent of the 200 surgeries were performed under KASP, ensuring financial protection and timely intervention for those most in need. This milestone reflects our mission to provide world-class healthcare without discrimination. It is not just about numbers; it is about lives saved and hope restored.",
       "To consult the cardiology and CTVS team at IGCH, Kadavanthra, contact the hospital appointment desk. For emergency care, contact the IGCH emergency desk.",
       "## Related pages",
-      "- [Centre for Advanced Heart Care](/specialities/advanced-heart-care)\n- [Cardiology](/doctors?speciality=Cardiology)\n- [5G Smart Ambulance](/news/kerala-first-5g-smart-ambulance)\n- [Leadless Pacemaker](/news/worlds-smallest-pacemaker)\n- [Contact IGCH](/contact)"
+      "- [Centre for Advanced Heart Care](/specialities/advanced-heart-care)\n- [5G Smart Ambulance](/news/kerala-first-5g-smart-ambulance)\n- [Leadless Pacemaker](/news/leadless-pacemaker-kochi)\n- [Contact IGCH](/contact)"
     ],
     "tag": {
       "label": "CTVS",
@@ -122,7 +122,7 @@
       "- 24/7 emergency services at Kadavanthra, Kochi.\n- Interventional Radiology team with ultrasound-guided procedures.\n- Day care, walk in and walk out for most patients.\n- Co-operative hospital focused on affordable, accessible care.",
       "To consult the Interventional Radiology team at IGCH, Kadavanthra, contact the hospital appointment desk. For a vein check-up, book a Doppler scan at IGCH.",
       "## Related pages",
-      "- [Interventional Radiology](/facilities#diagnostics)\n- [5G Smart Ambulance](/news/kerala-first-5g-smart-ambulance)\n- [Cardiology](/doctors?speciality=Cardiology)\n- [Contact IGCH](/contact)"
+      "- [Interventional Radiology](/facilities#diagnostics)\n- [5G Smart Ambulance](/news/kerala-first-5g-smart-ambulance)\n- [Centre for Advanced Heart Care](/specialities/advanced-heart-care)\n- [Contact IGCH](/contact)"
     ],
     "tag": {
       "label": "Interventional Radiology",
@@ -132,96 +132,6 @@
     "link": "",
     "featured": false,
     "order": 4,
-    "published": true
-  },
-  {
-    "slug": "headline-1",
-    "title": "[Headline]",
-    "summary": "",
-    "body": [],
-    "tag": {
-      "label": "News",
-      "tone": "green"
-    },
-    "readTime": "",
-    "link": "#",
-    "featured": false,
-    "order": 10,
-    "published": true
-  },
-  {
-    "slug": "headline-2",
-    "title": "[Headline]",
-    "summary": "",
-    "body": [],
-    "tag": {
-      "label": "News",
-      "tone": "green"
-    },
-    "readTime": "",
-    "link": "#",
-    "featured": false,
-    "order": 11,
-    "published": true
-  },
-  {
-    "slug": "headline-3",
-    "title": "[Headline]",
-    "summary": "",
-    "body": [],
-    "tag": {
-      "label": "News",
-      "tone": "green"
-    },
-    "readTime": "",
-    "link": "#",
-    "featured": false,
-    "order": 12,
-    "published": true
-  },
-  {
-    "slug": "headline-4",
-    "title": "[Headline]",
-    "summary": "",
-    "body": [],
-    "tag": {
-      "label": "News",
-      "tone": "green"
-    },
-    "readTime": "",
-    "link": "#",
-    "featured": false,
-    "order": 13,
-    "published": true
-  },
-  {
-    "slug": "headline-5",
-    "title": "[Headline]",
-    "summary": "",
-    "body": [],
-    "tag": {
-      "label": "News",
-      "tone": "green"
-    },
-    "readTime": "",
-    "link": "#",
-    "featured": false,
-    "order": 14,
-    "published": true
-  },
-  {
-    "slug": "headline-6",
-    "title": "[Headline]",
-    "summary": "",
-    "body": [],
-    "tag": {
-      "label": "News",
-      "tone": "green"
-    },
-    "readTime": "",
-    "link": "#",
-    "featured": false,
-    "order": 15,
     "published": true
   }
 ]

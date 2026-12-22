@@ -88,7 +88,7 @@
   "story": {
     "head": {
       "eyebrow": "Our story",
-      "heading": "Where it began: a peoples hospital since 1971",
+      "heading": "Where it began: a people's hospital since 1971",
       "wide": false,
       "link": {
         "label": "",
@@ -118,7 +118,7 @@
       },
       {
         "year": "[Year]",
-        "title": "Super specialities arrive",
+        "title": "Specialist care arrives",
         "body": "Cardiology, oncology and other specialist doctors joined, making IGCH a multispeciality hospital in Kochi."
       },
       {
@@ -195,7 +195,7 @@
         "quote": "The hospital has a vision of becoming an ideal centre for health care for the people around the city and surrounding districts, and not of revenue collection.",
         "name": "Ajay Tharayil",
         "role": "Secretary, Indira Gandhi Co-operative Hospital (IGCH)",
-        "image": { "src": "/images/ajay-tharayil.jpg", "alt": "Portrait of Ajay Tharayil, Secretary of IGCH", "width": 398, "height": 525 },
+        "image": { "src": "/images/doctors/ajay-tharayil.jpg", "alt": "Portrait of Ajay Tharayil, Secretary of IGCH", "width": 448, "height": 446 },
         "moreLabel": "Read the Secretary's message",
         "message": [
           "Dear Friends,",

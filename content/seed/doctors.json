@@ -3,9 +3,6 @@
     "name": "Dr. V.P. Gangadharan",
     "department": "Medical Oncology",
     "qualifications": "MBBS, MD (Radiotherapy), MD (Internal Medicine), DM (Medical Oncology)",
-    "groups": [
-      "super-specialities"
-    ],
     "featured": true,
     "days": [
       "Tuesday",
@@ -58,9 +55,6 @@
     "name": "Dr. Anupama Gopalakrishna Bhakthan",
     "department": "Medical Oncology",
     "qualifications": "MD (Pediatrics), DM (Medical Oncology)",
-    "groups": [
-      "super-specialities"
-    ],
     "featured": false,
     "days": [
       "Wednesday",
@@ -103,9 +97,6 @@
     "name": "Dr. Chandrasekharan Nair Vijesh",
     "department": "Medical Oncology",
     "qualifications": "MBBS, MD Medicine, MRCP, DNB Medical Oncology",
-    "groups": [
-      "super-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -142,9 +133,6 @@
     "name": "Dr. Jojo V. Joseph",
     "department": "Surgical Oncology",
     "qualifications": "MBBS, MS (General Surgery), MCh (Surgical Oncology)",
-    "groups": [
-      "super-specialities"
-    ],
     "featured": true,
     "days": [
       "Monday",
@@ -188,9 +176,6 @@
     "name": "Dr. Sisha Liz Abraham",
     "department": "Surgical Oncology",
     "qualifications": "MBBS, DLO and MS ENT, DNB ENT",
-    "groups": [
-      "super-specialities"
-    ],
     "featured": false,
     "days": [
       "Tuesday",
@@ -230,9 +215,6 @@
     "name": "Dr. Nigil Cletus",
     "department": "Cardiology",
     "qualifications": "MBBS, DM (Cardiology), MD (General Medicine)",
-    "groups": [
-      "super-specialities"
-    ],
     "featured": true,
     "days": [
       "Monday",
@@ -283,9 +265,6 @@
     "name": "Dr. Sobin S. Joseph",
     "department": "Cardiology",
     "qualifications": "MBBS, MD, DM Cardiology",
-    "groups": [
-      "super-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -326,11 +305,8 @@
   },
   {
     "name": "Dr. George J. Valooran",
-    "department": "Cardiothoracic & Vascular Surgery",
+    "department": "Cardiology",
     "qualifications": "MBBS, MS (Gen. Surgery), JIPMER, MCh (Cardiothoracic & Vascular Surgery), Fellowship in Adult Cardiovascular Surgery",
-    "groups": [
-      "super-specialities"
-    ],
     "featured": true,
     "days": [
       "Monday",
@@ -377,11 +353,8 @@
   },
   {
     "name": "Dr. Geo Paul C.",
-    "department": "Cardiothoracic & Vascular Surgery",
+    "department": "Cardiology",
     "qualifications": "MBBS, DA and MD Anaesthesiology, PDCC Cardiac Anaesthesiology",
-    "groups": [
-      "super-specialities"
-    ],
     "featured": false,
     "days": [],
     "href": "#",
@@ -416,11 +389,8 @@
   },
   {
     "name": "Dr. Abhirami S. Kumar",
-    "department": "Cardiothoracic & Vascular Surgery",
+    "department": "Cardiology",
     "qualifications": "MBBS",
-    "groups": [
-      "super-specialities"
-    ],
     "featured": false,
     "days": [],
     "href": "#",
@@ -454,11 +424,8 @@
   },
   {
     "name": "Dr. Mohammed Farhan",
-    "department": "Cardiothoracic & Vascular Surgery",
+    "department": "Cardiology",
     "qualifications": "MBBS",
-    "groups": [
-      "super-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -501,9 +468,6 @@
     "name": "Dr. John K. Alexander",
     "department": "Neurology",
     "qualifications": "MBBS, MD (General Medicine), DM (Neurology)",
-    "groups": [
-      "super-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -553,9 +517,6 @@
     "name": "Dr. Anagha Rajiv",
     "department": "Neurology",
     "qualifications": "",
-    "groups": [
-      "super-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -576,9 +537,6 @@
     "name": "Dr. Baiju V.",
     "department": "Neurosurgery",
     "qualifications": "MBBS, MS (General Surgery), MCh (Neuro Surgery)",
-    "groups": [
-      "super-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -627,9 +585,6 @@
     "name": "Dr. Mary George",
     "department": "Gastroenterology",
     "qualifications": "MBBS, MD (Pediatrics), DNB (Gastroenterology)",
-    "groups": [
-      "super-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -642,10 +597,10 @@
     "order": 15,
     "published": true,
     "image": {
-      "src": "/images/doctors/mary.png",
+      "src": "/images/doctors/mary-george.jpg",
       "alt": "Portrait of Dr. Mary George",
-      "width": 660,
-      "height": 570
+      "width": 413,
+      "height": 531
     },
     "timings": "Mon–Thu, Sat, 9:00 AM – 1:00 PM",
     "slug": "dr-mary-george",
@@ -677,9 +632,6 @@
     "name": "Dr. Ebin Thomas",
     "department": "Gastroenterology",
     "qualifications": "MBBS, DNB (Medicine), DrNB (Gastroenterology)",
-    "groups": [
-      "super-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -734,9 +686,6 @@
     "name": "Dr. Bibin Johny",
     "department": "Nephrology",
     "qualifications": "MBBS, MD (General Medicine), DM (Nephrology)",
-    "groups": [
-      "super-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -785,9 +734,6 @@
     "name": "Dr. I.C. Benjamin",
     "department": "Urology",
     "qualifications": "MBBS, MS (General Surgery), MCh (Genito Urinary Surgery)",
-    "groups": [
-      "super-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -801,10 +747,10 @@
     "order": 18,
     "published": true,
     "image": {
-      "src": "/images/doctors/benjamin.png",
+      "src": "/images/doctors/ic-benjamin.jpg",
       "alt": "Portrait of Dr. I.C. Benjamin",
       "width": 660,
-      "height": 570
+      "height": 990
     },
     "slug": "dr-i-c-benjamin",
     "title": "Senior Consultant, Urology",
@@ -838,9 +784,6 @@
     "name": "Dr. Biren J. Thoompunkal",
     "department": "General Medicine",
     "qualifications": "MBBS, DCH, MD",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -889,9 +832,6 @@
     "name": "Dr. Abraham Kurian",
     "department": "General Medicine",
     "qualifications": "MBBS, MD",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -936,9 +876,6 @@
     "name": "Dr. Anila Jose",
     "department": "General Medicine",
     "qualifications": "MBBS, MD General Medicine, DNB General Medicine, Fellowship in Diabetes Mellitus, MNAMS",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -983,9 +920,6 @@
     "name": "Dr. Rashi Kurup",
     "department": "General Medicine",
     "qualifications": "MBBS, DNB Family Medicine, CCEBDM, MRCGP",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -1030,9 +964,6 @@
     "name": "Dr. Megha Isac",
     "department": "General Medicine",
     "qualifications": "MBBS, MD (General Medicine), DNB (General Medicine)",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -1059,7 +990,7 @@
     "experience": "14 years",
     "languages": "Malayalam, English, Hindi",
     "education": [
-      "Qualifications\n- MBBS (CMC Ludhiana)\n- MD General Medicine (MOSC Medical College, Kolenchery)\n- DNB General Medicine (NBE, New Delhi)\n- PGDGM Geriatric Medicine (CMC Vellore)\n- FCPM and RCPM, Palliative Medicine"
+      "Qualifications\n- MBBS (CMC Ludhiana)\n- MD General Medicine (MOSC Medical College, Kolenchery)\n- DNB General Medicine (NBE, New Delhi)\n- PGDGM Geriatric Medicine (CMC Vellore)\n- FCPM and RCPM, Pain & Palliative Care"
     ],
     "journey": [
       "- Consultant, MOSC Medical College, Kolenchery (2017–2021)\n- Senior Consultant, Pulse Superspeciality Hospital, Ranchi (2021–2023)\n- Senior Consultant, Sunrise Hospital, Kakkanad (2023)"
@@ -1083,11 +1014,8 @@
   },
   {
     "name": "Dr. N. Hari Mohan",
-    "department": "Palliative Medicine",
-    "qualifications": "MBBS, DMRT (Dip. in Medical Radiotherapy), CCPPM (Certificate Course in Pain & Palliative Medicine), Fellowship in Palliative Medicine",
-    "groups": [
-      "broad-specialities"
-    ],
+    "department": "Pain & Palliative Care",
+    "qualifications": "MBBS, DMRT (Dip. in Medical Radiotherapy), CCPPM (Certificate Course in Pain & Pain & Palliative Care), Fellowship in Pain & Palliative Care",
     "featured": false,
     "days": [
       "Tuesday",
@@ -1111,7 +1039,7 @@
     "experience": "43 years",
     "languages": "Malayalam, English, Tamil",
     "education": [
-      "Qualifications\n- MBBS (Kilpauk Medical College, Chennai)\n- DMRT (Madras Medical College)\n- CCPPM (Amrita Institute, Kochi)\n- Fellowship in Palliative Medicine (Christian Medical Association of India)"
+      "Qualifications\n- MBBS (Kilpauk Medical College, Chennai)\n- DMRT (Madras Medical College)\n- CCPPM (Amrita Institute, Kochi)\n- Fellowship in Pain & Palliative Care (Christian Medical Association of India)"
     ],
     "journey": [
       "- Medical Oncology, Lakeshore Hospital, Kochi (2003–2007)\n- Medical Oncology & Haematology, Tawam Hospital, Al Ain, UAE (2007–2013)\n- Brunei Cancer Centre, Brunei (2013–2018)\n- Pain & Palliation, Lakeshore Hospital (2018–2020)\n- IGCH (2021 – present)"
@@ -1133,11 +1061,8 @@
   },
   {
     "name": "Dr. S. Sachidananda Kamath",
-    "department": "Paediatrics",
+    "department": "Paediatrics & Neonatology",
     "qualifications": "MBBS, DCH, MD (Paed.), DHHM, PGDAP",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -1186,11 +1111,8 @@
   },
   {
     "name": "Dr. Antony Clement",
-    "department": "Paediatrics",
+    "department": "Paediatrics & Neonatology",
     "qualifications": "MBBS, DCH, Fellow in Neonatology",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -1237,11 +1159,8 @@
   },
   {
     "name": "Dr. Ashrin A. Naushad",
-    "department": "Paediatrics",
+    "department": "Paediatrics & Neonatology",
     "qualifications": "MBBS, MD Paediatrics, IAP Fellowship in Neonatology",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -1284,15 +1203,18 @@
     "awards": [],
     "approach": [],
     "community": [],
-    "beyond": []
+    "beyond": [],
+    "image": {
+      "src": "/images/doctors/ashrin.jpg",
+      "alt": "Portrait of Dr. Ashrin A. Naushad",
+      "width": 660,
+      "height": 880
+    }
   },
   {
     "name": "Dr. Abraham K. Paul",
-    "department": "Paediatrics",
+    "department": "Paediatrics & Neonatology",
     "qualifications": "MBBS, MD (Paed.), DCH, FIAP, FNNF",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [],
     "href": "#",
@@ -1310,9 +1232,6 @@
     "name": "Dr. S.R. Mohan",
     "department": "General & Laparoscopic Surgery",
     "qualifications": "MBBS, MS (General Surgery)",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -1363,9 +1282,6 @@
     "name": "Dr. Binil Kesavan Babu",
     "department": "General & Laparoscopic Surgery",
     "qualifications": "MBBS, MS, FMAS, DMAS, FIAGES, FAIS, FULGS",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -1414,9 +1330,6 @@
     "name": "Dr. Sivaprakash S. Pillai",
     "department": "General & Laparoscopic Surgery",
     "qualifications": "MBBS, MS (General Surgery), FMAS, DMAS (Minimal Access Surgery)",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -1471,9 +1384,6 @@
     "name": "Dr. Balachandran Chanayil",
     "department": "General & Laparoscopic Surgery",
     "qualifications": "MBBS, MS General Surgery, MCh Paediatric Surgery",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [],
     "href": "#",
@@ -1507,9 +1417,6 @@
     "name": "Dr. Nitya Cherukavil",
     "department": "Obstetrics & Gynaecology",
     "qualifications": "MBBS, DGO, DNB (Obst. & Gynaec.)",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -1561,9 +1468,6 @@
     "name": "Dr. Zubaida Sayeed",
     "department": "Obstetrics & Gynaecology",
     "qualifications": "MBBS, MD",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -1618,9 +1522,6 @@
     "name": "Dr. Ann George",
     "department": "Obstetrics & Gynaecology",
     "qualifications": "MBBS and MS OBG",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -1663,9 +1564,6 @@
     "name": "Dr. M.B. Nitheesh",
     "department": "Orthopaedics",
     "qualifications": "MBBS, D'Ortho, DNB (Ortho), MNAMS, Fellowship in Joint Reconstruction Surgery",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -1715,9 +1613,6 @@
     "name": "Dr. Saj Sreejesh",
     "department": "Orthopaedics",
     "qualifications": "MBBS and MS Ortho",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -1762,9 +1657,6 @@
     "name": "Dr. Mammen Alexander",
     "department": "Orthopaedics",
     "qualifications": "MBBS, D'Ortho, MS (Ortho)",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -1813,9 +1705,6 @@
     "name": "Dr. Sajo K.G.",
     "department": "ENT",
     "qualifications": "MBBS, DLO, Fellowship in Skull Base Surgery",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -1858,9 +1747,6 @@
     "name": "Dr. Melwin Tom",
     "department": "ENT",
     "qualifications": "MBBS, MS (ENT)",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -1913,9 +1799,6 @@
     "name": "Dr. Sachin Suresh",
     "department": "ENT",
     "qualifications": "MBBS, MS (ENT)",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -1964,9 +1847,6 @@
     "name": "Dr. Aleyamma Thomas",
     "department": "Ophthalmology",
     "qualifications": "MBBS, MS (Ophthalmology)",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -2017,9 +1897,6 @@
     "name": "Dr. Elizabeth K. Paul",
     "department": "Dermatology",
     "qualifications": "MBBS, MD (Venereology & Leprosy)",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Wednesday",
@@ -2065,9 +1942,6 @@
     "name": "Prof. Dr. V.I. Paul",
     "department": "Dental & Maxillofacial Surgery",
     "qualifications": "BDS, MDS",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -2118,9 +1992,6 @@
     "name": "Dr. Mohamed Sageer",
     "department": "Dental & Maxillofacial Surgery",
     "qualifications": "BDS, MDS (Oral & Maxillofacial Surgery)",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -2172,9 +2043,6 @@
     "name": "Dr. Shedin Bharathan",
     "department": "Anaesthesiology",
     "qualifications": "",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [],
     "href": "#",
@@ -2188,9 +2056,6 @@
     "name": "Dr. Rajeev Anand",
     "department": "Radiology & Imaging",
     "qualifications": "MBBS, MD Radiodiagnosis, DNB, MNAMS, FRCR",
-    "groups": [
-      "clinical-support"
-    ],
     "featured": false,
     "days": [],
     "href": "#",
@@ -2227,9 +2092,6 @@
     "name": "Dr. Sheen Maria James",
     "department": "Radiology & Imaging",
     "qualifications": "MBBS, MD Radiodiagnosis",
-    "groups": [
-      "clinical-support"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -2274,9 +2136,6 @@
     "name": "Dr. Archana Ramachandran",
     "department": "Radiology & Imaging",
     "qualifications": "MBBS, MD Radiodiagnosis",
-    "groups": [
-      "clinical-support"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -2319,9 +2178,6 @@
     "name": "Dr. Vignesh S.",
     "department": "Radiology & Imaging",
     "qualifications": "MBBS, MD Radiodiagnosis and PDCC Neuroradiology, EBIR",
-    "groups": [
-      "clinical-support"
-    ],
     "featured": false,
     "days": [],
     "href": "#",
@@ -2359,11 +2215,8 @@
   },
   {
     "name": "Dr. Nithin Kailash",
-    "department": "Pulmonology",
-    "qualifications": "MBBS, MD (Pulmonology)",
-    "groups": [
-      "broad-specialities"
-    ],
+    "department": "Pulmonary Medicine",
+    "qualifications": "MBBS, MD (Pulmonary Medicine)",
     "featured": false,
     "days": [
       "Monday",
@@ -2410,11 +2263,8 @@
   },
   {
     "name": "Dr. Ajay Shanker",
-    "department": "Pulmonology",
+    "department": "Pulmonary Medicine",
     "qualifications": "",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -2434,9 +2284,6 @@
     "name": "Dr. Miriyam Joseph",
     "department": "Psychiatry",
     "qualifications": "MBBS, MD (Psychiatry)",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -2449,10 +2296,10 @@
     "order": 53,
     "published": true,
     "image": {
-      "src": "/images/doctors/miriyam.png",
+      "src": "/images/doctors/miriyam-joseph.jpg",
       "alt": "Portrait of Dr. Miriyam Joseph",
       "width": 660,
-      "height": 570
+      "height": 746
     },
     "timings": "Mon–Fri, 10:00 AM – 2:00 PM",
     "slug": "dr-miriyam-joseph",
@@ -2488,9 +2335,6 @@
     "name": "Dr. Bhavij Balan",
     "department": "Psychiatry",
     "qualifications": "MBBS, DPM, PGD (Child Psychology), PGD (Counselling Psychology), Fellowship in Family Medicine (AFPI)",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Tuesday",
@@ -2533,12 +2377,9 @@
     "beyond": []
   },
   {
-    "name": "Dr. K.T. Beena",
+    "name": "Dr. Beena K. T.",
     "department": "Ayurveda",
     "qualifications": "BAMS",
-    "groups": [
-      "broad-specialities"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -2551,16 +2392,28 @@
     "href": "#",
     "order": 55,
     "published": true,
-    "slug": "dr-k-t-beena",
-    "timings": "Mon–Sat, 11:00 AM – 1:00 PM and 2:00 PM – 4:00 PM",
+    "slug": "dr-beena-k-t",
+    "timings": "Mon–Sat, 11:00 AM – 1:00 PM and 2:00 PM – 4:00 PM (no OPD on Sunday)",
     "highlight": true,
-    "languages": "Malayalam, English, Hindi, Tamil"
+    "languages": "Malayalam, English, Hindi, Tamil",
+    "title": "Ayurveda Physician",
+    "designation": "Ayurveda Physician",
+    "experience": "20+ years",
+    "intro": [
+      "Dr. Beena K. T. is the Ayurveda Physician at Indira Gandhi Co-operative Hospital, Kadavanthra, and has been with the Department of Ayurveda since 2008. Trained at V.P.S.V. Ayurveda College, Kottakkal, Dr. Beena offers traditional Kerala Ayurvedic consultation, medicines and doctor-supervised therapies."
+    ],
+    "education": [
+      "Qualifications\n- BAMS (Bachelor of Ayurvedic Medicine and Surgery), V.P.S.V. Ayurveda College, Kottakkal (2003)",
+      "Medical registration\n- Registration No. 7901, Travancore Cochin Medical Council (TCMC)"
+    ],
+    "journey": [
+      "- Department of Ayurveda, Indira Gandhi Co-operative Hospital, Kochi (since 2008)\n- The Arya Vaidya Pharmacy (Coimbatore), Ernakulam Branch (2006 – 2008)\n- The Arya Vaidya Chikitsalayam and Research Institute, Coimbatore (2004 – 2006)"
+    ]
   },
   {
     "name": "Dr. Asha Mathew",
     "department": "Microbiology",
     "qualifications": "MBBS, MD (Microbiology)",
-    "groups": [],
     "featured": false,
     "days": [],
     "href": "#",
@@ -2603,9 +2456,6 @@
     "name": "Dr. Haseena Muhammed",
     "department": "Emergency Medicine",
     "qualifications": "MBBS",
-    "groups": [
-      "clinical-support"
-    ],
     "featured": false,
     "days": [],
     "href": "#",
@@ -2637,15 +2487,18 @@
     "awards": [],
     "approach": [],
     "community": [],
-    "beyond": []
+    "beyond": [],
+    "image": {
+      "src": "/images/doctors/haseena.jpg",
+      "alt": "Portrait of Dr. Haseena Muhammed",
+      "width": 413,
+      "height": 520
+    }
   },
   {
     "name": "Dr. Megha Sajeendran",
     "department": "Emergency Medicine",
     "qualifications": "MBBS, MD Emergency Medicine",
-    "groups": [
-      "clinical-support"
-    ],
     "featured": false,
     "days": [],
     "href": "#",
@@ -2682,9 +2535,6 @@
     "name": "Dr. Ajin M.B.",
     "department": "Emergency Medicine",
     "qualifications": "MBBS, MRCEM",
-    "groups": [
-      "clinical-support"
-    ],
     "featured": false,
     "days": [],
     "href": "#",
@@ -2719,9 +2569,6 @@
     "name": "Dr. Jincy George",
     "department": "Emergency Medicine",
     "qualifications": "MBBS, MEM, PGCMDM",
-    "groups": [
-      "clinical-support"
-    ],
     "featured": false,
     "days": [],
     "href": "#",
@@ -2760,9 +2607,6 @@
     "name": "Dr. Smrithi Shashikumar",
     "department": "Emergency Medicine",
     "qualifications": "MBBS, MEM–GW, MRCEM",
-    "groups": [
-      "clinical-support"
-    ],
     "featured": false,
     "days": [],
     "href": "#",
@@ -2803,9 +2647,6 @@
     "name": "Dr. Vishaka Suvarna John",
     "department": "Emergency Medicine",
     "qualifications": "MBBS",
-    "groups": [
-      "clinical-support"
-    ],
     "featured": false,
     "days": [],
     "href": "#",
@@ -2841,9 +2682,6 @@
     "name": "Dr. Thomas Peter",
     "department": "Emergency Medicine",
     "qualifications": "BA Psychology, MBBS",
-    "groups": [
-      "clinical-support"
-    ],
     "featured": false,
     "days": [],
     "href": "#",
@@ -2875,15 +2713,18 @@
     "awards": [],
     "approach": [],
     "community": [],
-    "beyond": []
+    "beyond": [],
+    "image": {
+      "src": "/images/doctors/thomas-peter.jpg",
+      "alt": "Portrait of Dr. Thomas Peter",
+      "width": 354,
+      "height": 472
+    }
   },
   {
     "name": "Dr. Gopikrishnan G.",
     "department": "Emergency Medicine",
     "qualifications": "MBBS",
-    "groups": [
-      "clinical-support"
-    ],
     "featured": false,
     "days": [],
     "href": "#",
@@ -2920,9 +2761,6 @@
     "name": "Dr. John B. Mattappillil",
     "department": "Emergency Medicine",
     "qualifications": "MBBS",
-    "groups": [
-      "clinical-support"
-    ],
     "featured": false,
     "days": [],
     "href": "#",
@@ -2958,9 +2796,6 @@
     "name": "Dr. Sanju Saji",
     "department": "Emergency Medicine",
     "qualifications": "MBBS",
-    "groups": [
-      "clinical-support"
-    ],
     "featured": false,
     "days": [],
     "href": "#",
@@ -2996,9 +2831,6 @@
     "name": "Mrs. Maya B. Nair",
     "department": "Clinical Psychology",
     "qualifications": "BSc, MSc in Psychiatric Medicine, MSc in Clinical Psychology, MPhil in Clinical Psychology",
-    "groups": [
-      "clinical-support"
-    ],
     "featured": false,
     "days": [
       "Monday",
@@ -3020,9 +2852,6 @@
     "name": "Mrs. K.P. Sajina",
     "department": "Clinical Psychology",
     "qualifications": "PG Diploma in Guidance & Counselling, MA, MPhil (Counselling & Guidance)",
-    "groups": [
-      "clinical-support"
-    ],
     "featured": false,
     "days": [],
     "href": "#",
@@ -3034,9 +2863,6 @@
     "name": "Mr. Anoob Jacob John",
     "department": "Physiotherapy",
     "qualifications": "Bachelor of Physiotherapy (BPT)",
-    "groups": [
-      "clinical-support"
-    ],
     "featured": false,
     "days": [],
     "href": "#",
@@ -3048,9 +2874,6 @@
     "name": "Mrs. Alphonsa Prabha Soloman",
     "department": "Dietetics",
     "qualifications": "MSc (Food & Nutrition)",
-    "groups": [
-      "clinical-support"
-    ],
     "featured": false,
     "days": [],
     "href": "#",
@@ -3068,9 +2891,6 @@
     "name": "Mrs. Susan Roby",
     "department": "Dietetics",
     "qualifications": "BSc, PG Diploma in Dietetics",
-    "groups": [
-      "clinical-support"
-    ],
     "featured": false,
     "days": [],
     "href": "#",

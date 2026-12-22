@@ -31,9 +31,12 @@ function matches(doctor: Doctor, { speciality, name, day }: FinderValues) {
 export function DoctorFinder({
   copy,
   doctors,
+  specialities,
 }: {
   copy: SpecialitiesHub['finder']
   doctors: Doctor[]
+  /** the department list, in the hospital's priority order */
+  specialities: string[]
 }) {
   const [filters, setFilters] = useState<FinderValues | null>(null)
   const { register, handleSubmit } = useForm<FinderValues>({
@@ -41,7 +44,6 @@ export function DoctorFinder({
     defaultValues: { speciality: '', name: '', day: '' },
   })
 
-  const specialities = [...new Set(doctors.map((d) => d.department).filter(Boolean))].sort()
   const shown = filters
     ? doctors.filter((doctor) => matches(doctor, filters))
     : doctors.filter((doctor) => doctor.featured)

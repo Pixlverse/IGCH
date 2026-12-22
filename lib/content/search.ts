@@ -15,14 +15,12 @@ export type SearchEntry = {
  * profile page, or the directory filtered to them).
  */
 export function searchEntries(specialities: Specialities, doctors: Doctors): SearchEntry[] {
-  const departments = specialities.groups.flatMap((group) =>
-    group.departments.map((dept) => ({
-      name: dept.name,
-      group: group.title,
-      href: deptHref('', dept.name),
-      keywords: `${dept.shortName} ${dept.description} ${slugify(dept.name)}`,
-    })),
-  )
+  const departments = specialities.departments.map((dept) => ({
+    name: dept.name,
+    group: 'Department',
+    href: deptHref(dept.href, dept.name),
+    keywords: `${dept.shortName} ${dept.description} ${slugify(dept.name)}`,
+  }))
   const people = doctors.items
     .filter((doctor) => !doctor.name.startsWith('['))
     .map((doctor) => ({

@@ -25,6 +25,11 @@ export function NewsView({
   notices: Notices
 }) {
   const tenders = useOpenTenders(notices.tenders.items)
+  // closed tenders (including any that closed after the page was built), newest first
+  const archived = [
+    ...notices.tenders.items.filter((item) => !tenders.includes(item)).reverse(),
+    ...notices.tenders.archive,
+  ]
   const [filter, setFilter] = useState<Filter>('all')
   const [pageNo, setPageNo] = useState(1)
 
@@ -170,7 +175,9 @@ export function NewsView({
                       <SmartLink href={item.href}>
                         <span>
                           <small>
-                            {[item.openDate, item.lastDate].filter(Boolean).join(' · ')}
+                            {[item.number, item.openDate, item.lastDate]
+                              .filter(Boolean)
+                              .join(' · ')}
                           </small>
                           <strong>{item.title}</strong>
                         </span>
@@ -182,6 +189,32 @@ export function NewsView({
                   ))}
                 </ul>
               </div>
+            )}
+            {showTenders && archived.length > 0 && notices.tenders.archiveLabel && (
+              <details className="board-card board-card--archive" id="tender-archive">
+                <summary className="board-card__title">
+                  {notices.tenders.archiveLabel} ({archived.length})
+                </summary>
+                <ul>
+                  {archived.map((item, i) => (
+                    <li key={i}>
+                      <SmartLink href={item.href}>
+                        <span>
+                          <small>
+                            {[item.number, item.openDate, item.lastDate]
+                              .filter(Boolean)
+                              .join(' · ')}
+                          </small>
+                          <strong>{item.title}</strong>
+                        </span>
+                        <span className="board-card__doc">
+                          {board.documentLabel} <span aria-hidden="true">↓</span>
+                        </span>
+                      </SmartLink>
+                    </li>
+                  ))}
+                </ul>
+              </details>
             )}
           </div>
         )}

@@ -205,6 +205,15 @@
 .dept:hover svg, .dept:focus-visible svg { opacity: 1; transform: none; }
 .dept-list li:has(.dept:hover) + li, .dept-list li:has(+ li .dept:hover) { border-color: transparent; }
 
+.spec-all { padding: 14px 10px; }
+.spec-all:hover { transform: none; }
+/* one list, flowing top-to-bottom through three columns */
+.dept-list--cols { columns: 3; column-gap: 28px; }
+.dept-list--cols li { break-inside: avoid; border-bottom: 1px solid var(--line); }
+.dept-list--cols li + li { border-top: 0; }
+@media (max-width: 1100px) { .dept-list--cols { columns: 2; } }
+@media (max-width: 640px) { .dept-list--cols { columns: 1; } }
+
 .spec-group__empty { padding: 14px 16px; font-size: 14px; color: var(--muted); }
 .spec-group__all {
   margin-top: auto;

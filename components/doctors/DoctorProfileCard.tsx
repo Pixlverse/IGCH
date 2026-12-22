@@ -39,7 +39,7 @@ export function DoctorProfileCard({
   blogCount?: number
 }) {
   const hasProfile = doctor.href.startsWith('/doctors/')
-  // only real OPD days/timings; "call the desk" is said once above the list
+  // only real OPD days/timings; otherwise the "call to check" line
   const opd = opdText(doctor, '')
   // the booking form pre-selects this doctor
   const bookHref = bookingHref.startsWith('/')
@@ -95,6 +95,14 @@ export function DoctorProfileCard({
             <div>
               <small>{labels.opd}</small>
               <OpdSchedule doctor={doctor} />
+            </div>
+          </div>
+        ) : labels.opdFallback ? (
+          <div className="doc-card__opd doc-card__opd--call">
+            <Icon name="phone" />
+            <div>
+              <small>{labels.opd}</small>
+              <p>{labels.opdFallback}</p>
             </div>
           </div>
         ) : (

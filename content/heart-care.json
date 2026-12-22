@@ -11,14 +11,62 @@
       "height": 1050
     },
     "crumbs": [
-      { "label": "Home", "href": "/" },
-      { "label": "Specialities", "href": "/specialities" },
-      { "label": "Centre for Advanced Heart Care", "href": "/specialities/advanced-heart-care" }
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "Specialities",
+        "href": "/specialities"
+      },
+      {
+        "label": "Centre for Advanced Heart Care",
+        "href": "/specialities/advanced-heart-care"
+      }
     ],
-    "tag": "",
-    "title": { "before": "Centre for ", "accent": "Advanced Heart Care", "after": ", Kochi" },
-    "lead": "Interventional cardiology and cardiothoracic surgery at Indira Gandhi Co-operative Hospital, Kadavanthra.",
-    "ctas": []
+    "tag": "Cardiology · Cardiothoracic & Vascular Surgery",
+    "title": {
+      "before": "Centre for ",
+      "accent": "Advanced Heart Care",
+      "after": ", Kochi"
+    },
+    "lead": "Interventional cardiology and cardiothoracic and vascular surgery in one cardiac team at Indira Gandhi Co-operative Hospital, Kadavanthra. Home to Karunya Hridayalaya.",
+    "ctas": [
+      {
+        "label": "Book a cardiology appointment",
+        "href": "booking",
+        "style": "primary"
+      },
+      {
+        "label": "Meet our cardiac specialists",
+        "href": "#specialists",
+        "style": "white"
+      },
+      {
+        "label": "Cardiac emergency: 0484 294 1600",
+        "href": "emergency",
+        "style": "red"
+      }
+    ],
+    "variant": "feature",
+    "highlights": [
+      {
+        "value": "200",
+        "label": "cardiothoracic surgeries in 15 months"
+      },
+      {
+        "value": "Leadless",
+        "label": "pacemaker implantation, with no chest pocket or wires"
+      },
+      {
+        "value": "24/7",
+        "label": "cardiac emergency care, ICU and operation theatre"
+      },
+      {
+        "value": "One team",
+        "label": "cardiologists and heart surgeons planning your care together"
+      }
+    ]
   },
   "sections": [
     {
@@ -31,10 +79,14 @@
       "ctas": [
         {
           "label": "Meet Cardiac Specialists in Kochi",
-          "href": "/doctors?q=Cardio",
+          "href": "/doctors?speciality=Cardiology",
           "style": "primary"
         },
-        { "label": "Book a cardiology appointment", "href": "booking", "style": "light" }
+        {
+          "label": "Book a cardiology appointment",
+          "href": "booking",
+          "style": "light"
+        }
       ]
     },
     {
@@ -49,7 +101,7 @@
       "ctas": [
         {
           "label": "Read about the leadless pacemaker procedure",
-          "href": "/news",
+          "href": "/news/leadless-pacemaker-kochi",
           "style": "primary"
         }
       ],
@@ -103,6 +155,39 @@
       ]
     },
     {
+      "id": "journey",
+      "eyebrow": "Your heart care journey",
+      "heading": "From first consultation to recovery, with one team.",
+      "paragraphs": [],
+      "cards": [
+        {
+          "title": "1. Consultation",
+          "paragraphs": [
+            "A cardiologist reviews your symptoms, history, current medicines and earlier reports."
+          ]
+        },
+        {
+          "title": "2. Investigations",
+          "paragraphs": [
+            "ECG, echocardiography, stress testing and other tests, as needed, to find the cause."
+          ]
+        },
+        {
+          "title": "3. Treatment",
+          "paragraphs": [
+            "Medicines, catheter-based procedures such as angioplasty or pacemaker implantation, or heart surgery, planned by cardiologists and surgeons together."
+          ]
+        },
+        {
+          "title": "4. Recovery & follow-up",
+          "paragraphs": [
+            "ICU and ward care after a procedure, then follow-up visits, cardiac rehabilitation advice and lifestyle guidance."
+          ]
+        }
+      ],
+      "tone": "white"
+    },
+    {
       "id": "investigations",
       "heading": "Cardiac Investigations and Diagnostic Services",
       "paragraphs": [
@@ -129,9 +214,15 @@
         "Choosing the right cardiologist is an important step in managing a heart condition.",
         "At the Centre for Advanced Heart Care, patients can consult specialists in interventional cardiology and cardiothoracic and vascular surgery. The cardiac team evaluates each patient's condition, explains available treatment options and helps plan the next steps."
       ],
-      "doctors": ["Cardiology", "Cardiothoracic & Vascular Surgery"],
+      "doctors": [
+        "Cardiology"
+      ],
       "ctas": [
-        { "label": "Find a cardiologist in Kochi", "href": "/doctors?q=Cardio", "style": "primary" }
+        {
+          "label": "Find a cardiologist in Kochi",
+          "href": "/doctors?speciality=Cardiology",
+          "style": "primary"
+        }
       ]
     },
     {
@@ -160,8 +251,20 @@
         "Heart emergencies require prompt medical attention. Indira Gandhi Co-operative Hospital provides round-the-clock emergency services in Kochi.",
         "If you or someone nearby experiences symptoms of a heart attack, seek emergency medical assistance immediately."
       ],
-      "facts": [{ "label": "24-hour Emergency", "value": "0484 294 1600", "href": "emergency" }],
-      "ctas": [{ "label": "Call 0484 294 1600", "href": "emergency", "style": "primary" }],
+      "facts": [
+        {
+          "label": "24-hour Emergency",
+          "value": "0484 294 1600",
+          "href": "emergency"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Call 0484 294 1600",
+          "href": "emergency",
+          "style": "primary"
+        }
+      ],
       "tone": "dark"
     },
     {
@@ -176,14 +279,28 @@
           "label": "Location",
           "value": "Indira Gandhi Co-operative Hospital, Gandhinagar Road, Kadavanthra, Kochi – 682020."
         },
-        { "label": "Appointment Enquiries", "value": "0484 294 1600", "href": "tel:04842941600" },
-        { "label": "Emergency", "value": "0484 294 1600", "href": "emergency" }
+        {
+          "label": "Appointment Enquiries",
+          "value": "0484 294 1600",
+          "href": "tel:04842941600"
+        },
+        {
+          "label": "Emergency",
+          "value": "0484 294 1600",
+          "href": "emergency"
+        }
       ],
       "after": [
         "Centre for Advanced Heart Care",
         "Indira Gandhi Co-operative Hospital, Kochi."
       ],
-      "ctas": [{ "label": "Book a cardiology appointment", "href": "booking", "style": "primary" }]
+      "ctas": [
+        {
+          "label": "Book a cardiology appointment",
+          "href": "booking",
+          "style": "primary"
+        }
+      ]
     },
     {
       "id": "faq",
@@ -211,5 +328,11 @@
       ]
     }
   ],
-  "cta": { "heading": "", "link": { "label": "", "href": "#" } }
+  "cta": {
+    "heading": "",
+    "link": {
+      "label": "",
+      "href": "#"
+    }
+  }
 }

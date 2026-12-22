@@ -12,7 +12,6 @@ export const CONTENT_TAGS = [
   'navigation',
   'home',
   'centres',
-  'specialities',
   'guide',
   'facilities',
   'news',

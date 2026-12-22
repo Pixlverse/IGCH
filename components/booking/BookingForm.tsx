@@ -399,10 +399,7 @@ export function BookingForm({
             </div>
             {/* honeypot for bots: hidden from people and assistive tech */}
             <div className="hp" aria-hidden="true">
-              <label>
-                Website
-                <input tabIndex={-1} autoComplete="off" {...register('website')} />
-              </label>
+              <input tabIndex={-1} autoComplete="off" {...register('website')} />
             </div>
           </div>
         )}

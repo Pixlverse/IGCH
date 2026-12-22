@@ -63,6 +63,21 @@ for (const [site, url] of Object.entries(SITES)) {
       const groups = page.locator('.spec-group')
       const filter = page.locator('#spec-filter')
       await expect(filter).toHaveAttribute('placeholder', `Search ${depts.total} departments`)
+      if (site === 'next') {
+        // the rebuild shows one list of departments (no groups) in the hospital's order
+        const items = page.locator('.spec-all .dept-list li')
+        const total = await items.count()
+        await expect(items.first()).toContainText('Medical Oncology')
+        await filter.fill('onco')
+        await expect(page.locator('.spec-all .dept-list li:visible')).toHaveCount(3)
+        await filter.fill('zzz')
+        await expect(page.locator('.spec-all .dept-list li:visible')).toHaveCount(0)
+        await expect(page.locator('.spec-all .spec-group__empty')).toBeVisible()
+        await filter.fill('')
+        await expect(page.locator('.spec-all .dept-list li:visible')).toHaveCount(total)
+        await expect(page.locator('.spec-all .spec-group__empty')).toBeHidden()
+        return
+      }
 
       await filter.fill('onco')
       await expect(groups.nth(0).locator('.spec-group__count')).toHaveText('3 of 10')
@@ -87,6 +102,20 @@ for (const [site, url] of Object.entries(SITES)) {
       const steps = page.locator('.journey__steps li')
       await expect(page.locator('#journey-step')).toHaveText('1')
       await expect(steps.nth(0)).toHaveClass(/is-active/)
+
+      if (site === 'next') {
+        const dept = page.locator('.spec-all .dept', { hasText: 'Paediatrics & Neonatology' })
+        await dept.hover()
+        await expect(page.locator('#journey-dept')).toHaveText('Paediatrics & Neonatology')
+        await expect(page.locator('#journey-step')).toHaveText('2')
+        await expect(steps.nth(0)).toHaveClass(/is-done/)
+        await page.locator('.spec-all .dept', { hasText: /^\d+Urology/ }).focus()
+        await expect(page.locator('#journey-dept')).toHaveText('Urology')
+        // each department links to its page (or to its doctors when it has none)
+        await dept.click()
+        await expect(page).toHaveURL(/\/specialities\/paediatrics$/)
+        return
+      }
 
       await page.locator('.spec-group').nth(1).locator('.spec-group__head').hover()
       await expect(page.locator('#journey-group')).toHaveText('Broad Specialities')
@@ -201,10 +230,9 @@ for (const [site, url] of Object.entries(SITES)) {
         await page.locator('#speciality-q').fill('cardiology')
         await page.locator('#speciality-q').press('Enter')
         await expect(page).toHaveURL(url)
-        await expect(page.locator('.hero .search-results a').first()).toHaveAttribute(
-          'href',
-          '/doctors?speciality=Cardiology',
-        )
+        await expect(
+          page.locator('.hero .search-results a', { hasText: /^Cardiology/ }).first(),
+        ).toHaveAttribute('href', '/specialities/advanced-heart-care')
         return
       }
       await page.locator('#q').fill('cardiology')

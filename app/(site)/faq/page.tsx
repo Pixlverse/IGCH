@@ -1,3 +1,4 @@
+import { inline } from '@/components/page/StoryBlocks'
 import { PageHero } from '@/components/page/PageHero'
 import { getFaqs, getHomePage, getSiteSettings } from '@/lib/content'
 import { buildJsonLd, buildPageMetadata } from '@/lib/seo'
@@ -23,7 +24,7 @@ export default async function FaqPage() {
               <details key={item.question} name="faq" open={item.open || undefined}>
                 <summary>{item.question}</summary>
                 {item.answer.map((paragraph, i) => (
-                  <p key={i}>{paragraph}</p>
+                  <p key={i}>{inline(paragraph)}</p>
                 ))}
               </details>
             ))}
