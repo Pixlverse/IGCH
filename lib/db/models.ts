@@ -64,6 +64,7 @@ const departmentSchema = new Schema(
   {
     name: { type: String, required: true, trim: true },
     shortName: { type: String, default: '', trim: true },
+    fullName: { type: String, default: '', trim: true },
     description: { type: String, default: '', trim: true },
     badge: { type: tag, default: () => ({}) },
     tone: { type: String, required: false },

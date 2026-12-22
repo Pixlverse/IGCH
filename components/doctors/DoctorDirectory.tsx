@@ -57,7 +57,7 @@ export function DoctorDirectory({
   labels: DoctorsPage['card']
   doctors: Doctor[]
   /** the department list, in the hospital's priority order */
-  specialities: string[]
+  specialities: { value: string; label: string }[]
   bookingHref: string
   /** articles per doctor (by search key of the name) */
   blogCounts?: Record<string, number>
@@ -106,9 +106,9 @@ export function DoctorDirectory({
               onChange={(e) => set({ speciality: e.target.value, quick: '' })}
             >
               <option value="">{copy.allSpecialities}</option>
-              {specialities.map((name) => (
-                <option key={name} value={name}>
-                  {name}
+              {specialities.map(({ value, label }) => (
+                <option key={value} value={value}>
+                  {label}
                 </option>
               ))}
             </select>

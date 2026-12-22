@@ -51,7 +51,7 @@ test('speciality search lists matching departments', async ({ page }) => {
   await page.locator('#speciality-q').press('Enter')
   const result = page.locator('.search-results a')
   await expect(result).toHaveCount(1)
-  await expect(result).toHaveAttribute('href', '/doctors?speciality=Nephrology')
+  await expect(result).toHaveAttribute('href', '/specialities/nephrology')
 })
 
 test('doctor finder filters by speciality and name', async ({ page }) => {
@@ -82,7 +82,36 @@ test('the Karunya Hridayalaya address opens the Centre for Advanced Heart Care',
 }) => {
   await open(page, '/specialities/karunya-hridayalaya')
   await expect(page).toHaveURL(/\/specialities\/advanced-heart-care$/)
-  await expect(page.locator('h1')).toContainText('Advanced Heart Care')
+  await expect(page.locator('h1')).toContainText('Every heartbeat. One expert team.')
+  await expect(page.locator('main')).toContainText('Karunya Hridayalaya Cardiac Centre')
+})
+
+test('the new department pages from the final content are live', async ({ page }) => {
+  for (const [slug, heading] of [
+    ['nephrology', 'When should you see a nephrologist?'],
+    ['general-surgery', 'When should you see a general surgeon?'],
+    ['psychiatry', 'When should you see a psychiatrist?'],
+  ]) {
+    await open(page, `/specialities/${slug}`)
+    await expect(page.getByRole('heading', { name: heading })).toBeVisible()
+    await expect(page.locator('#team .doc-card, #team .doctor').first()).toBeVisible()
+  }
+})
+
+test('doctor filters show the Cardiology list label but match Cardiology doctors', async ({
+  page,
+}) => {
+  await open(page, '/doctors')
+  const option = page.locator('select option', {
+    hasText: 'Cardiology – Centre for Advanced Heart Care',
+  })
+  await expect(option.first()).toHaveAttribute('value', 'Cardiology')
+})
+
+test('the contact page explains how to reach the hospital', async ({ page }) => {
+  await open(page, '/contact')
+  await expect(page.getByRole('heading', { name: 'How to reach IGCH' })).toBeVisible()
+  await expect(page.locator('main')).toContainText('Kadavanthra Metro Station')
 })
 
 test("the specialities hub lists every department in the hospital's order", async ({ page }) => {
@@ -92,7 +121,9 @@ test("the specialities hub lists every department in the hospital's order", asyn
     .sort((a, b) => a.order - b.order)
   const cards = page.locator('#departments .dept-card')
   await expect(cards).toHaveCount(published.length)
-  await expect(cards.locator('h3')).toHaveText(published.map((d) => d.shortName || d.name))
+  await expect(cards.locator('h3')).toHaveText(
+    published.map((d) => d.shortName || (d as { fullName?: string }).fullName || d.name),
+  )
   // no grouping anywhere on the page
   await expect(page.locator('main')).not.toContainText(
     /super specialit|broad specialit|clinical support/i,

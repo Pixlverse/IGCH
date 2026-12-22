@@ -311,6 +311,12 @@ export const RESOURCES: Resource[] = [
         label: 'Short name',
         help: 'Optional, e.g. "CTVS". Used on cards and chips.',
       },
+      {
+        type: 'text',
+        name: 'fullName',
+        label: 'Name shown in lists',
+        help: 'Optional, e.g. "Cardiology – Centre for Advanced Heart Care". Doctors still use the name above.',
+      },
       { type: 'textarea', name: 'description', label: 'Description', rows: 4 },
       {
         type: 'tag',
@@ -341,6 +347,7 @@ export const RESOURCES: Resource[] = [
     schema: z.object({
       name: required('Name', 120),
       shortName: text(40),
+      fullName: text(120),
       description: text(500),
       badge: tag(),
       tone: z.enum(TONES).optional(),

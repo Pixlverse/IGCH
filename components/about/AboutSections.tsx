@@ -28,7 +28,7 @@ export function Story({ story }: { story: AboutPage['story'] }) {
           <ol className="timeline">
             {story.timeline.map((step) => (
               <li key={step.title}>
-                <span className="timeline__year">{step.year}</span>
+                {step.year && <span className="timeline__year">{step.year}</span>}
                 <div>
                   <h3>{step.title}</h3>
                   <p>{step.body}</p>

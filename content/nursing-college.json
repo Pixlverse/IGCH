@@ -11,16 +11,38 @@
       "height": 800
     },
     "crumbs": [
-      { "label": "Home", "href": "/" },
-      { "label": "College of Nursing", "href": "/college-of-nursing" }
+      {
+        "label": "Home",
+        "href": "/"
+      },
+      {
+        "label": "College of Nursing",
+        "href": "/college-of-nursing"
+      }
     ],
     "tag": "",
-    "title": { "before": "", "accent": "Indira Gandhi College of Nursing", "after": ", Kochi" },
+    "title": {
+      "before": "",
+      "accent": "Indira Gandhi College of Nursing",
+      "after": ", Kochi"
+    },
     "lead": "A four-year B.Sc. Nursing course, taught inside a multispeciality hospital.",
     "ctas": [
-      { "label": "Explore Admissions", "href": "#admission", "style": "primary" },
-      { "label": "Visit College Website", "href": "#", "style": "light" },
-      { "label": "Download Prospectus", "href": "#", "style": "light" }
+      {
+        "label": "Explore Admissions",
+        "href": "#admission",
+        "style": "primary"
+      },
+      {
+        "label": "Visit College Website",
+        "href": "#",
+        "style": "light"
+      },
+      {
+        "label": "Download Prospectus",
+        "href": "#",
+        "style": "light"
+      }
     ]
   },
   "sections": [
@@ -38,7 +60,7 @@
         {
           "title": "Clinical training at a multi-speciality hospital",
           "paragraphs": [
-            "Students gain clinical experience at Indira Gandhi Co-operative Hospital, with exposure to different medical and surgical departments. Their training includes patient care in general wards, OPD, ICU, CCU, operation theatres and emergency services."
+            "Students gain clinical experience at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi, with exposure to different medical and surgical departments. Their training includes patient care in general wards, OPD, ICU, CCU, operation theatres and emergency services."
           ]
         },
         {
@@ -65,14 +87,38 @@
       "id": "course",
       "heading": "B.Sc. Nursing Course Details",
       "facts": [
-        { "label": "Course", "value": "Bachelor of Science (B.Sc.) Nursing" },
-        { "label": "Duration", "value": "Four years" },
-        { "label": "Intake", "value": "50 seats" },
-        { "label": "Affiliation", "value": "Kerala University of Health Sciences" },
-        { "label": "Approvals", "value": "Indian Nursing Council and Kerala Nursing Council" },
-        { "label": "Admission", "value": "LBS allotment" },
-        { "label": "Hostel", "value": "Warden-supervised accommodation with dining facilities" },
-        { "label": "Location", "value": "Gandhinagar, Kadavanthra, Kochi, Keralam – 682020" }
+        {
+          "label": "Course",
+          "value": "Bachelor of Science (B.Sc.) Nursing"
+        },
+        {
+          "label": "Duration",
+          "value": "Four years"
+        },
+        {
+          "label": "Intake",
+          "value": "50 seats"
+        },
+        {
+          "label": "Affiliation",
+          "value": "Kerala University of Health Sciences"
+        },
+        {
+          "label": "Approvals",
+          "value": "Indian Nursing Council and Kerala Nursing Council"
+        },
+        {
+          "label": "Admission",
+          "value": "LBS allotment"
+        },
+        {
+          "label": "Hostel",
+          "value": "Warden-supervised accommodation with dining facilities"
+        },
+        {
+          "label": "Location",
+          "value": "Gandhinagar, Kadavanthra, Kochi, Keralam – 682020"
+        }
       ],
       "tone": "dark"
     },
@@ -153,10 +199,20 @@
         "Students can refer to the latest admission notifications and college prospectus for information about eligibility, application procedures, fees and available seats."
       ],
       "ctas": [
-        { "label": "Admission Details", "href": "#", "style": "primary" },
-        { "label": "Download Prospectus", "href": "#", "style": "light" }
+        {
+          "label": "Admission Details",
+          "href": "#",
+          "style": "primary"
+        },
+        {
+          "label": "Download Prospectus",
+          "href": "#",
+          "style": "light"
+        }
       ],
-      "after": ["For admission enquiries, contact the college office."]
+      "after": [
+        "For admission enquiries, contact the college office."
+      ]
     },
     {
       "id": "contact",
@@ -166,7 +222,11 @@
         "The hospital is opposite Rajiv Gandhi Indoor Stadium."
       ],
       "facts": [
-        { "label": "Phone", "value": "0484 2204110, 2206734", "href": "tel:04842204110" },
+        {
+          "label": "Phone",
+          "value": "0484 2204110, 2206734",
+          "href": "tel:04842204110"
+        },
         {
           "label": "Email",
           "value": "igcon.cochin@yahoo.com",
@@ -182,5 +242,11 @@
       ]
     }
   ],
-  "cta": { "heading": "", "link": { "label": "", "href": "#" } }
+  "cta": {
+    "heading": "",
+    "link": {
+      "label": "",
+      "href": "#"
+    }
+  }
 }

@@ -254,6 +254,12 @@ export const HomePageSchema = obj({
     }),
   }),
   coop: obj({
+    /** "people's hospital" lead-in shown above the dialysis panel */
+    intro: obj({
+      heading: str(),
+      body: str(),
+      card: obj({ title: str(), body: str(), cta: obj({ label: str(), href: href() }) }),
+    }),
     tag: tag(),
     heading: obj({ main: str(), emphasis: str() }),
     body: str(),
@@ -315,6 +321,8 @@ export const SpecialitiesSchema = obj({
       name: z.string().min(1),
       /** compact label for cards and chips, e.g. "CTVS" */
       shortName: str(),
+      /** label in lists and filters when it differs from `name`, e.g. "Cardiology – Centre for Advanced Heart Care" */
+      fullName: str(),
       description: str(),
       href: href(),
       badge: tag(),
@@ -678,6 +686,8 @@ export const ContactPageSchema = obj({
     hoursTitle: str(),
     hours: list(z.object({ label: str(), value: str() })),
   }),
+  /** text sections between the map and the form (how to reach us, parking) */
+  sections: infoSections(),
   form: obj({ heading: str(), lead: str(), labels: labels() }),
   success: obj({ title: str(), body: str(), referenceLabel: str(), again: str() }),
 })

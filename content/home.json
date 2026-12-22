@@ -49,7 +49,7 @@
     ],
     "image": {
       "src": "/images/igch-building.jpg",
-      "alt": "Indira Gandhi Co-operative Hospital building in Kadavanthra, with the 24x7 Emergency entrance",
+      "alt": "Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi building in Kadavanthra, with the 24x7 Emergency entrance",
       "width": 1024,
       "height": 1536
     },
@@ -111,7 +111,7 @@
       "steps": [
         {
           "label": "Step 01",
-          "title": "Find your department",
+          "title": "Pick a department",
           "hint": "Search or point to a department",
           "icon": "search"
         },
@@ -123,7 +123,7 @@
         },
         {
           "label": "Step 03",
-          "title": "Book an appointment",
+          "title": "Book your appointment",
           "hint": "Online or by phone",
           "icon": "calendar"
         }
@@ -202,6 +202,18 @@
     }
   },
   "coop": {
+    "intro": {
+      "heading": "A people's hospital, within everyone's reach.",
+      "body": "IGCH is a people's hospital. As a co-operative, it keeps quality care affordable – from free dialysis to heart surgery – for every family, whatever their financial situation.",
+      "card": {
+        "title": "Heart surgery for everyone",
+        "body": "IGCH has made bypass and open-heart surgery affordable for anyone who needs it. Today it performs the second-highest number of bypass surgeries in Ernakulam city.",
+        "cta": {
+          "label": "Explore the Centre for Advanced Heart Care",
+          "href": "/specialities/advanced-heart-care"
+        }
+      }
+    },
     "tag": {
       "label": "The co-operative difference",
       "tone": "glass"
@@ -226,11 +238,6 @@
       }
     ],
     "ctas": [
-      {
-        "label": "Make a Difference - Support Our Dialysis Fund",
-        "href": "#",
-        "style": "white"
-      },
       {
         "label": "Learn About Us",
         "href": "/about",

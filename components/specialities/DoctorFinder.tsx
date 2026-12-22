@@ -36,7 +36,7 @@ export function DoctorFinder({
   copy: SpecialitiesHub['finder']
   doctors: Doctor[]
   /** the department list, in the hospital's priority order */
-  specialities: string[]
+  specialities: { value: string; label: string }[]
 }) {
   const [filters, setFilters] = useState<FinderValues | null>(null)
   const { register, handleSubmit } = useForm<FinderValues>({
@@ -58,9 +58,9 @@ export function DoctorFinder({
             <span>{copy.specialityLabel}</span>
             <select {...register('speciality')}>
               <option value="">{copy.allSpecialities}</option>
-              {specialities.map((name) => (
-                <option key={name} value={name}>
-                  {name}
+              {specialities.map(({ value, label }) => (
+                <option key={value} value={value}>
+                  {label}
                 </option>
               ))}
             </select>

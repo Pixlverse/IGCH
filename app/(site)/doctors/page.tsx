@@ -1,3 +1,4 @@
+import { deptOptions } from '@/lib/content/format'
 import { DoctorDirectory } from '@/components/doctors/DoctorDirectory'
 import { RevealOnScroll } from '@/components/motion/RevealOnScroll'
 import { CtaBand } from '@/components/page/CtaBand'
@@ -46,7 +47,7 @@ export default async function DoctorsPage() {
         copy={page.directory}
         labels={page.card}
         doctors={doctors.items}
-        specialities={specialities.departments.map((d) => d.name)}
+        specialities={deptOptions(specialities.departments)}
         bookingHref={site.booking.href}
         blogCounts={blogCounts}
       />

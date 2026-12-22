@@ -1,3 +1,4 @@
+import { deptOptions } from '@/lib/content/format'
 import { RevealOnScroll } from '@/components/motion/RevealOnScroll'
 import { EmergencyCard } from '@/components/page/EmergencyCard'
 import { HeroPhoto } from '@/components/page/HeroPhoto'
@@ -26,7 +27,7 @@ export default async function SpecialitiesPage() {
   const { hero } = hub
   const entries = searchEntries(specialities, doctors)
   const deptCount = specialities.departments.length
-  const departmentNames = specialities.departments.map((d) => d.name)
+  const departmentNames = deptOptions(specialities.departments)
 
   return (
     <main>

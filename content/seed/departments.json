@@ -1,39 +1,16 @@
 [
   {
-    "name": "Medical Oncology",
+    "name": "Oncology",
     "shortName": "",
-    "description": "Medical treatment for different types of cancer, including chemotherapy and other drug-based therapies. Treatment plans are based on the type and stage of cancer and the individual patient's needs.",
+    "description": "Cancer assessment, treatment and supportive care for adults, children and adolescents, covering medical, surgical and paediatric oncology.",
     "badge": {
       "label": "",
       "tone": "green"
     },
     "href": "/specialities/oncology",
     "order": 1,
-    "published": true
-  },
-  {
-    "name": "Surgical Oncology",
-    "shortName": "",
-    "description": "Surgical treatment for cancer, with procedures planned according to the type, location and stage of the disease. Care may be coordinated with medical oncology and other specialists as part of the patient's treatment plan.",
-    "badge": {
-      "label": "",
-      "tone": "green"
-    },
-    "href": "/specialities/oncology",
-    "order": 2,
-    "published": true
-  },
-  {
-    "name": "Paediatric Oncology",
-    "shortName": "",
-    "description": "Specialist care for infants, children and adolescents diagnosed with cancer. The department focuses on diagnosis, treatment planning and ongoing care for childhood cancers.",
-    "badge": {
-      "label": "",
-      "tone": "green"
-    },
-    "href": "/specialities/oncology",
-    "order": 3,
-    "published": true
+    "published": true,
+    "fullName": ""
   },
   {
     "name": "Cardiology",
@@ -44,32 +21,22 @@
       "tone": "lime"
     },
     "href": "/specialities/advanced-heart-care",
-    "order": 4,
-    "published": true
+    "order": 2,
+    "published": true,
+    "fullName": "Cardiology – Centre for Advanced Heart Care"
   },
   {
     "name": "Neurology",
     "shortName": "",
-    "description": "Diagnosis and medical treatment of conditions affecting the brain, spinal cord and nerves, including stroke, epilepsy, headaches and migraine, nerve damage (neuropathy) and movement disorders such as Parkinson's disease. The team also provides care for patients with urgent neurological conditions in the emergency department and intensive care unit.",
+    "description": "Diagnosis, medical treatment and surgery for conditions affecting the brain, spine and nervous system.",
     "badge": {
       "label": "",
       "tone": "green"
     },
     "href": "/specialities/neurology",
-    "order": 5,
-    "published": true
-  },
-  {
-    "name": "Neurosurgery",
-    "shortName": "",
-    "description": "Surgical treatment for conditions affecting the brain, spine and nervous system, including brain and spinal tumours, head injuries and spinal disorders.",
-    "badge": {
-      "label": "",
-      "tone": "green"
-    },
-    "href": "#",
-    "order": 6,
-    "published": true
+    "order": 3,
+    "published": true,
+    "fullName": ""
   },
   {
     "name": "Gastroenterology",
@@ -80,8 +47,9 @@
       "tone": "green"
     },
     "href": "/specialities/gastroenterology",
-    "order": 7,
-    "published": true
+    "order": 4,
+    "published": true,
+    "fullName": ""
   },
   {
     "name": "Nephrology",
@@ -91,9 +59,10 @@
       "label": "",
       "tone": "green"
     },
-    "href": "#",
-    "order": 8,
-    "published": true
+    "href": "/specialities/nephrology",
+    "order": 5,
+    "published": true,
+    "fullName": ""
   },
   {
     "name": "General & Laparoscopic Surgery",
@@ -103,21 +72,10 @@
       "label": "",
       "tone": "green"
     },
-    "href": "#",
-    "order": 9,
-    "published": true
-  },
-  {
-    "name": "Plastic Surgery",
-    "shortName": "",
-    "description": "Reconstructive and cosmetic surgery to restore form and function after injury, illness or surgery.",
-    "badge": {
-      "label": "",
-      "tone": "green"
-    },
-    "href": "/specialities/plastic-surgery",
-    "order": 10,
-    "published": true
+    "href": "/specialities/general-surgery",
+    "order": 6,
+    "published": true,
+    "fullName": ""
   },
   {
     "name": "Pulmonary Medicine",
@@ -128,8 +86,9 @@
       "tone": "green"
     },
     "href": "/specialities/pulmonary-medicine",
-    "order": 11,
-    "published": true
+    "order": 7,
+    "published": true,
+    "fullName": ""
   },
   {
     "name": "Paediatrics & Neonatology",
@@ -140,8 +99,9 @@
       "tone": "green"
     },
     "href": "/specialities/paediatrics",
-    "order": 12,
-    "published": true
+    "order": 8,
+    "published": true,
+    "fullName": ""
   },
   {
     "name": "Obstetrics & Gynaecology",
@@ -152,8 +112,9 @@
       "tone": "green"
     },
     "href": "/specialities/obstetrics-gynaecology",
-    "order": 13,
-    "published": true
+    "order": 9,
+    "published": true,
+    "fullName": ""
   },
   {
     "name": "Orthopaedics",
@@ -164,8 +125,9 @@
       "tone": "green"
     },
     "href": "/specialities/orthopaedics",
-    "order": 14,
-    "published": true
+    "order": 10,
+    "published": true,
+    "fullName": ""
   },
   {
     "name": "Urology",
@@ -176,8 +138,9 @@
       "tone": "green"
     },
     "href": "/specialities/urology",
-    "order": 15,
-    "published": true
+    "order": 11,
+    "published": true,
+    "fullName": ""
   },
   {
     "name": "General Medicine",
@@ -188,8 +151,9 @@
       "tone": "green"
     },
     "href": "/specialities/general-medicine",
-    "order": 16,
-    "published": true
+    "order": 12,
+    "published": true,
+    "fullName": ""
   },
   {
     "name": "Diabetology",
@@ -200,8 +164,9 @@
       "tone": "green"
     },
     "href": "/specialities/diabetology",
-    "order": 17,
-    "published": true
+    "order": 13,
+    "published": true,
+    "fullName": ""
   },
   {
     "name": "Emergency Medicine",
@@ -212,9 +177,10 @@
       "tone": "emergency"
     },
     "href": "/specialities/emergency-medicine",
-    "order": 18,
+    "order": 14,
     "published": true,
-    "tone": "red"
+    "tone": "red",
+    "fullName": ""
   },
   {
     "name": "Anaesthesiology",
@@ -225,9 +191,10 @@
       "tone": "green"
     },
     "href": "/specialities/anaesthesiology",
-    "order": 19,
+    "order": 15,
     "published": true,
-    "tone": "purple"
+    "tone": "purple",
+    "fullName": ""
   },
   {
     "name": "ENT",
@@ -238,8 +205,9 @@
       "tone": "green"
     },
     "href": "/specialities/ent",
-    "order": 20,
-    "published": true
+    "order": 16,
+    "published": true,
+    "fullName": ""
   },
   {
     "name": "Dental & Maxillofacial Surgery",
@@ -250,8 +218,9 @@
       "tone": "green"
     },
     "href": "/specialities/dental",
-    "order": 21,
-    "published": true
+    "order": 17,
+    "published": true,
+    "fullName": ""
   },
   {
     "name": "Ophthalmology",
@@ -262,8 +231,9 @@
       "tone": "green"
     },
     "href": "/specialities/ophthalmology",
-    "order": 22,
-    "published": true
+    "order": 18,
+    "published": true,
+    "fullName": ""
   },
   {
     "name": "Dermatology",
@@ -274,8 +244,9 @@
       "tone": "green"
     },
     "href": "/specialities/dermatology",
-    "order": 23,
-    "published": true
+    "order": 19,
+    "published": true,
+    "fullName": ""
   },
   {
     "name": "Microbiology",
@@ -286,9 +257,10 @@
       "tone": "green"
     },
     "href": "/specialities/microbiology",
-    "order": 24,
-    "published": false,
-    "tone": "green"
+    "order": 20,
+    "published": true,
+    "tone": "green",
+    "fullName": ""
   },
   {
     "name": "Psychiatry",
@@ -298,9 +270,10 @@
       "label": "",
       "tone": "green"
     },
-    "href": "#",
-    "order": 25,
-    "published": true
+    "href": "/specialities/psychiatry",
+    "order": 21,
+    "published": true,
+    "fullName": ""
   },
   {
     "name": "Pain & Palliative Care",
@@ -311,8 +284,9 @@
       "tone": "lime"
     },
     "href": "/specialities/pain-and-palliative-care",
-    "order": 26,
-    "published": true
+    "order": 22,
+    "published": true,
+    "fullName": ""
   },
   {
     "name": "Ayurveda",
@@ -323,8 +297,9 @@
       "tone": "lime"
     },
     "href": "/specialities/ayurveda",
-    "order": 27,
-    "published": true
+    "order": 23,
+    "published": true,
+    "fullName": ""
   },
   {
     "name": "Radiology & Imaging",
@@ -335,9 +310,10 @@
       "tone": "green"
     },
     "href": "/specialities/radiology",
-    "order": 28,
-    "published": false,
-    "tone": "blue"
+    "order": 24,
+    "published": true,
+    "tone": "blue",
+    "fullName": ""
   },
   {
     "name": "Clinical Psychology",
@@ -348,8 +324,9 @@
       "tone": "green"
     },
     "href": "/specialities/clinical-psychology",
-    "order": 29,
-    "published": true
+    "order": 25,
+    "published": true,
+    "fullName": ""
   },
   {
     "name": "Dietetics",
@@ -360,9 +337,10 @@
       "tone": "green"
     },
     "href": "/specialities/dietetics",
-    "order": 30,
+    "order": 26,
     "published": true,
-    "tone": "purple"
+    "tone": "purple",
+    "fullName": ""
   },
   {
     "name": "Physiotherapy",
@@ -373,8 +351,22 @@
       "tone": "green"
     },
     "href": "/specialities/physiotherapy",
-    "order": 31,
+    "order": 27,
     "published": true,
-    "tone": "red"
+    "tone": "red",
+    "fullName": ""
+  },
+  {
+    "name": "Plastic Surgery",
+    "shortName": "",
+    "description": "Reconstructive and cosmetic surgery to restore form and function after injury, illness or surgery.",
+    "badge": {
+      "label": "",
+      "tone": "green"
+    },
+    "href": "/specialities/plastic-surgery",
+    "order": 28,
+    "published": false,
+    "fullName": ""
   }
 ]

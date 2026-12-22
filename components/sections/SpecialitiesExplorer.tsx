@@ -4,7 +4,7 @@ import clsx from 'clsx'
 import { useState, type CSSProperties } from 'react'
 
 import { Icon } from '@/components/icons/Icon'
-import { deptHref, fill, splitAround } from '@/lib/content/format'
+import { deptHref, deptLabel, fill, splitAround } from '@/lib/content/format'
 import type { Department, HomePage } from '@/lib/content/schemas'
 
 type Copy = HomePage['specialities']
@@ -32,7 +32,7 @@ export function SpecialitiesExplorer({ departments, copy, phone }: Props) {
 
   const q = query.trim().toLowerCase()
   const matches = departments.map((d, i) =>
-    `${pad(i + 1)} ${d.name} ${d.shortName}`.toLowerCase().includes(q),
+    `${pad(i + 1)} ${deptLabel(d)} ${d.shortName}`.toLowerCase().includes(q),
   )
   const shown = matches.filter(Boolean).length
   const help = splitAround(copy.helpText, 'phone')
@@ -112,15 +112,15 @@ export function SpecialitiesExplorer({ departments, copy, phone }: Props) {
                 href={deptHref(dept.href, dept.name)}
                 className="dept"
                 style={{ '--i': i } as CSSProperties}
-                onMouseEnter={() => pickDept(dept.name)}
-                onFocus={() => pickDept(dept.name)}
+                onMouseEnter={() => pickDept(deptLabel(dept))}
+                onFocus={() => pickDept(deptLabel(dept))}
                 onClick={() => {
-                  setDeptHint(dept.name)
+                  setDeptHint(deptLabel(dept))
                   setDone(stepCount)
                 }}
               >
                 <span className="dept__no">{pad(i + 1)}</span>
-                <span className="dept__name">{dept.name}</span>
+                <span className="dept__name">{deptLabel(dept)}</span>
                 <Icon name="arrow" />
               </a>
             </li>

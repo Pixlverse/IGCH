@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Centre for Advanced Heart Care, Kochi | Cardiology & Heart Surgery at IGCH",
-    "description": "Interventional cardiology and cardiothoracic surgery at Indira Gandhi Co-operative Hospital, Kadavanthra, Kochi. Angioplasty, pacemaker implantation, heart surgery and 24-hour cardiac emergency care."
+    "title": "Centre for Advanced Heart Care in Kochi | Cardiology, Angioplasty & Bypass Surgery at IGCH",
+    "description": "From your first ECG to bypass surgery – heart tests, angioplasty, pacemakers and heart surgery under one roof at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi, with 24-hour heart emergency care."
   },
   "hero": {
     "image": {
@@ -24,26 +24,26 @@
         "href": "/specialities/advanced-heart-care"
       }
     ],
-    "tag": "Cardiology · Cardiothoracic & Vascular Surgery",
+    "tag": "Centre for Advanced Heart Care",
     "title": {
-      "before": "Centre for ",
-      "accent": "Advanced Heart Care",
-      "after": ", Kochi"
+      "before": "Every heartbeat. ",
+      "accent": "One expert team.",
+      "after": ""
     },
-    "lead": "Interventional cardiology and cardiothoracic and vascular surgery in one cardiac team at Indira Gandhi Co-operative Hospital, Kadavanthra. Home to Karunya Hridayalaya.",
+    "lead": "From your first ECG to bypass surgery – tests, treatment and recovery under one roof at Kadavanthra, Kochi. Heart care that every family can afford.",
     "ctas": [
       {
-        "label": "Book a cardiology appointment",
-        "href": "booking",
-        "style": "primary"
-      },
-      {
-        "label": "Meet our cardiac specialists",
+        "label": "Meet Our Heart Team",
         "href": "#specialists",
         "style": "white"
       },
       {
-        "label": "Cardiac emergency: 0484 294 1600",
+        "label": "Book a Heart Check-up",
+        "href": "booking",
+        "style": "primary"
+      },
+      {
+        "label": "Heart Emergency? Call 0484 294 1600",
         "href": "emergency",
         "style": "red"
       }
@@ -51,52 +51,164 @@
     "variant": "feature",
     "highlights": [
       {
+        "value": "2nd",
+        "label": "highest number of bypass surgeries in Ernakulam city"
+      },
+      {
         "value": "200",
-        "label": "cardiothoracic surgeries in 15 months"
+        "label": "heart surgeries completed in 15 months"
       },
       {
         "value": "Leadless",
-        "label": "pacemaker implantation, with no chest pocket or wires"
+        "label": "pacemaker procedure, now done at IGCH"
       },
       {
         "value": "24/7",
-        "label": "cardiac emergency care, ICU and operation theatre"
-      },
-      {
-        "value": "One team",
-        "label": "cardiologists and heart surgeons planning your care together"
+        "label": "emergency care, with Kerala's first 5G Smart Ambulance"
       }
     ]
   },
   "sections": [
     {
-      "heading": "Both working together",
+      "id": "overview",
+      "heading": "",
       "paragraphs": [
-        "Looking for a cardiologist in Kochi? The Centre for Advanced Heart Care at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, brings together interventional cardiology and cardiothoracic surgery under one cardiac team.",
-        "From diagnosing heart conditions and performing catheter-based procedures to surgical treatment, the centre provides cardiac care based on each patient's condition and medical needs.",
-        "Patients can access cardiology consultations, cardiac investigations and specialist evaluation for conditions that may require angioplasty, pacemaker implantation or heart surgery."
+        "The Centre for Advanced Heart Care at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi, brings every part of heart care together in one place. Cardiology, cardiothoracic and vascular surgery and cardiac anaesthesia work as one team, so your tests, treatment and follow-up follow one clear plan.",
+        "The centre is home to Karunya Hridayalaya Cardiac Centre, the hospital's cardiac unit, where interventional cardiology and cardiothoracic surgery work side by side.",
+        "Our cardiologists offer both non-interventional care – diagnosis, medicines and long-term follow-up – and interventional procedures such as angiogram and angioplasty. When surgery is needed, the heart surgery team is in the same building."
       ],
-      "ctas": [
+      "note": "Heart surgery within everyone's reach. IGCH is a people's hospital. As a co-operative hospital, it has made bypass and open-heart surgery affordable for anyone who needs it, whatever their financial situation. Today IGCH performs the second-highest number of bypass surgeries in Ernakulam city."
+    },
+    {
+      "id": "why",
+      "heading": "Why choose our heart centre?",
+      "cards": [
         {
-          "label": "Meet Cardiac Specialists in Kochi",
-          "href": "/doctors?speciality=Cardiology",
-          "style": "primary"
+          "title": "Affordable heart surgery",
+          "paragraphs": [
+            "Bypass and open-heart surgery made affordable for every family."
+          ]
         },
         {
-          "label": "Book a cardiology appointment",
-          "href": "booking",
-          "style": "light"
+          "title": "2nd in Ernakulam city",
+          "paragraphs": [
+            "Second-highest number of bypass surgeries in the city."
+          ]
+        },
+        {
+          "title": "200 heart surgeries",
+          "paragraphs": [
+            "200 cardiothoracic surgeries completed in 15 months."
+          ]
+        },
+        {
+          "title": "One team",
+          "paragraphs": [
+            "Cardiology and heart surgery plan your care together."
+          ]
+        },
+        {
+          "title": "Leadless pacemaker",
+          "paragraphs": [
+            "A newer, catheter-based pacemaker procedure, now done at IGCH."
+          ]
+        },
+        {
+          "title": "24-hour emergency",
+          "paragraphs": [
+            "Round-the-clock emergency care, with Kerala's first 5G Smart Ambulance."
+          ]
         }
       ]
     },
     {
-      "id": "leadless-pacemaker",
-      "eyebrow": "A significant step in cardiac care",
-      "heading": "Leadless Pacemaker Implantation at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi",
+      "id": "journey",
+      "eyebrow": "",
+      "heading": "Your heart care journey",
+      "tone": "white",
+      "cards": [
+        {
+          "title": "1 · Check",
+          "paragraphs": [
+            "See a cardiologist about your symptoms or risk."
+          ]
+        },
+        {
+          "title": "2 · Diagnose",
+          "paragraphs": [
+            "Tests and imaging show what is happening in your heart."
+          ]
+        },
+        {
+          "title": "3 · Treat",
+          "paragraphs": [
+            "Medicines, a catheter procedure or surgery – planned by one team."
+          ]
+        },
+        {
+          "title": "4 · Recover",
+          "paragraphs": [
+            "Follow-up care to keep your heart healthy."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "preventive",
+      "heading": "Preventive cardiology – find heart problems early",
       "paragraphs": [
-        "The Centre for Advanced Heart Care has successfully performed a leadless pacemaker implantation at Indira Gandhi Co-operative Hospital, Kochi in 2026.",
-        "Unlike a conventional pacemaker, a leadless pacemaker is a small device placed directly inside the heart through a catheter-based procedure. It does not require a traditional chest incision or leads running through veins to the heart.",
-        "This procedure represents an important development in the cardiac services available at IGCH and adds to the range of treatment options offered by its cardiac team."
+        "Many heart problems can be found before they cause a heart attack. Depending on your symptoms and risk, your cardiologist may recommend:"
+      ],
+      "items": [
+        "Heart check-ups for people with diabetes, high blood pressure, high cholesterol or a family history of heart disease",
+        "Electrocardiogram (ECG)",
+        "Echocardiography (Echo)",
+        "Colour Doppler",
+        "Treadmill Test (TMT)",
+        "Holter monitoring",
+        "Coronary angiography (angiogram)",
+        "CT scan of the heart, when required"
+      ]
+    },
+    {
+      "id": "curative",
+      "heading": "Curative cardiology – treatment without open surgery",
+      "paragraphs": [
+        "Many blocked arteries and rhythm problems can be treated through a thin tube (catheter) or small incisions, without opening the chest."
+      ],
+      "items": [
+        "Coronary angioplasty and stenting",
+        "Primary angioplasty for eligible heart attack patients",
+        "Key-hole (minimally invasive) heart procedures",
+        "Peripheral angioplasty and endovascular procedures",
+        "Pacemaker implantation, including the leadless pacemaker",
+        "ICD implantation and cardiac resynchronisation therapy (CRT)",
+        "ASD and VSD device closure",
+        "Heart failure care and long-term follow-up"
+      ]
+    },
+    {
+      "id": "surgery",
+      "heading": "Heart, chest and blood vessel surgery",
+      "paragraphs": [
+        "When surgery is the right option, our cardiothoracic and vascular surgeons plan it together with your cardiologist."
+      ],
+      "items": [
+        "Coronary artery bypass surgery (CABG)",
+        "Open-heart and heart valve surgery",
+        "Surgery for selected congenital heart conditions",
+        "Thoracic (chest) surgery",
+        "Vascular surgery",
+        "Surgery for selected aortic conditions"
+      ]
+    },
+    {
+      "id": "leadless-pacemaker",
+      "eyebrow": "Spotlight",
+      "heading": "Leadless pacemaker at IGCH",
+      "tone": "dark",
+      "paragraphs": [
+        "A leadless pacemaker is a small device placed directly inside the heart through a catheter. It needs no chest incision and no leads running through the veins. IGCH performed this procedure in 2026, adding a newer option for patients who need a pacemaker."
       ],
       "ctas": [
         {
@@ -104,227 +216,83 @@
           "href": "/news/leadless-pacemaker-kochi",
           "style": "primary"
         }
-      ],
-      "tone": "dark"
-    },
-    {
-      "id": "services",
-      "heading": "Cardiac care under one team",
-      "paragraphs": [
-        "The Centre for Advanced Heart Care brings together two important areas of cardiac treatment: interventional cardiology and cardiothoracic surgery."
-      ],
-      "cards": [
-        {
-          "title": "Interventional Cardiology",
-          "paragraphs": [
-            "Interventional cardiology deals with the diagnosis and treatment of heart and blood vessel conditions using catheter-based procedures. These procedures can help improve blood flow, manage certain heart rhythm problems and treat selected cardiovascular conditions.",
-            "Depending on the patient's diagnosis, available procedures include:"
-          ],
-          "items": [
-            "Coronary angiography",
-            "Coronary angioplasty and stenting",
-            "Primary angioplasty for eligible heart attack patients",
-            "Pacemaker implantation",
-            "Peripheral angioplasty",
-            "Cardiac device procedures",
-            "Diagnostic cardiac investigations"
-          ],
-          "after": [
-            "Patients looking for an angioplasty hospital in Kochi can contact the cardiac team for an assessment and information about available procedures."
-          ]
-        },
-        {
-          "title": "Cardiothoracic & Vascular Surgery",
-          "paragraphs": [
-            "Some heart and blood vessel conditions require surgical treatment. The cardiothoracic and vascular surgery team evaluates patients who may benefit from surgery and works with cardiologists to plan appropriate treatment.",
-            "The department's surgical services include:"
-          ],
-          "items": [
-            "Coronary artery bypass surgery",
-            "Heart valve surgery",
-            "Surgery for selected congenital heart conditions",
-            "Thoracic surgery",
-            "Vascular surgery",
-            "Surgical treatment of selected aortic conditions"
-          ],
-          "after": [
-            "The appropriate treatment depends on the patient's diagnosis, overall health and clinical assessment.",
-            "For patients looking for a heart surgery hospital in Kochi, the cardiac team can provide information about surgical consultations and treatment options."
-          ]
-        }
-      ]
-    },
-    {
-      "id": "journey",
-      "eyebrow": "Your heart care journey",
-      "heading": "From first consultation to recovery, with one team.",
-      "paragraphs": [],
-      "cards": [
-        {
-          "title": "1. Consultation",
-          "paragraphs": [
-            "A cardiologist reviews your symptoms, history, current medicines and earlier reports."
-          ]
-        },
-        {
-          "title": "2. Investigations",
-          "paragraphs": [
-            "ECG, echocardiography, stress testing and other tests, as needed, to find the cause."
-          ]
-        },
-        {
-          "title": "3. Treatment",
-          "paragraphs": [
-            "Medicines, catheter-based procedures such as angioplasty or pacemaker implantation, or heart surgery, planned by cardiologists and surgeons together."
-          ]
-        },
-        {
-          "title": "4. Recovery & follow-up",
-          "paragraphs": [
-            "ICU and ward care after a procedure, then follow-up visits, cardiac rehabilitation advice and lifestyle guidance."
-          ]
-        }
-      ],
-      "tone": "white"
-    },
-    {
-      "id": "investigations",
-      "heading": "Cardiac Investigations and Diagnostic Services",
-      "paragraphs": [
-        "Accurate diagnosis helps doctors understand the nature of a heart condition and decide on the next steps.",
-        "The cardiac team uses investigations such as:"
-      ],
-      "items": [
-        "Electrocardiogram (ECG)",
-        "Echocardiography",
-        "Colour Doppler",
-        "Treadmill Test (TMT)",
-        "Holter monitoring",
-        "Coronary angiography",
-        "Other cardiac investigations as clinically required"
-      ],
-      "after": [
-        "For information about investigation availability and appointments, contact the appointment desk on 0484 294 1600."
-      ]
-    },
-    {
-      "id": "specialists",
-      "heading": "Meet Our Cardiac Specialists",
-      "paragraphs": [
-        "Choosing the right cardiologist is an important step in managing a heart condition.",
-        "At the Centre for Advanced Heart Care, patients can consult specialists in interventional cardiology and cardiothoracic and vascular surgery. The cardiac team evaluates each patient's condition, explains available treatment options and helps plan the next steps."
-      ],
-      "doctors": [
-        "Cardiology"
-      ],
-      "ctas": [
-        {
-          "label": "Find a cardiologist in Kochi",
-          "href": "/doctors?speciality=Cardiology",
-          "style": "primary"
-        }
       ]
     },
     {
       "id": "symptoms",
-      "heading": "When should you consult a cardiologist?",
-      "paragraphs": [
-        "Certain symptoms may indicate an underlying heart condition and should not be ignored. Medical assessment is important if you experience:"
-      ],
+      "heading": "When should you see a cardiologist?",
       "items": [
         "Chest pain or discomfort",
         "Breathlessness during routine activities",
         "Palpitations or an irregular heartbeat",
-        "Dizziness or fainting episodes",
-        "Unusual fatigue",
+        "Dizziness or fainting",
+        "Unusual tiredness",
         "Swelling in the legs or ankles"
       ],
-      "after": [
-        "These symptoms can have different causes. A cardiologist can assess them and recommend further investigations if required."
-      ],
-      "note": "Important: Sudden chest pain, severe breathlessness, fainting or symptoms suggestive of a heart attack require immediate emergency medical attention. Do not wait for a routine cardiology appointment."
-    },
-    {
-      "id": "emergency",
-      "heading": "Cardiac Emergency Care",
-      "paragraphs": [
-        "Heart emergencies require prompt medical attention. Indira Gandhi Co-operative Hospital provides round-the-clock emergency services in Kochi.",
-        "If you or someone nearby experiences symptoms of a heart attack, seek emergency medical assistance immediately."
-      ],
-      "facts": [
-        {
-          "label": "24-hour Emergency",
-          "value": "0484 294 1600",
-          "href": "emergency"
-        }
-      ],
-      "ctas": [
-        {
-          "label": "Call 0484 294 1600",
-          "href": "emergency",
-          "style": "primary"
-        }
-      ],
-      "tone": "dark"
-    },
-    {
-      "id": "plan",
-      "heading": "Plan your cardiac consultation",
-      "paragraphs": [
-        "If you are looking for a cardiologist or cardiac treatment in Kochi, contact the Centre for Advanced Heart Care at Indira Gandhi Co-operative Hospital, Kadavanthra, Kochi",
-        "Our team can help you with specialist consultation enquiries, appointment details and information about available cardiac services."
-      ],
-      "facts": [
-        {
-          "label": "Location",
-          "value": "Indira Gandhi Co-operative Hospital, Gandhinagar Road, Kadavanthra, Kochi – 682020."
-        },
-        {
-          "label": "Appointment Enquiries",
-          "value": "0484 294 1600",
-          "href": "tel:04842941600"
-        },
-        {
-          "label": "Emergency",
-          "value": "0484 294 1600",
-          "href": "emergency"
-        }
-      ],
-      "after": [
-        "Centre for Advanced Heart Care",
-        "Indira Gandhi Co-operative Hospital, Kochi."
-      ],
-      "ctas": [
-        {
-          "label": "Book a cardiology appointment",
-          "href": "booking",
-          "style": "primary"
-        }
-      ]
+      "note": "Heart emergency? Sudden chest pain, severe breathlessness or fainting need emergency care right away. Do not wait for an appointment. Call 0484 294 1600 · Ambulance 24/7: +91 94977 11000"
     },
     {
       "id": "faq",
-      "heading": "Frequently Asked Questions",
+      "heading": "Quick Check – FAQs",
       "faqs": [
         {
-          "question": "When should I consult a cardiologist?",
+          "question": "When should I see a cardiologist?",
           "answer": [
-            "Consult a cardiologist if you experience recurring chest discomfort, breathlessness, palpitations, dizziness or unexplained fatigue. Sudden or severe symptoms require immediate emergency assessment."
+            "If you have recurring chest discomfort, breathlessness, palpitations, dizziness or unexplained tiredness. Sudden or severe symptoms need emergency care."
           ],
           "open": true
         },
         {
+          "question": "Is bypass surgery affordable at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi?",
+          "answer": [
+            "Yes. As a co-operative, people's hospital, Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi keeps bypass and open-heart surgery within reach of every family. Talk to our team about costs, insurance and CGHS / ECHS / MEDISEP cover before treatment."
+          ]
+        },
+        {
           "question": "What is the difference between angioplasty and bypass surgery?",
           "answer": [
-            "Angioplasty is a catheter-based procedure used to open narrowed or blocked coronary arteries, usually with a balloon and stent. Bypass surgery creates an alternative route for blood to flow around blocked coronary arteries. The appropriate treatment depends on the patient's condition and medical assessment."
+            "Angioplasty opens a narrowed artery from inside, using a catheter and usually a stent. Bypass surgery creates a new route for blood around the blocked artery. Your heart team will advise which suits you."
           ]
         },
         {
           "question": "What is a leadless pacemaker?",
           "answer": [
-            "A leadless pacemaker is a small cardiac device implanted directly inside the heart through a catheter. Unlike a conventional pacemaker, it does not require leads running from a device placed under the skin of the chest to the heart."
+            "A small pacemaker placed directly inside the heart through a catheter, without a chest incision or leads."
           ]
         }
+      ]
+    },
+    {
+      "id": "plan",
+      "heading": "Looking for heart care in Kochi?",
+      "paragraphs": [
+        "Centre for Advanced Heart Care, Indira Gandhi Co-operative Hospital, Gandhinagar Road, Kadavanthra, Kochi – 682020"
+      ],
+      "facts": [
+        {
+          "label": "Appointments & Emergency",
+          "value": "0484 294 1600",
+          "href": "tel:04842941600"
+        }
+      ],
+      "ctas": [
+        {
+          "label": "Book a Heart Check-up",
+          "href": "booking",
+          "style": "primary"
+        },
+        {
+          "label": "Meet Our Heart Team",
+          "href": "#specialists",
+          "style": "light"
+        }
+      ]
+    },
+    {
+      "id": "specialists",
+      "heading": "Meet the heart team",
+      "doctors": [
+        "Cardiology"
       ]
     }
   ],

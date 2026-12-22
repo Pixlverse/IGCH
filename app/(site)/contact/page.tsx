@@ -1,3 +1,4 @@
+import { InfoSections } from '@/components/page/InfoSections'
 import { ContactForm } from '@/components/contact/ContactForm'
 import { Icon } from '@/components/icons/Icon'
 import { PageHero } from '@/components/page/PageHero'
@@ -99,6 +100,8 @@ export default async function ContactPage() {
           </div>
         </div>
       </section>
+
+      <InfoSections sections={page.sections} site={site} />
 
       <section className="section section--tight" id="message">
         <div className="contact-form">

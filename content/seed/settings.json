@@ -18,7 +18,7 @@
     "country": "IN"
   },
   "unitLine": "A unit of the Cochin Co-operative Hospitals Society Ltd. No. E.288",
-  "careersEmail": "",
+  "careersEmail": "hrigchcochin@gmail.com",
   "announcement": {
     "badge": "NEW",
     "label": "Kerala's first 5G Smart Ambulance is now on call",
@@ -48,7 +48,11 @@
     "href": "/book-appointment"
   },
   "menuLabel": "Open menu",
-  "accreditations": ["NABH", "CGHS Empanelled", "ECHS Empanelled"],
+  "accreditations": [
+    "NABH",
+    "CGHS Empanelled",
+    "ECHS Empanelled"
+  ],
   "social": [
     {
       "label": "Facebook",
@@ -70,7 +74,7 @@
     "defaultDescription": "Cardiology, cancer care for adults and children, dialysis and 24/7 emergency in Kadavanthra, Kochi - a co-operative hospital serving Kochi for 50+ years.",
     "ogImage": {
       "src": "/images/igch-building.jpg",
-      "alt": "Indira Gandhi Co-operative Hospital building in Kadavanthra, with the 24x7 Emergency entrance",
+      "alt": "Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi building in Kadavanthra, with the 24x7 Emergency entrance",
       "width": 1024,
       "height": 1536
     },

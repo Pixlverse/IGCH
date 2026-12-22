@@ -67,9 +67,10 @@ for (const [site, url] of Object.entries(SITES)) {
         // the rebuild shows one list of departments (no groups) in the hospital's order
         const items = page.locator('.spec-all .dept-list li')
         const total = await items.count()
-        await expect(items.first()).toContainText('Medical Oncology')
+        await expect(items.first()).toContainText('Oncology')
+        await expect(items.nth(1)).toContainText('Cardiology – Centre for Advanced Heart Care')
         await filter.fill('onco')
-        await expect(page.locator('.spec-all .dept-list li:visible')).toHaveCount(3)
+        await expect(page.locator('.spec-all .dept-list li:visible')).toHaveCount(1)
         await filter.fill('zzz')
         await expect(page.locator('.spec-all .dept-list li:visible')).toHaveCount(0)
         await expect(page.locator('.spec-all .spec-group__empty')).toBeVisible()

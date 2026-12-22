@@ -36,3 +36,43 @@
 .coop__ctas { display: flex; gap: 10px; flex-wrap: wrap; }
 .coop__art { background: #f3e6d6; min-height: 420px; }
 .coop__art { overflow: hidden; }
+
+/* "people's hospital" lead-in above the dialysis panel */
+.coop-intro {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 32px;
+  align-items: center;
+  margin-bottom: 28px;
+}
+.coop-intro__text p {
+  margin-top: 14px;
+  font-size: 18px;
+  line-height: 1.6;
+  color: var(--ink-2);
+  max-width: 56ch;
+}
+.coop-intro__card {
+  background: var(--red-soft);
+  border-left: 4px solid var(--red);
+  border-radius: var(--radius);
+  padding: 28px 30px;
+}
+.coop-intro__card h3 {
+  font-size: 22px;
+  margin-bottom: 8px;
+}
+.coop-intro__card p {
+  line-height: 1.6;
+}
+.coop-intro__link {
+  display: inline-block;
+  margin-top: 14px;
+  font-weight: 600;
+  color: var(--green);
+}
+@media (max-width: 960px) {
+  .coop-intro {
+    grid-template-columns: 1fr;
+  }
+}

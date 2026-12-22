@@ -39,7 +39,7 @@ export function BookingForm({
   doctors,
 }: {
   copy: Pick<BookingPage, 'steps' | 'labels' | 'success'>
-  specialities: string[]
+  specialities: { value: string; label: string }[]
   doctors: DoctorOption[]
 }) {
   const t = (key: string, fallback = key) => copy.labels[key] ?? fallback
@@ -277,9 +277,9 @@ export function BookingForm({
                 })}
               >
                 <option value="">{t('anySpeciality')}</option>
-                {specialities.map((name) => (
-                  <option key={name} value={name}>
-                    {name}
+                {specialities.map(({ value, label }) => (
+                  <option key={value} value={value}>
+                    {label}
                   </option>
                 ))}
               </select>

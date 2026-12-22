@@ -1,6 +1,6 @@
 {
   "seo": {
-    "title": "Departments and specialities at Indira Gandhi Co-operative Hospital, Kochi",
+    "title": "Departments and specialities at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi",
     "description": "Find the right specialist in three steps. {{departments}} departments under one roof at our multi-speciality hospital at Kadavanthra, from heart and cancer care to children's health and emergency medicine."
   },
   "hero": {
@@ -17,7 +17,7 @@
     "title": {
       "before": "Departments and",
       "accent": "specialities",
-      "after": " at Indira Gandhi Co-operative Hospital, Kochi"
+      "after": " at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi"
     },
     "lead": "30+ departments under one roof at our multi-speciality hospital at Kadavanthra. From heart and cancer care to children's health and emergency medicine.",
     "search": {
@@ -129,7 +129,7 @@
         "body": "Our cancer surgery team plans your treatment based on the type, location and stage of your cancer. We work closely with your medical oncology team at every step, so your surgery and further treatment follow one clear plan.",
         "link": {
           "label": "Meet the onco surgery team",
-          "href": "/doctors?speciality=Surgical%20Oncology"
+          "href": "/specialities/oncology#team"
         }
       }
     ]

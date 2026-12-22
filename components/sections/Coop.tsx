@@ -1,4 +1,5 @@
 import { Button } from '@/components/ui/Button'
+import { SmartLink } from '@/components/ui/SmartLink'
 import { ContentImage } from '@/components/ui/ContentImage'
 import { Tag } from '@/components/ui/Tag'
 import type { HomePage } from '@/lib/content/schemas'
@@ -6,6 +7,25 @@ import type { HomePage } from '@/lib/content/schemas'
 export function Coop({ coop }: { coop: HomePage['coop'] }) {
   return (
     <section className="section">
+      {coop.intro.heading && (
+        <div className="coop-intro" data-reveal="">
+          <div className="coop-intro__text">
+            <h2 className="h2">{coop.intro.heading}</h2>
+            <p>{coop.intro.body}</p>
+          </div>
+          {coop.intro.card.title && (
+            <div className="coop-intro__card">
+              <h3>{coop.intro.card.title}</h3>
+              <p>{coop.intro.card.body}</p>
+              {coop.intro.card.cta.label && (
+                <SmartLink href={coop.intro.card.cta.href} className="coop-intro__link">
+                  {coop.intro.card.cta.label} →
+                </SmartLink>
+              )}
+            </div>
+          )}
+        </div>
+      )}
       <div className="coop" data-reveal="">
         <div className="coop__body">
           <Tag {...coop.tag} />

@@ -117,7 +117,7 @@
         "title": "Intensive Care Unit (ICU)",
         "subtitle": "Close monitoring and specialised care for critically ill patients.",
         "body": "The ICU provides continuous monitoring and medical support for patients who require intensive care. The critical care team manages patients who need close observation and specialised treatment.",
-        "note": "[ICU types, bed capacity and available facilities to be confirmed by the hospital.]",
+        "note": "[To be provided: ICU types, bed capacity and facilities]",
         "link": {
           "label": "Know more →",
           "href": "#"
@@ -128,7 +128,7 @@
         "title": "Operation Theatres",
         "subtitle": "Surgical facilities across multiple specialities.",
         "body": "IGCH's operation theatres support surgical procedures across its medical and surgical departments, including general and laparoscopic surgery, orthopaedics, cardiothoracic and vascular surgery, urology, ENT and surgical oncology.",
-        "note": "[Number of operation theatres, equipment and additional surgical specialities to be confirmed.]",
+        "note": "[To be provided: number of operation theatres, equipment and surgical specialities]",
         "link": {
           "label": "Know more →",
           "href": "#"
@@ -139,7 +139,7 @@
         "title": "Blood Storage",
         "subtitle": "Blood and blood components for patient care.",
         "body": "The hospital's blood storage facility supports transfusion requirements for emergencies, surgeries and planned treatment.",
-        "note": "[Available blood components, operating hours, licensing details and contact information to be provided.]",
+        "note": "[To be provided: available blood components, hours, licensing details and contact number]",
         "link": {
           "label": "Contact Blood Storage →",
           "href": "#"
@@ -196,13 +196,13 @@
     ],
     "partnersLabel": "Empanelled insurers & TPAs",
     "partners": [
-      "MEDISEP"
+      "Ericson Insurance TPA"
     ],
     "partnersLink": {
       "label": "See the full list",
       "href": "/facilities/insurance#partners"
     },
-    "badge": "CGHS & ECHS Empanelled",
+    "badge": "Government schemes: CGHS · ECHS · MEDISEP",
     "desk": {
       "label": "Insurance desk",
       "body": "Cashless approvals, CGHS referrals and cost estimates. Call before a planned admission.",
@@ -212,13 +212,13 @@
     "note": "Cashless treatment is subject to policy coverage, terms and approval from the insurer or TPA."
   },
   "canteen": {
-    "tag": "Canteen & Patient Facilities",
-    "heading": "Food and essential services within the hospital campus.",
-    "body": "The hospital canteen serves meals and refreshments for patients' families, bystanders, visitors and hospital staff.",
+    "tag": "Canteen",
+    "heading": "Meals, snacks and refreshments on the Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi campus.",
+    "body": "The hospital canteen serves meals, snacks and refreshments for patients' families, bystanders, visitors and hospital staff, maintaining high standards of cleanliness, food handling and preparation.",
     "timings": {
       "eyebrow": "Timings",
-      "title": "[Opening hours]",
-      "note": "[Location on campus]"
+      "title": "[General hours — Breakfast / Lunch / Evening facility]",
+      "note": "Location: [To be provided]"
     },
     "link": {
       "label": "Canteen timings & information →",
@@ -235,7 +235,7 @@
   "intro": [
     {
       "paragraphs": [
-        "Established in 1971, Indira Gandhi Co-operative Hospital (IGCH) was founded on the belief that quality healthcare should be accessible to everyone, irrespective of wealth.",
+        "Established in 1971, Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi was founded on the belief that quality healthcare should be accessible to everyone, irrespective of wealth.",
         "Located at Kadavanthra, Kochi, IGCH has grown into a multispeciality hospital serving patients from Kochi, Ernakulam and neighbouring districts of Kerala."
       ]
     }
@@ -262,13 +262,13 @@
         {
           "title": "Tests, hours and appointments",
           "paragraphs": [
-            "[Detailed list of imaging services, laboratory tests, operating hours and appointment requirements to be provided by the hospital.]"
+            "[To be provided: list of imaging services and lab tests, hours and appointment details]"
           ]
         }
       ],
       "ctas": [
         {
-          "label": "Radiology and Imaging at IGCH",
+          "label": "Radiology and Imaging at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi",
           "href": "#",
           "style": "primary"
         }
@@ -279,7 +279,7 @@
       "heading": "Rehabilitation & Supportive Care",
       "paragraphs": [
         "Care that continues beyond medical treatment.",
-        "Recovery and long-term health management may require support beyond consultations and medication. IGCH offers services to address patients' physical, nutritional and psychological needs."
+        "Recovery and long-term health management may require support beyond consultations and medication. IGCH offers support services to address patients' physical, nutritional and psychological needs."
       ],
       "cards": [
         {
@@ -342,7 +342,8 @@
       "heading": "Pharmacy",
       "paragraphs": [
         "The hospital pharmacy serves patients who need prescribed medicines as part of their treatment and ongoing care.",
-        "Patients and their families can approach the pharmacy for information about prescription availability and medicine-related enquiries."
+        "Patients and their families can approach the pharmacy for information about prescription availability and medicine-related enquiries.",
+        "Timings: [To be provided] · Phone: [To be provided]"
       ],
       "cards": []
     }
@@ -361,10 +362,23 @@
           ]
         },
         {
-          "title": "Parking & Valet Parking",
+          "title": "Parking",
           "paragraphs": [
-            "Parking for patients and visitors on campus.",
-            "KOKO Valet Parking is available from 8:00 AM to 6:00 PM for ₹100. Request your car through the KOKO app."
+            "Valet parking is available for patients and visitors through KOKO Valet Parking.",
+            "Charges: ₹100",
+            "Timings: 8:00 AM – 6:00 PM",
+            "How it works: Track your vehicle's movement and parking location, request your car return and set your delivery location through the KOKO app. You can also pay online in advance through the app.",
+            "Return time: Normally 10 to 20 minutes after requesting your vehicle (may take longer during heavy traffic, bad weather or VIP visits).",
+            "Important guidelines:"
+          ],
+          "items": [
+            "Remove valuables before handing over your vehicle, or inform KOKO staff.",
+            "Inform staff of any existing scratches, dents, clutch or brake issues before handover.",
+            "Make sure the photo of the staff member, the valuables inside and any existing damage are properly recorded in the KOKO app, and accept the app's terms and conditions to enable insurance protection.",
+            "Do not pay any amount to staff if the payment is not shown in the KOKO app."
+          ],
+          "after": [
+            "Support contacts: Regional Manager: 85900 37195 · Marketing Manager: 88480 03251 (contact them immediately if your vehicle is delayed by more than 30 minutes or if you have any service concern)."
           ]
         },
         {

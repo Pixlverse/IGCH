@@ -89,3 +89,13 @@ export function looseMatch(text: string, query: string) {
   if (!needle) return true
   return searchKey(text).includes(needle)
 }
+
+/** A department's label in lists and filters: its full name when set, otherwise its name. */
+export function deptLabel(department: { name: string; fullName?: string }) {
+  return department.fullName || department.name
+}
+
+/** Filter options for a department list: the value is the name doctors use, the label is the list label. */
+export function deptOptions(departments: { name: string; fullName?: string }[]) {
+  return departments.map((d) => ({ value: d.name, label: deptLabel(d) }))
+}

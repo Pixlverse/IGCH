@@ -1,3 +1,4 @@
+import { deptOptions } from '@/lib/content/format'
 import { BookingForm } from '@/components/booking/BookingForm'
 import { PageHero } from '@/components/page/PageHero'
 import { getBookingPage, getDoctors, getSiteSettings, getSpecialities } from '@/lib/content'
@@ -23,7 +24,7 @@ export default async function BookAppointmentPage() {
     .filter((d) => !d.name.startsWith('['))
     .map((d) => ({ name: d.name, department: d.department }))
   // the hospital's department list, in its priority order
-  const departments = specialities.departments.map((d) => d.name)
+  const departments = deptOptions(specialities.departments)
 
   return (
     <main>

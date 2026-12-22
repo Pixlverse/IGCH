@@ -1,7 +1,7 @@
 import { Icon } from '@/components/icons/Icon'
 import { Tag } from '@/components/ui/Tag'
 import { SmartLink } from '@/components/ui/SmartLink'
-import { deptHref, slugify } from '@/lib/content/format'
+import { deptHref, deptLabel, slugify } from '@/lib/content/format'
 import { TONES, type Department } from '@/lib/content/schemas'
 
 /** Department tile: coloured top edge, name with its number, description, doctors link. */
@@ -22,7 +22,7 @@ export function DeptCard({
       id={`dept-${slugify(department.name)}`}
     >
       <span className="dept-card__top">
-        <h3>{department.shortName || department.name}</h3>
+        <h3>{department.shortName || deptLabel(department)}</h3>
         <span className="dept-card__no" aria-hidden="true">
           {String(index + 1).padStart(2, '0')}
         </span>
