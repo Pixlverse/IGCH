@@ -45,8 +45,8 @@ export const AppointmentSchema = z.object({
   gender: z.union([z.literal(''), z.enum(GENDERS)]),
   reason: text(600),
   consent: z.literal(true, { message: 'Please agree so we can contact you' }),
-  /** honeypot: real visitors never see or fill it */
-  website: z.string().max(0).optional(),
+  /** honeypot: real visitors never see or fill it; a filled one is answered as success and dropped */
+  website: z.string().max(500).optional(),
 })
 export type AppointmentInput = z.input<typeof AppointmentSchema>
 
@@ -66,7 +66,7 @@ export const MessageSchema = z.object({
   topic: z.enum(TOPICS, { message: 'Choose a topic' }),
   message: required('Write your message', 2000).min(10, 'Please add a little more detail'),
   consent: z.literal(true, { message: 'Please agree so we can contact you' }),
-  website: z.string().max(0).optional(),
+  website: z.string().max(500).optional(),
 })
 export type MessageInput = z.input<typeof MessageSchema>
 

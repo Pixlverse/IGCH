@@ -71,18 +71,49 @@ async function toLocalUploads(buffer: Buffer, filename: string) {
   return `/uploads/${name}`
 }
 
+/** Formats sharp may read, by what the file really is (not what the browser says). */
+const IMAGE_FORMATS = new Set(['jpeg', 'png', 'webp', 'heif'])
+/** Larger photos are scaled down: the site never shows them bigger. */
+const MAX_IMAGE_SIDE = 2400
+
+/**
+ * Re-encodes an uploaded photo: confirms it really is an image, turns it the
+ * right way up, scales very large photos down and drops all metadata (camera
+ * details, GPS location) before anything is stored.
+ */
+async function cleanImage(input: Buffer): Promise<{ buffer: Buffer; ext: string }> {
+  let format: string | undefined
+  try {
+    ;({ format } = await sharp(input, { limitInputPixels: 50_000_000 }).metadata())
+  } catch {
+    throw new UploadError('This file is not a readable image.')
+  }
+  if (!format || !IMAGE_FORMATS.has(format))
+    throw new UploadError('Image must be a JPEG, PNG, WebP or AVIF photo.')
+  const image = sharp(input, { limitInputPixels: 50_000_000 })
+    .rotate()
+    .resize(MAX_IMAGE_SIDE, MAX_IMAGE_SIDE, { fit: 'inside', withoutEnlargement: true })
+  // keep transparency for logos (PNG); photos become JPEG
+  return format === 'png'
+    ? { buffer: await image.png().toBuffer(), ext: 'png' }
+    : { buffer: await image.jpeg({ quality: 86, mozjpeg: true }).toBuffer(), ext: 'jpg' }
+}
+
+const withExt = (name: string, ext: string) => `${name.replace(/\.[^.]*$/, '')}.${ext}`
+
 /** Uploads a photo and returns it with its intrinsic size (for next/image). */
 export async function uploadImage(file: File, alt: string): Promise<Image> {
   assertUploadsAvailable()
   checkFile(file, IMAGE_TYPES, 'Image')
-  const buffer = Buffer.from(await file.arrayBuffer())
+  const { buffer, ext } = await cleanImage(Buffer.from(await file.arrayBuffer()))
+  const name = withExt(file.name, ext)
   if (cloudinaryEnabled()) {
-    const result = await toCloudinary(buffer, 'image', file.name)
+    const result = await toCloudinary(buffer, 'image', name)
     return { src: result.secure_url, width: result.width, height: result.height, alt }
   }
   const { width, height } = await sharp(buffer).metadata()
   if (!width || !height) throw new UploadError('Could not read the image size.')
-  return { src: await toLocalUploads(buffer, file.name), width, height, alt }
+  return { src: await toLocalUploads(buffer, name), width, height, alt }
 }
 
 /** Uploads a PDF (notice / tender document). */
@@ -90,6 +121,9 @@ export async function uploadDocument(file: File): Promise<{ url: string; name: s
   assertUploadsAvailable()
   checkFile(file, ['application/pdf'], 'Document')
   const buffer = Buffer.from(await file.arrayBuffer())
+  // a real PDF starts with "%PDF-"; anything else (HTML, scripts) is refused
+  if (buffer.subarray(0, 5).toString('latin1') !== '%PDF-')
+    throw new UploadError('Document must be a PDF file.')
   const url = cloudinaryEnabled()
     ? (await toCloudinary(buffer, 'raw', file.name)).secure_url
     : await toLocalUploads(buffer, file.name)

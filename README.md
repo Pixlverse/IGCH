@@ -54,22 +54,40 @@ First-time Playwright setup: `pnpm exec playwright install chromium`.
 
 ## Admin panel (`/admin`)
 
-Sign in with email and password. Every user can edit everything (single role) and add or remove other users.
+Sign in with email and password. There are two roles:
 
-| Section                | Edits                                                                                     | Shows on                                                       |
-| ---------------------- | ----------------------------------------------------------------------------------------- | -------------------------------------------------------------- |
-| **Doctors**            | name, speciality, qualifications, photo, group pages, featured, OPD days                  | home, About, Specialities (finder), group pages                |
-| **Departments**        | group, name, short name, description, badge, icon colour                                  | Specialities hub + group pages, home department explorer       |
-| **News**               | headline, date, summary, full story (gets `/news/<slug>`), tag, image, featured           | News & Updates, home news block                                |
-| **Notices & tenders**  | announcement / tender, date or closing date, status, PDF                                  | notice boards on home and News & Updates                       |
-| **Wellness articles**  | title, topic, summary, article text (gets `/wellness-library/<slug>`), review line, image | Wellness Library, home article cards, group page reading lists |
-| **FAQs**               | question, answer, open by default                                                         | home FAQ + FAQ structured data                                 |
-| **Site settings**      | announcement bar, emergency number, booking link, address, accreditations, social links   | header and footer of every page                                |
-| **Users / My account** | add/remove users, change your password                                                    |                                                                |
+- **Administrator**: everything below, plus **Users**, **Site settings** and the **Activity** log.
+- **Editor**: all website content and the appointment requests and messages, but not users or settings.
+
+There is always at least one administrator: the last one cannot be removed or made an editor.
+
+| Section               | Edits                                                                                     | Shows on                                                       |
+| --------------------- | ----------------------------------------------------------------------------------------- | -------------------------------------------------------------- |
+| **Doctors**           | name, speciality, qualifications, photo, group pages, featured, OPD days                  | home, About, Specialities (finder), group pages                |
+| **Departments**       | group, name, short name, description, badge, icon colour                                  | Specialities hub + group pages, home department explorer       |
+| **News**              | headline, date, summary, full story (gets `/news/<slug>`), tag, image, featured           | News & Updates, home news block                                |
+| **Notices & tenders** | announcement / tender, date or closing date, status, PDF                                  | notice boards on home and News & Updates                       |
+| **Wellness articles** | title, topic, summary, article text (gets `/wellness-library/<slug>`), review line, image | Wellness Library, home article cards, group page reading lists |
+| **FAQs**              | question, answer, open by default                                                         | home FAQ + FAQ structured data                                 |
+| **Site settings**     | announcement bar, emergency number, booking link, address, accreditations, social links   | header and footer of every page                                |
+| **Users** (admins)    | add/remove users, administrator or editor role                                            |                                                                |
+| **Activity** (admins) | sign-ins, failed sign-ins and every change, kept for one year                             |                                                                |
+| **My account**        | change your password, sign out on every device                                            |                                                                |
 
 Every list item has a display order and a **Visible on the website** switch (drafts). Saving updates the live site immediately (`updateTag`), with no redeploy.
 
-**Security:** passwords are hashed with scrypt; the session is a signed, HTTP-only cookie (7 days). `proxy.ts` redirects signed-out visitors, and every admin page and server action re-checks the user (`lib/auth/dal.ts`). Five wrong passwords lock the account for 15 minutes. Admin pages are `noindex`.
+**Security**
+
+- Passwords are hashed with scrypt. The session is a signed, HTTP-only, `SameSite=Strict` cookie, sent only to `/admin`, valid for 12 hours.
+- `proxy.ts` redirects signed-out visitors. Every admin page and server action re-checks the user, the role and the session version (`lib/auth/dal.ts`).
+- Changing a password, changing a role, **Sign out everywhere** or `pnpm admin:user` ends that user's other sessions at once.
+- Five wrong passwords lock the account for 15 minutes. Ten failed sign-ins from one address in 15 minutes block that address.
+- The booking and contact forms take five requests an hour per address, and they have a hidden bot trap. Counters are stored in MongoDB and expire on their own, and visitor addresses are stored only as a keyed hash.
+- Uploads are checked by content, not by file name. Images are re-encoded, which strips location and camera data. PDFs must really be PDFs.
+- Every page sends a Content Security Policy, HSTS, `X-Frame-Options: DENY`, `nosniff`, a referrer policy and a permissions policy (`next.config.ts`). Admin pages are `noindex`, `no-store`, and blocked in `robots.txt`.
+- The public site can never read appointment requests or messages: `readCollection` refuses them.
+- The activity log records patient requests by reference only, never by name.
+- Dependencies are kept on patched versions (`pnpm audit --prod` is clean). Security overrides are in `pnpm-workspace.yaml`.
 
 ## How the content layer works
 
@@ -123,3 +141,20 @@ tests/          Playwright: visual/, interactions/, admin/
 5. Import the repo in Vercel (install `pnpm install`, build `pnpm build`), deploy, point `igchkochi.com` at it, then sign in at `/admin`.
 
 Use a separate database for Preview deployments so testing never edits the live site.
+
+### Go-live checklist
+
+1. Generate **different** secrets for `SESSION_SECRET` and `REVALIDATE_SECRET`: `openssl rand -hex 32`, twice.
+2. Set `CLOUDINARY_URL` (required in production, because Vercel's disk is not permanent), and set `NEXT_PUBLIC_SITE_URL=https://igchkochi.com`.
+3. Seed the production database once (step 4 above), then remove `ADMIN_PASSWORD` from wherever you typed it.
+4. Run the check against production settings. It changes nothing and lists anything still to fix:
+   ```bash
+   vercel env pull .env.production.local
+   pnpm preflight --env .env.production.local
+   ```
+   ✗ lines must be fixed. ! lines are reminders, such as content still awaiting details from the hospital.
+5. Sign in at `/admin` and add the other staff as **Editors**. Give the administrator role to one or two people only.
+6. In Atlas, enable backups and keep **Network Access** as narrow as your plan allows.
+7. Lost or compromised account: `MONGODB_URI=… ADMIN_EMAIL=… ADMIN_PASSWORD=… pnpm admin:user` resets the password, restores administrator rights and signs out every session of that account.
+
+On first start, the server also logs `[config] …` errors in the Vercel logs if a required setting is missing.

@@ -1,7 +1,7 @@
 import { SettingsForm } from '@/components/admin/SimpleForms'
 import { getStoredSettings } from '@/lib/admin/data'
 import { currentSettings, settingsFormValues } from '@/lib/admin/settings'
-import { requireUser } from '@/lib/auth/dal'
+import { requireAdmin } from '@/lib/auth/dal'
 
 // Private, per-request page (reads the session): navigation waits for the server by design.
 export const instant = false
@@ -9,7 +9,7 @@ export const instant = false
 export const metadata = { title: 'Site settings' }
 
 export default async function SettingsPage() {
-  await requireUser()
+  await requireAdmin()
   const site = currentSettings(await getStoredSettings())
   return (
     <>

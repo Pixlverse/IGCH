@@ -22,7 +22,13 @@ export async function GET(_request: Request, { params }: { params: Promise<{ fil
   try {
     const body = await readFile(join(LOCAL_UPLOAD_DIR, file))
     return new Response(body, {
-      headers: { 'Content-Type': type, 'Cache-Control': 'public, max-age=31536000, immutable' },
+      headers: {
+        'Content-Type': type,
+        'Cache-Control': 'public, max-age=31536000, immutable',
+        'X-Content-Type-Options': 'nosniff',
+        // an uploaded file can never run script in the site's origin
+        'Content-Security-Policy': "default-src 'none'; style-src 'unsafe-inline'; sandbox",
+      },
     })
   } catch {
     return new Response('Not found', { status: 404 })

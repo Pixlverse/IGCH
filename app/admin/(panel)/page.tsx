@@ -25,9 +25,17 @@ function greeting(now: Date) {
 /** Shortcuts for the things added most often. */
 const QUICK_ADD = ['news', 'notices', 'doctors'] as const
 
-export default async function Dashboard() {
+export default async function Dashboard({
+  searchParams,
+}: {
+  searchParams: Promise<{ denied?: string }>
+}) {
   const user = await requireUser()
-  const [data, stored] = await Promise.all([dashboardData(RESOURCES), getStoredSettings()])
+  const [data, stored, flags] = await Promise.all([
+    dashboardData(RESOURCES),
+    getStoredSettings(),
+    searchParams,
+  ])
   const site = currentSettings(stored)
   const now = new Date()
   const today = new Intl.DateTimeFormat('en-GB', {
@@ -62,6 +70,11 @@ export default async function Dashboard() {
           })}
         </div>
       </header>
+      {flags.denied && (
+        <p className="admin-alert admin-alert--error" role="alert">
+          That section is for administrators. Ask an administrator if you need access.
+        </p>
+      )}
 
       <section aria-labelledby="dash-content" className="admin-dash__section">
         <h2 id="dash-content" className="visually-hidden">
@@ -177,9 +190,11 @@ export default async function Dashboard() {
           <h2 id="dash-site" className="admin-panel__title">
             <AdminIcon name="settings" /> Site settings
           </h2>
-          <Link href="/admin/settings" className="admin-btn admin-btn--ghost admin-btn--sm">
-            <AdminIcon name="edit" /> Edit
-          </Link>
+          {user.role === 'admin' && (
+            <Link href="/admin/settings" className="admin-btn admin-btn--ghost admin-btn--sm">
+              <AdminIcon name="edit" /> Edit
+            </Link>
+          )}
         </div>
         <dl className="admin-facts">
           <div>

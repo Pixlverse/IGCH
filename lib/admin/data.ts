@@ -3,6 +3,7 @@ import 'server-only'
 import { formatDate } from '@/lib/content/format'
 import { toPlain } from '@/lib/content/source'
 import {
+  AuditEntry,
   COLLECTIONS,
   collectionModel,
   Department,
@@ -142,8 +143,35 @@ export async function listUsers() {
     id: String(u._id),
     name: u.name,
     email: u.email,
+    role: u.role === 'editor' ? ('editor' as const) : ('admin' as const),
     lastLogin: u.lastLoginAt ? formatDate(u.lastLoginAt) : '',
   }))
+}
+
+/** Latest activity-log entries, newest first. */
+export async function listAudit(page: number, perPage = 50) {
+  await connectDb()
+  const [rows, total] = await Promise.all([
+    AuditEntry.find({})
+      .sort({ at: -1 })
+      .skip((page - 1) * perPage)
+      .limit(perPage)
+      .lean(),
+    AuditEntry.countDocuments(),
+  ])
+  return {
+    total,
+    pages: Math.max(1, Math.ceil(total / perPage)),
+    rows: rows.map((r) => ({
+      id: String(r._id),
+      at: r.at,
+      user: r.user,
+      action: r.action,
+      resource: r.resource,
+      itemId: r.itemId,
+      title: r.title,
+    })),
+  }
 }
 
 export async function getStoredSettings(): Promise<unknown> {

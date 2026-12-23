@@ -10,6 +10,8 @@ import { adminConfigError } from '@/lib/admin/data'
 import { RESOURCES } from '@/lib/admin/resources'
 import { getCurrentUser } from '@/lib/auth/dal'
 
+const ADMIN_ONLY = new Set(['/admin/settings', '/admin/users', '/admin/activity'])
+
 const NAV: NavItem[] = [
   { href: '/admin', label: 'Dashboard', icon: 'dashboard' },
   ...RESOURCES.map((r, i) => ({
@@ -20,8 +22,17 @@ const NAV: NavItem[] = [
   })),
   { href: '/admin/settings', label: 'Site settings', icon: 'settings', group: 'Settings' },
   { href: '/admin/users', label: 'Users', icon: 'users' },
+  { href: '/admin/activity', label: 'Activity', icon: 'clock' },
   { href: '/admin/account', label: 'My account', icon: 'account' },
 ]
+
+/** Editors do not see the administrator-only sections. */
+async function RoleNav() {
+  await connection()
+  const user = adminConfigError() ? null : await getCurrentUser()
+  const items = user?.role === 'admin' ? NAV : NAV.filter((item) => !ADMIN_ONLY.has(item.href))
+  return <AdminNav items={items} />
+}
 
 /**
  * Admin shell. The sidebar is static; everything that reads the session
@@ -34,8 +45,10 @@ export default function PanelLayout({ children }: { children: ReactNode }) {
         <Link href="/admin" className="admin-brand">
           <span>IGCH</span> Website admin
         </Link>
-        <Suspense fallback={<NavLinks items={NAV} pathname="" />}>
-          <AdminNav items={NAV} />
+        <Suspense
+          fallback={<NavLinks items={NAV.filter((i) => !ADMIN_ONLY.has(i.href))} pathname="" />}
+        >
+          <RoleNav />
         </Suspense>
         <div className="admin-side__foot">
           <Suspense fallback={null}>

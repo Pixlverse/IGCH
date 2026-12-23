@@ -1,6 +1,8 @@
 /*
- * Creates an admin user, or resets the password of an existing one, from
- * ADMIN_EMAIL / ADMIN_PASSWORD (+ ADMIN_NAME). Also clears a login lockout.
+ * Creates an administrator, or resets the password of an existing user, from
+ * ADMIN_EMAIL / ADMIN_PASSWORD (+ ADMIN_NAME). Also clears a login lockout,
+ * makes the user an administrator and signs out all their existing sessions
+ * (the recovery path when an account may be compromised).
  *
  *   pnpm admin:user
  *
@@ -32,11 +34,13 @@ async function main() {
     existing.passwordHash = passwordHash
     existing.failedLogins = 0
     existing.lockedUntil = undefined
+    existing.role = 'admin'
+    existing.sessionVersion = (existing.sessionVersion ?? 0) + 1
     if (name) existing.name = name
     await existing.save()
     console.log(`  users: password reset for ${email}`)
   } else {
-    await User.create({ email, name: name || 'Administrator', passwordHash })
+    await User.create({ email, name: name || 'Administrator', passwordHash, role: 'admin' })
     console.log(`  users: created ${email}`)
   }
   const all = await User.find({}, { email: 1 }).lean()

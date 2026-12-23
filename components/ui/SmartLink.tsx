@@ -5,11 +5,17 @@ import { LinkPending } from './LinkPending'
 
 type SmartLinkProps = Omit<ComponentPropsWithoutRef<'a'>, 'href'> & { href: string }
 
-/** `#` or empty: content that has no page to link to yet. */
-export const isPlaceholder = (href: string | undefined) => !href || href === '#'
+/** Link schemes content may use; anything else (javascript:, data:, …) is never a link. */
+const SAFE_SCHEME = /^(https?:\/\/|mailto:|tel:)/i
 
-const isInternal = (href: string) =>
+const isInternalHref = (href: string) =>
   (href.startsWith('/') && !href.startsWith('//')) || (href.startsWith('#') && href.length > 1)
+
+/** `#`, empty or an unsafe scheme: content that has no page to link to (yet). */
+export const isPlaceholder = (href: string | undefined) =>
+  !href || href === '#' || !(isInternalHref(href.trim()) || SAFE_SCHEME.test(href.trim()))
+
+const isInternal = isInternalHref
 
 /**
  * next/link for internal routes and in-page anchors, a plain <a> for tel:,

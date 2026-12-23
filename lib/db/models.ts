@@ -238,9 +238,30 @@ const userSchema = new Schema(
     lastLoginAt: { type: Date, required: false },
     failedLogins: { type: Number, default: 0 },
     lockedUntil: { type: Date, required: false },
+    /** admin: everything, including users; editor: website content and requests only */
+    role: { type: String, enum: ['admin', 'editor'], default: 'admin' },
+    /** bumped on password change or "sign out everywhere": older session cookies stop working */
+    sessionVersion: { type: Number, default: 0 },
   },
   { timestamps: true },
 )
+
+/** Fixed-window counters for rate limiting (lib/security/rate-limit.ts); Mongo removes them on expiry. */
+const rateLimitSchema = new Schema({
+  key: { type: String, required: true, unique: true },
+  count: { type: Number, default: 0 },
+  expiresAt: { type: Date, required: true, index: { expires: 0 } },
+})
+
+/** Who changed what in the admin (kept for a year). */
+const auditSchema = new Schema({
+  at: { type: Date, default: () => new Date(), index: { expires: 60 * 60 * 24 * 365 } },
+  user: { type: String, default: '' },
+  action: { type: String, required: true },
+  resource: { type: String, default: '' },
+  itemId: { type: String, default: '' },
+  title: { type: String, default: '' },
+})
 
 function model<S extends Schema>(name: string, schema: S): Model<InferSchemaType<S>> {
   // reuse the compiled model across dev hot reloads
@@ -259,6 +280,8 @@ export const Appointment = model('Appointment', appointmentSchema)
 export const Message = model('Message', messageSchema)
 export const Setting = model('Setting', settingSchema)
 export const User = model('User', userSchema)
+export const RateLimit = model('RateLimit', rateLimitSchema)
+export const AuditEntry = model('AuditEntry', auditSchema)
 
 /** Content collections, keyed by the name used in /content/seed and the admin. */
 export const COLLECTIONS = {

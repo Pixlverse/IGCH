@@ -24,7 +24,15 @@ import news from '../content/seed/news.json'
 import notices from '../content/seed/notices.json'
 import settings from '../content/seed/settings.json'
 import { hashPassword, MIN_PASSWORD_LENGTH } from '../lib/auth/password'
-import { COLLECTIONS, collectionModel, Setting, User, type CollectionName } from '../lib/db/models'
+import {
+  AuditEntry,
+  COLLECTIONS,
+  collectionModel,
+  RateLimit,
+  Setting,
+  User,
+  type CollectionName,
+} from '../lib/db/models'
 
 const SEEDS: Record<CollectionName, Record<string, unknown>[]> = {
   doctors,
@@ -73,6 +81,10 @@ async function main() {
     console.log('  settings: seeded')
   } else console.log('  settings: existing, left as is')
 
+  // expiry indexes: rate-limit counters and the year-long activity log clean themselves up
+  await RateLimit.syncIndexes()
+  await AuditEntry.syncIndexes()
+
   await User.syncIndexes()
   if ((await User.countDocuments()) === 0) {
     const {
@@ -87,7 +99,7 @@ async function main() {
     } else if (password.length < MIN_PASSWORD_LENGTH) {
       throw new Error(`ADMIN_PASSWORD must be at least ${MIN_PASSWORD_LENGTH} characters`)
     } else {
-      await User.create({ email, name, passwordHash: await hashPassword(password) })
+      await User.create({ email, name, role: 'admin', passwordHash: await hashPassword(password) })
       console.log(`  users: created ${email}`)
     }
   } else console.log(`  users: ${await User.countDocuments()} existing, left as is`)

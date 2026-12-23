@@ -111,6 +111,9 @@ function withId(row: Record<string, unknown>, fallback: string) {
  * cached as an empty list.
  */
 export async function readCollection(name: CollectionName): Promise<Record<string, unknown>[]> {
+  // patient requests are only ever read by the admin (lib/admin/data.ts)
+  if (name === 'appointments' || name === 'messages')
+    throw new Error(`${name} are private and never read by the public site`)
   if (!isDbConfigured()) {
     return (structuredClone(SEEDS[name]) as Record<string, unknown>[])
       .filter((row) => row.published !== false)

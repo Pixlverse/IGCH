@@ -1,9 +1,9 @@
 import { AdminIcon } from '@/components/admin/AdminIcon'
 import { ConfirmAction } from '@/components/admin/ConfirmAction'
 import { NewUserForm } from '@/components/admin/SimpleForms'
-import { deleteUser } from '@/lib/admin/actions'
+import { deleteUser, setUserRole } from '@/lib/admin/actions'
 import { listUsers } from '@/lib/admin/data'
-import { requireUser } from '@/lib/auth/dal'
+import { requireAdmin } from '@/lib/auth/dal'
 
 // Private, per-request page (reads the session): navigation waits for the server by design.
 export const instant = false
@@ -15,15 +15,17 @@ export default async function UsersPage({
 }: {
   searchParams: Promise<{ saved?: string; deleted?: string }>
 }) {
-  const me = await requireUser()
+  const me = await requireAdmin()
   const [users, flags] = await Promise.all([listUsers(), searchParams])
+  const admins = users.filter((u) => u.role === 'admin').length
   return (
     <>
       <header className="admin-head">
         <div>
           <h1>Users</h1>
           <p className="admin-lead">
-            Everyone listed here can sign in and edit all website content.
+            Everyone listed here can sign in and edit website content. Administrators can also
+            manage users and site settings, and see the activity log.
           </p>
         </div>
       </header>
@@ -43,6 +45,7 @@ export default async function UsersPage({
             <tr>
               <th scope="col">Name</th>
               <th scope="col">Email</th>
+              <th scope="col">Role</th>
               <th scope="col">Last sign-in</th>
               <th scope="col">
                 <span className="visually-hidden">Actions</span>
@@ -56,9 +59,38 @@ export default async function UsersPage({
                   {user.name} {user.id === me.id && <span className="admin-pill">You</span>}
                 </th>
                 <td>{user.email}</td>
+                <td>{user.role === 'admin' ? 'Administrator' : 'Editor'}</td>
                 <td>{user.lastLogin || '—'}</td>
                 <td className="admin-table__actions">
-                  {user.id !== me.id && users.length > 1 && (
+                  {user.id !== me.id && (user.role === 'editor' || admins > 1) && (
+                    <ConfirmAction
+                      action={setUserRole.bind(
+                        null,
+                        user.id,
+                        user.role === 'admin' ? 'editor' : 'admin',
+                      )}
+                      className="admin-btn admin-btn--ghost admin-btn--sm"
+                      icon="users"
+                      title={
+                        user.role === 'admin'
+                          ? 'Make this user an editor?'
+                          : 'Make this user an administrator?'
+                      }
+                      message={
+                        <p>
+                          <strong>{user.name}</strong> will{' '}
+                          {user.role === 'admin'
+                            ? 'no longer be able to manage users or site settings'
+                            : 'be able to manage users and site settings'}
+                          . They will need to sign in again.
+                        </p>
+                      }
+                      confirmLabel={user.role === 'admin' ? 'Make editor' : 'Make administrator'}
+                    >
+                      {user.role === 'admin' ? 'Make editor' : 'Make administrator'}
+                    </ConfirmAction>
+                  )}
+                  {user.id !== me.id && (user.role === 'editor' || admins > 1) && (
                     <ConfirmAction
                       action={deleteUser.bind(null, user.id)}
                       className="admin-btn admin-btn--danger admin-btn--sm"

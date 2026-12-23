@@ -171,6 +171,7 @@ export function NewUserForm() {
       <FormMessage state={state} />
       <Input name="name" label="Name" state={state} />
       <Input name="email" label="Email" type="email" autoComplete="off" state={state} />
+      <RoleSelect state={state} />
       <Input
         name="password"
         label="Temporary password"
@@ -183,6 +184,35 @@ export function NewUserForm() {
         <SubmitButton>Add user</SubmitButton>
       </div>
     </form>
+  )
+}
+
+/** Admins manage everything; editors manage website content and requests, not users or settings. */
+function RoleSelect({ state }: { state: FormState }) {
+  const err = state.errors?.role
+  const submitted = state.values?.role
+  return (
+    <div className="admin-field">
+      <label htmlFor="f-role">Role</label>
+      <select
+        id="f-role"
+        name="role"
+        defaultValue={typeof submitted === 'string' && submitted ? submitted : 'editor'}
+        aria-describedby={['f-role-help', err && 'f-role-err'].filter(Boolean).join(' ')}
+        aria-invalid={err ? true : undefined}
+      >
+        <option value="editor">Editor: website content and requests</option>
+        <option value="admin">Administrator: also users and site settings</option>
+      </select>
+      <p className="admin-help" id="f-role-help">
+        Give the administrator role only to people who manage staff access.
+      </p>
+      {err && (
+        <p className="admin-error" id="f-role-err">
+          {err}
+        </p>
+      )}
+    </div>
   )
 }
 

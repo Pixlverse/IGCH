@@ -10,6 +10,7 @@ import type { z } from 'zod'
 import { tagFor } from '@/lib/content/tags'
 import { collectionModel } from '@/lib/db/models'
 import { connectDb, isDbConfigured } from '@/lib/db/mongo'
+import { rateLimit } from '@/lib/security/rate-limit'
 
 import { AppointmentSchema, MessageSchema, type RequestResult } from './schemas'
 
@@ -47,6 +48,12 @@ const FAILED: RequestResult = {
   error: 'We could not send your request just now. Please call the hospital instead.',
 }
 
+const TOO_MANY: RequestResult = {
+  ok: false,
+  error:
+    'We have received several requests from you in a short time. Please call the hospital on 0484 294 1600, or try again in an hour.',
+}
+
 export async function requestAppointment(input: unknown): Promise<RequestResult> {
   const parsed = AppointmentSchema.safeParse(input)
   if (!parsed.success) return invalid(parsed.error)
@@ -54,6 +61,7 @@ export async function requestAppointment(input: unknown): Promise<RequestResult>
   void consent
   // a filled honeypot is a bot: pretend success, store nothing
   if (website) return { ok: true, reference: reference('AP') }
+  if (!(await rateLimit('appointment')).ok) return TOO_MANY
   const ref = reference('AP')
   try {
     await store('appointments', {
@@ -77,6 +85,7 @@ export async function sendMessage(input: unknown): Promise<RequestResult> {
   const { website, consent, ...data } = parsed.data
   void consent
   if (website) return { ok: true, reference: reference('MS') }
+  if (!(await rateLimit('message')).ok) return TOO_MANY
   const ref = reference('MS')
   try {
     await store('messages', { ...data, reference: ref, status: 'new', order: 0, published: true })

@@ -10,6 +10,7 @@ const config = [
     ignores: [
       '.next/**',
       '.next-admin/**',
+      '.next-test/**',
       '.data/**',
       'node_modules/**',
       'legacy/**',
