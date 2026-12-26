@@ -20,7 +20,6 @@ export const PAGES = [
   '/specialities/advanced-heart-care',
   '/facilities/dialysis',
   '/facilities/insurance',
-  '/facilities/canteen',
   '/college-of-nursing',
   '/book-appointment',
   '/contact',

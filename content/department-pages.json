@@ -3,9 +3,7 @@
     {
       "slug": "paediatrics",
       "name": "Paediatrics and Neonatology",
-      "departments": [
-        "Paediatrics & Neonatology"
-      ],
+      "departments": ["Paediatrics & Neonatology"],
       "seo": {
         "title": "Paediatrician in Kochi | Newborn and Child Care at IGCH Kochi",
         "description": "The Department of Paediatrics and Neonatology at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi provides medical care for newborns, infants, children and adolescents. Care covers newborn care, vaccinations, growth checks and treatment for acute and chronic childhood illness, with par"
@@ -67,9 +65,7 @@
             "Adolescent health, puberty and development concerns."
           ],
           "note": "Urgent care: Seek immediate care if your child has severe breathing difficulty, bluish lips, seizure, severe dehydration, choking or unusual unresponsiveness. An infant under 3 months with a temperature of 38°C or higher needs immediate medical assessment. For life-threatening emergencies, visit the nearest Emergency Department or call 112.",
-          "after": [
-            "Related department: Emergency Medicine"
-          ]
+          "after": ["Related department: Emergency Medicine"]
         },
         {
           "id": "",
@@ -161,9 +157,7 @@
         {
           "id": "team",
           "heading": "Meet Our Paediatricians and Neonatologists in Kochi",
-          "doctors": [
-            "Paediatrics & Neonatology"
-          ]
+          "doctors": ["Paediatrics & Neonatology"]
         },
         {
           "id": "faq",
@@ -237,9 +231,7 @@
     {
       "slug": "clinical-psychology",
       "name": "Clinical Psychology",
-      "departments": [
-        "Clinical Psychology"
-      ],
+      "departments": ["Clinical Psychology"],
       "seo": {
         "title": "Clinical Psychologist in Kochi | Counselling and Therapy at IGCH Kochi",
         "description": "The Department of Clinical Psychology at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi provides psychological assessment, counselling and therapy for adults, children, adolescents, couples and families. Support covers anxiety, depression, stress, trauma, relationship difficulties, b"
@@ -303,9 +295,7 @@
             "Difficulty managing habits, emotions or behavioural patterns."
           ],
           "note": "Urgent care: If you or someone you know is at immediate risk of self-harm, suicide or harm to others, seek immediate medical assistance at the nearest Emergency Department or call 112.",
-          "after": [
-            "Related department: Emergency Medicine"
-          ]
+          "after": ["Related department: Emergency Medicine"]
         },
         {
           "id": "",
@@ -411,16 +401,12 @@
             "Previous psychological or psychiatric assessment reports, if available.",
             "Notes on concerns you would like to discuss."
           ],
-          "after": [
-            "Previous reports are not essential for seeking initial psychological support."
-          ]
+          "after": ["Previous reports are not essential for seeking initial psychological support."]
         },
         {
           "id": "team",
           "heading": "Meet Our Clinical Psychologists in Kochi",
-          "doctors": [
-            "Clinical Psychology"
-          ]
+          "doctors": ["Clinical Psychology"]
         },
         {
           "id": "faq",
@@ -506,9 +492,7 @@
     {
       "slug": "physiotherapy",
       "name": "Physiotherapy and Rehabilitation",
-      "departments": [
-        "Physiotherapy"
-      ],
+      "departments": ["Physiotherapy"],
       "seo": {
         "title": "Physiotherapist in Kochi | Rehabilitation at IGCH Kochi",
         "description": "The Department of Physiotherapy and Rehabilitation at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi provides physiotherapy and rehabilitation for patients recovering from injury, surgery, neurological conditions and musculoskeletal disorders. Care focuses on managing pain, improving"
@@ -570,9 +554,7 @@
             "Difficulty with everyday physical activities."
           ],
           "note": "Urgent care: Sudden weakness, facial drooping, speech difficulty, loss of bladder or bowel control with back pain, or severe injury needs immediate medical assessment. Visit the nearest Emergency Department or call 112. Do not wait for a routine physiotherapy appointment.",
-          "after": [
-            "Related department: Emergency Medicine"
-          ]
+          "after": ["Related department: Emergency Medicine"]
         },
         {
           "id": "",
@@ -648,9 +630,7 @@
         {
           "id": "team",
           "heading": "Meet Our Physiotherapists in Kochi",
-          "doctors": [
-            "Physiotherapy"
-          ]
+          "doctors": ["Physiotherapy"]
         },
         {
           "id": "faq",
@@ -706,9 +686,7 @@
     {
       "slug": "dietetics",
       "name": "Dietetics and Clinical Nutrition",
-      "departments": [
-        "Dietetics"
-      ],
+      "departments": ["Dietetics"],
       "seo": {
         "title": "Dietitian in Kochi | Nutrition Counselling at IGCH Kochi",
         "description": "The Department of Dietetics and Clinical Nutrition at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi provides personalised nutrition counselling and dietary management for adults and children. Dietitians work with patients and treating doctors to develop practical nutrition plans bas"
@@ -859,9 +837,7 @@
         {
           "id": "team",
           "heading": "Meet Our Dietitians in Kochi",
-          "doctors": [
-            "Dietetics"
-          ]
+          "doctors": ["Dietetics"]
         },
         {
           "id": "faq",
@@ -935,9 +911,7 @@
     {
       "slug": "ent",
       "name": "ENT",
-      "departments": [
-        "ENT"
-      ],
+      "departments": ["ENT"],
       "seo": {
         "title": "ENT Specialist in Kochi | Ear, Nose and Throat Care at IGCH Kochi",
         "description": "The Department of ENT (Ear, Nose and Throat) at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi provides diagnosis, medical treatment and surgical management for conditions affecting the ears, nose, throat, head and neck in adults and children. Care covers outpatient assessment, endos"
@@ -998,9 +972,7 @@
             "Paediatric concerns: Frequent ear infections, delayed speech linked to hearing concerns, or enlarged tonsils and adenoids in children."
           ],
           "note": "Urgent care: Seek immediate emergency care for severe breathing difficulty, noisy breathing, suspected airway obstruction, heavy nosebleed that does not stop with basic first aid, choking or swallowing a foreign object, rapidly increasing swelling of throat, tongue or neck, severe throat pain with drooling or inability to swallow saliva, sudden vertigo with facial drooping, slurred speech or limb weakness, or sudden hearing loss in one ear. For life-threatening symptoms, visit the nearest Emergency Department or call 112.",
-          "after": [
-            "Related department: Emergency Medicine"
-          ]
+          "after": ["Related department: Emergency Medicine"]
         },
         {
           "id": "",
@@ -1121,9 +1093,7 @@
         {
           "id": "team",
           "heading": "Meet Our ENT Specialists in Kochi",
-          "doctors": [
-            "ENT"
-          ]
+          "doctors": ["ENT"]
         },
         {
           "id": "faq",
@@ -1191,9 +1161,7 @@
     {
       "slug": "emergency-medicine",
       "name": "Emergency Medicine",
-      "departments": [
-        "Emergency Medicine"
-      ],
+      "departments": ["Emergency Medicine"],
       "seo": {
         "title": "24/7 Emergency Care in Kochi | Emergency Department at IGCH Kochi",
         "description": "The Department of Emergency Medicine at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi provides 24-hour emergency medical care for acute illness, injury, accidents, trauma and life-threatening conditions. Emergency physicians and trained staff provide immediate assessment, triage, st"
@@ -1379,9 +1347,7 @@
         {
           "id": "",
           "heading": "What should you bring, if readily available?",
-          "paragraphs": [
-            "Do not delay emergency treatment to collect documents."
-          ],
+          "paragraphs": ["Do not delay emergency treatment to collect documents."],
           "items": [
             "Previous medical records and current prescriptions.",
             "List of medicines and allergy information.",
@@ -1391,9 +1357,7 @@
         {
           "id": "team",
           "heading": "Meet Our Emergency Physicians in Kochi",
-          "doctors": [
-            "Emergency Medicine"
-          ]
+          "doctors": ["Emergency Medicine"]
         },
         {
           "id": "faq",
@@ -1467,9 +1431,7 @@
     {
       "slug": "gastroenterology",
       "name": "Gastroenterology",
-      "departments": [
-        "Gastroenterology"
-      ],
+      "departments": ["Gastroenterology"],
       "seo": {
         "title": "Gastroenterologist in Kochi | Digestive and Liver Care at IGCH Kochi",
         "description": "The Department of Gastroenterology at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi provides diagnosis, treatment and ongoing management of conditions affecting the digestive system, including the oesophagus (food pipe), stomach, intestines, liver, gallbladder and pancreas. Care inc"
@@ -1534,9 +1496,7 @@
             "Unexplained anaemia or suspected nutritional deficiencies."
           ],
           "note": "Urgent care: Seek immediate medical care for vomiting blood or material resembling coffee grounds, passing black, tarry stools or significant blood in stools, sudden or severe abdominal pain, persistent vomiting with inability to keep fluids down or signs of dehydration, abdominal pain with fainting, severe weakness or dizziness, or yellowing of skin or eyes with fever, severe abdominal pain or confusion. For gastrointestinal emergencies, visit the nearest Emergency Department or call 112.",
-          "after": [
-            "Related department: Emergency Medicine"
-          ]
+          "after": ["Related department: Emergency Medicine"]
         },
         {
           "id": "",
@@ -1645,9 +1605,7 @@
         {
           "id": "team",
           "heading": "Meet Our Gastroenterology Specialist in Kochi",
-          "doctors": [
-            "Gastroenterology"
-          ]
+          "doctors": ["Gastroenterology"]
         },
         {
           "id": "faq",
@@ -1703,9 +1661,7 @@
             },
             {
               "question": "How can I book a gastroenterology appointment at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi?",
-              "answer": [
-                "Call 0484 294 1600 or use the Book an Appointment option on this page."
-              ]
+              "answer": ["Call 0484 294 1600 or use the Book an Appointment option on this page."]
             }
           ]
         }
@@ -1721,9 +1677,7 @@
     {
       "slug": "neurology",
       "name": "Neurology",
-      "departments": [
-        "Neurology"
-      ],
+      "departments": ["Neurology"],
       "seo": {
         "title": "Neurologist in Kochi | Brain, Nerve and Spine Care at IGCH Kochi",
         "description": "The Department of Neurology at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi provides diagnosis, treatment and ongoing management of conditions affecting the brain, spinal cord, peripheral nerves and muscles. The team includes neurologists, a paediatric neurologist, a neurosurgeon a"
@@ -1788,9 +1742,7 @@
             "Developmental delays or neurological concerns in children."
           ],
           "note": "Urgent care: Seek immediate emergency care for sudden weakness or numbness of face, arm or leg, especially on one side, sudden difficulty speaking, understanding speech or unexplained confusion, sudden extremely severe headache, sudden loss of vision, balance or coordination, or first-time seizure, seizure lasting 5 minutes or longer, or repeated seizures without recovery. These may indicate stroke or another serious neurological condition. Call 112. Do not wait for an outpatient appointment, even if symptoms improve.",
-          "after": [
-            "Related department: Emergency Medicine"
-          ]
+          "after": ["Related department: Emergency Medicine"]
         },
         {
           "id": "",
@@ -1909,9 +1861,7 @@
         {
           "id": "team",
           "heading": "Meet Our Neurology Specialists in Kochi",
-          "doctors": [
-            "Neurology"
-          ]
+          "doctors": ["Neurology"]
         },
         {
           "id": "faq",
@@ -2003,9 +1953,7 @@
     {
       "slug": "urology",
       "name": "Urology",
-      "departments": [
-        "Urology"
-      ],
+      "departments": ["Urology"],
       "seo": {
         "title": "Urologist in Kochi | Kidney Stone, Prostate and Urinary Care at IGCH Kochi",
         "description": "The Department of Urology at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi provides diagnosis, medical treatment and surgical care for conditions affecting the urinary tract and male reproductive system. Care covers kidney stones, urinary tract infections, prostate conditions, urina"
@@ -2069,9 +2017,7 @@
             "Persistent bedwetting or urinary tract concerns in children."
           ],
           "note": "Urgent care: Seek immediate medical care if you are unable to pass urine, have sudden severe testicular pain, have severe back or side pain with fever and chills, or notice heavy bleeding or blood clots in urine. For life-threatening emergencies, call 112.",
-          "after": [
-            "Related department: Emergency Medicine"
-          ]
+          "after": ["Related department: Emergency Medicine"]
         },
         {
           "id": "",
@@ -2147,9 +2093,7 @@
         {
           "id": "team",
           "heading": "Meet Our Urologist in Kochi",
-          "doctors": [
-            "Urology"
-          ]
+          "doctors": ["Urology"]
         },
         {
           "id": "faq",
@@ -2235,9 +2179,7 @@
     {
       "slug": "dermatology",
       "name": "Dermatology",
-      "departments": [
-        "Dermatology"
-      ],
+      "departments": ["Dermatology"],
       "seo": {
         "title": "Dermatologist in Kochi | Skin, Hair and Nail Care at IGCH Kochi",
         "description": "The Department of Dermatology at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi provides diagnosis and medical treatment for conditions affecting the skin, hair, scalp and nails in adults and children. Care covers acne, eczema, psoriasis, skin infections, hair loss, nail disorders an"
@@ -2301,9 +2243,7 @@
             "Skin, hair or nail concerns in infants and children."
           ],
           "note": "Urgent care: Seek immediate medical care if a skin reaction is accompanied by difficulty breathing, throat tightness, facial or tongue swelling, widespread blistering, skin peeling, or rapidly spreading redness with severe pain. For life-threatening emergencies, call 112.",
-          "after": [
-            "Related department: Emergency Medicine"
-          ]
+          "after": ["Related department: Emergency Medicine"]
         },
         {
           "id": "",
@@ -2388,9 +2328,7 @@
         {
           "id": "team",
           "heading": "Meet Our Dermatologist in Kochi",
-          "doctors": [
-            "Dermatology"
-          ]
+          "doctors": ["Dermatology"]
         },
         {
           "id": "faq",
@@ -2470,9 +2408,7 @@
     {
       "slug": "diabetology",
       "name": "Diabetology",
-      "departments": [
-        "Diabetology"
-      ],
+      "departments": ["Diabetology"],
       "seo": {
         "title": "Diabetologist in Kochi | Diabetes and Diabetic Foot Care at IGCH Kochi",
         "description": "The Department of Diabetology at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi provides diagnosis, treatment and ongoing management of Type 1 diabetes, Type 2 diabetes and gestational diabetes. Diabetologists work with dietitians, surgeons, nurses and other healthcare professionals "
@@ -2536,9 +2472,7 @@
             "Regular screening for diabetes-related complications."
           ],
           "note": "Urgent care: Seek immediate medical care for severe confusion, seizures or loss of consciousness with low blood sugar, vomiting, rapid or deep breathing, or unusual drowsiness with high blood sugar, or a rapidly worsening foot infection or blackened tissue. For life-threatening emergencies, call 112.",
-          "after": [
-            "Related department: Emergency Medicine"
-          ]
+          "after": ["Related department: Emergency Medicine"]
         },
         {
           "id": "",
@@ -2653,9 +2587,7 @@
         {
           "id": "team",
           "heading": "Meet Our Diabetologists in Kochi",
-          "doctors": [
-            "Diabetology"
-          ]
+          "doctors": ["Diabetology"]
         },
         {
           "id": "faq",
@@ -2741,9 +2673,7 @@
     {
       "slug": "radiology",
       "name": "Radiology and Imaging",
-      "departments": [
-        "Radiology & Imaging"
-      ],
+      "departments": ["Radiology & Imaging"],
       "seo": {
         "title": "Diagnostic Imaging in Kochi | X-Ray, CT, MRI, Ultrasound and Mammography at IGCH Kochi",
         "description": "The Department of Radiology and Imaging at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi provides diagnostic imaging and interventional radiology services for adults and children. Radiologists and imaging technologists work with treating doctors to support diagnosis, treatment plann"
@@ -2922,9 +2852,7 @@
         {
           "id": "team",
           "heading": "Meet Our Radiologists in Kochi",
-          "doctors": [
-            "Radiology & Imaging"
-          ]
+          "doctors": ["Radiology & Imaging"]
         },
         {
           "id": "faq",
@@ -3010,9 +2938,7 @@
     {
       "slug": "pain-and-palliative-care",
       "name": "Pain and Palliative Care",
-      "departments": [
-        "Pain & Palliative Care"
-      ],
+      "departments": ["Pain & Palliative Care"],
       "seo": {
         "title": "Pain Management and Palliative Care in Kochi | Supportive Care at IGCH Kochi",
         "description": "The Department of Pain and Palliative Care at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi provides medical and supportive care for patients with acute or chronic pain and those living with serious illness. Care covers pain management, symptom relief, psychological and emotional su"
@@ -3080,9 +3006,7 @@
             "Guidance for family members and caregivers."
           ],
           "note": "Urgent care: Seek immediate medical assistance for sudden severe breathlessness, chest pain, uncontrolled bleeding, sudden confusion or severe unexplained pain. Patients receiving planned end-of-life care should follow their agreed care plan and contact their treating team when symptoms change. For life-threatening emergencies, call 112.",
-          "after": [
-            "Related department: Emergency Medicine"
-          ]
+          "after": ["Related department: Emergency Medicine"]
         },
         {
           "id": "",
@@ -3173,9 +3097,7 @@
         {
           "id": "team",
           "heading": "Meet Our Pain and Palliative Care Specialist in Kochi",
-          "doctors": [
-            "Pain & Palliative Care"
-          ]
+          "doctors": ["Pain & Palliative Care"]
         },
         {
           "id": "faq",
@@ -3261,9 +3183,7 @@
     {
       "slug": "plastic-surgery",
       "name": "Plastic Surgery",
-      "departments": [
-        "Plastic Surgery"
-      ],
+      "departments": ["Plastic Surgery"],
       "seo": {
         "title": "Plastic Surgeon in Kochi | Reconstructive and Cosmetic Surgery at IGCH Kochi",
         "description": "The Department of Plastic Surgery at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi provides surgical and non-surgical treatment for reconstructive, functional and aesthetic concerns. Care covers reconstruction following injuries, burns, cancer treatment or congenital conditions, as "
@@ -3326,9 +3246,7 @@
             "Reconstruction following skin cancer removal."
           ],
           "note": "Urgent care: Seek immediate medical care for severe traumatic injuries, amputated fingers, deep wounds with uncontrolled bleeding, severe burns, or signs of serious post-surgical complications including fever with spreading redness. For life-threatening emergencies, call 112.",
-          "after": [
-            "Related department: Emergency Medicine"
-          ]
+          "after": ["Related department: Emergency Medicine"]
         },
         {
           "id": "",
@@ -3412,9 +3330,7 @@
         {
           "id": "team",
           "heading": "Meet Our Plastic Surgeon in Kochi",
-          "doctors": [
-            "Plastic Surgery"
-          ]
+          "doctors": ["Plastic Surgery"]
         },
         {
           "id": "faq",
@@ -3494,9 +3410,7 @@
     {
       "slug": "ophthalmology",
       "name": "Ophthalmology",
-      "departments": [
-        "Ophthalmology"
-      ],
+      "departments": ["Ophthalmology"],
       "seo": {
         "title": "Eye Specialist in Kochi | Eye Examination and Screening at IGCH Kochi",
         "description": "The Department of Ophthalmology at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi provides eye examinations, vision assessments, disease screening and medical management of eye conditions in adults and children. Care covers comprehensive eye examinations, glaucoma screening, diabetic"
@@ -3559,9 +3473,7 @@
             "An existing eye condition that needs monitoring."
           ],
           "note": "Urgent care: Seek immediate medical assessment for sudden vision loss, new flashes or floaters, a curtain-like shadow across vision, severe eye pain, chemical exposure or serious eye injury. If a chemical enters the eye, rinse with clean running water for at least 20 minutes while arranging urgent care. For life-threatening emergencies, call 112.",
-          "after": [
-            "Related department: Emergency Medicine"
-          ]
+          "after": ["Related department: Emergency Medicine"]
         },
         {
           "id": "",
@@ -3629,9 +3541,7 @@
         {
           "id": "team",
           "heading": "Meet Our Ophthalmologist in Kochi",
-          "doctors": [
-            "Ophthalmology"
-          ]
+          "doctors": ["Ophthalmology"]
         },
         {
           "id": "faq",
@@ -3717,9 +3627,7 @@
     {
       "slug": "microbiology",
       "name": "Microbiology",
-      "departments": [
-        "Microbiology"
-      ],
+      "departments": ["Microbiology"],
       "seo": {
         "title": "Microbiology Laboratory in Kochi | Culture and Sensitivity Testing at IGCH Kochi",
         "description": "The Department of Microbiology at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi provides laboratory diagnostic and consultative services to support diagnosis, treatment and monitoring of infectious diseases. Services include bacterial and fungal staining and culture, antimicrobial s"
@@ -3887,9 +3795,7 @@
         {
           "id": "team",
           "heading": "Meet Our Microbiologist in Kochi",
-          "doctors": [
-            "Microbiology"
-          ]
+          "doctors": ["Microbiology"]
         },
         {
           "id": "faq",
@@ -3975,9 +3881,7 @@
     {
       "slug": "pulmonary-medicine",
       "name": "Pulmonary Medicine",
-      "departments": [
-        "Pulmonary Medicine"
-      ],
+      "departments": ["Pulmonary Medicine"],
       "seo": {
         "title": "Pulmonologist in Kochi | Lung, Asthma and COPD Care at IGCH Kochi",
         "description": "The Department of Pulmonary Medicine at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi provides diagnosis, treatment and ongoing management of lung, respiratory and sleep-related conditions in adults. Care covers asthma, chronic obstructive pulmonary disease (COPD), interstitial lung"
@@ -4041,9 +3945,7 @@
             "Ongoing respiratory difficulty requiring pulmonary rehabilitation."
           ],
           "note": "Urgent care: Seek immediate medical care for severe breathlessness, difficulty speaking in full sentences, bluish lips, sudden severe chest pain, significant coughing up of blood, or confusion linked to breathing difficulty. Even small amounts of blood in sputum need prompt assessment. For life-threatening emergencies, call 112.",
-          "after": [
-            "Related department: Emergency Medicine"
-          ]
+          "after": ["Related department: Emergency Medicine"]
         },
         {
           "id": "",
@@ -4164,9 +4066,7 @@
         {
           "id": "team",
           "heading": "Meet Our Pulmonologist in Kochi",
-          "doctors": [
-            "Pulmonary Medicine"
-          ]
+          "doctors": ["Pulmonary Medicine"]
         },
         {
           "id": "faq",
@@ -4252,9 +4152,7 @@
     {
       "slug": "dental",
       "name": "Dental and Maxillofacial Surgery",
-      "departments": [
-        "Dental & Maxillofacial Surgery"
-      ],
+      "departments": ["Dental & Maxillofacial Surgery"],
       "seo": {
         "title": "Dentist in Kochi | Dental, Orthodontic and Maxillofacial Care at IGCH Kochi",
         "description": "The Department of Dental and Maxillofacial Surgery at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi provides preventive, restorative, orthodontic and surgical dental care for adults and children. Care covers general dentistry, root canal treatment, orthodontics, paediatric dentistry"
@@ -4303,9 +4201,7 @@
         {
           "id": "",
           "heading": "When should you see a dentist?",
-          "paragraphs": [
-            "Consider a dental consultation if you need care for:"
-          ],
+          "paragraphs": ["Consider a dental consultation if you need care for:"],
           "items": [
             "Toothache, tooth sensitivity or dental cavities.",
             "Routine dental examination, teeth cleaning or preventive care.",
@@ -4318,9 +4214,7 @@
             "Children dental concerns, including cavities and oral habits."
           ],
           "note": "Urgent care: Seek immediate medical care for severe facial injury, uncontrolled oral bleeding, or rapidly spreading facial or neck swelling affecting breathing or swallowing. A knocked-out permanent tooth needs immediate dental attention. Do not attempt to replant a knocked-out baby tooth. For life-threatening emergencies, call 112.",
-          "after": [
-            "Related department: Emergency Medicine"
-          ]
+          "after": ["Related department: Emergency Medicine"]
         },
         {
           "id": "",
@@ -4415,9 +4309,7 @@
         {
           "id": "team",
           "heading": "Meet Our Dental and Maxillofacial Specialists in Kochi",
-          "doctors": [
-            "Dental & Maxillofacial Surgery"
-          ]
+          "doctors": ["Dental & Maxillofacial Surgery"]
         },
         {
           "id": "faq",
@@ -4503,9 +4395,7 @@
     {
       "slug": "obstetrics-gynaecology",
       "name": "Obstetrics and Gynaecology",
-      "departments": [
-        "Obstetrics & Gynaecology"
-      ],
+      "departments": ["Obstetrics & Gynaecology"],
       "seo": {
         "title": "Gynaecologist in Kochi | Pregnancy, Childbirth and Womens Health at IGCH Kochi",
         "description": "The Department of Obstetrics and Gynaecology at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi provides medical and surgical care for pregnancy, childbirth, reproductive health and gynaecological conditions. Care covers antenatal care, high-risk pregnancy management, labour and deliv"
@@ -4571,9 +4461,7 @@
             "Physical recovery and emotional well-being after childbirth."
           ],
           "note": "Urgent care: Seek immediate maternity assessment for vaginal bleeding during pregnancy, severe abdominal pain, suspected leakage of amniotic fluid, reduced foetal movements, severe headache with visual disturbance, or fever with chills. Heavy bleeding, chest pain, severe breathlessness or severe headache after childbirth also need urgent care. For life-threatening emergencies, call 112.",
-          "after": [
-            "Related department: Emergency Medicine"
-          ]
+          "after": ["Related department: Emergency Medicine"]
         },
         {
           "id": "",
@@ -4694,9 +4582,7 @@
         {
           "id": "team",
           "heading": "Meet Our Obstetrician and Gynaecologist in Kochi",
-          "doctors": [
-            "Obstetrics & Gynaecology"
-          ]
+          "doctors": ["Obstetrics & Gynaecology"]
         },
         {
           "id": "faq",
@@ -4764,9 +4650,7 @@
             },
             {
               "question": "How can I book a gynaecology consultation at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi?",
-              "answer": [
-                "Call 0484 294 1600 or use the Book a Consultation button on this page."
-              ]
+              "answer": ["Call 0484 294 1600 or use the Book a Consultation button on this page."]
             }
           ]
         }
@@ -4782,9 +4666,7 @@
     {
       "slug": "orthopaedics",
       "name": "Orthopaedics",
-      "departments": [
-        "Orthopaedics"
-      ],
+      "departments": ["Orthopaedics"],
       "seo": {
         "title": "Orthopaedic Doctor in Kochi | Bone, Joint and Spine Care at IGCH Kochi",
         "description": "The Department of Orthopaedics at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi provides diagnosis, medical treatment, surgical care and rehabilitation for conditions affecting bones, joints, muscles, ligaments, tendons and spine in adults and children. Care covers joint pain, arthr"
@@ -4848,9 +4730,7 @@
             "Severe arthritis needing evaluation for joint replacement."
           ],
           "note": "Urgent care: Seek immediate medical care for open fracture, severe limb deformity, major trauma, or injury with numbness or loss of movement. New bladder or bowel dysfunction, numbness around groin or progressive leg weakness with back pain also need immediate emergency assessment. For life-threatening emergencies, call 112.",
-          "after": [
-            "Related department: Emergency Medicine"
-          ]
+          "after": ["Related department: Emergency Medicine"]
         },
         {
           "id": "",
@@ -4952,9 +4832,7 @@
         {
           "id": "team",
           "heading": "Meet Our Orthopaedic Surgeons in Kochi",
-          "doctors": [
-            "Orthopaedics"
-          ]
+          "doctors": ["Orthopaedics"]
         },
         {
           "id": "faq",
@@ -5040,9 +4918,7 @@
     {
       "slug": "general-medicine",
       "name": "General Medicine",
-      "departments": [
-        "General Medicine"
-      ],
+      "departments": ["General Medicine"],
       "seo": {
         "title": "General Physician in Kochi | Fever, Diabetes and Chronic Disease Care at IGCH Kochi",
         "description": "The Department of General Medicine at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi provides diagnosis, treatment and ongoing medical care for adults and older adults. Care covers fever, infections, common illnesses, chronic medical conditions, preventive health concerns and unexpla"
@@ -5106,9 +4982,7 @@
             "Adult vaccination and lifestyle guidance."
           ],
           "note": "Urgent care: Seek immediate medical attention for sudden chest pain, severe breathlessness, facial drooping, slurred speech, sudden weakness on one side of the body, severe bleeding, fever with confusion or loss of consciousness. For life-threatening emergencies, call 112.",
-          "after": [
-            "Related department: Emergency Medicine"
-          ]
+          "after": ["Related department: Emergency Medicine"]
         },
         {
           "id": "",
@@ -5202,9 +5076,7 @@
         {
           "id": "team",
           "heading": "Meet Our General Physicians in Kochi",
-          "doctors": [
-            "General Medicine"
-          ]
+          "doctors": ["General Medicine"]
         },
         {
           "id": "faq",
@@ -5272,9 +5144,7 @@
             },
             {
               "question": "How can I book a general medicine consultation at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi?",
-              "answer": [
-                "Call 0484 294 1600 or use the Book a Consultation button on this page."
-              ]
+              "answer": ["Call 0484 294 1600 or use the Book a Consultation button on this page."]
             }
           ]
         }
@@ -5290,9 +5160,7 @@
     {
       "slug": "anaesthesiology",
       "name": "Anaesthesiology",
-      "departments": [
-        "Anaesthesiology"
-      ],
+      "departments": ["Anaesthesiology"],
       "seo": {
         "title": "Anaesthesiologist in Kochi | Anaesthesia and Pain Management at IGCH Kochi",
         "description": "The Department of Anaesthesiology at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi provides anaesthesia, perioperative care and pain management for patients undergoing surgical and medical procedures. Care covers general anaesthesia, regional anaesthesia, monitored anaesthesia care,"
@@ -5353,9 +5221,7 @@
             "Selected acute and chronic pain conditions needing nerve blocks or interventional pain management."
           ],
           "note": "Urgent care: After a procedure, seek immediate medical attention for severe breathing difficulty, chest pain or unexpected difficulty waking. Persistent vomiting also needs prompt medical advice. For life-threatening emergencies, call 112.",
-          "after": [
-            "Related department: Emergency Medicine"
-          ]
+          "after": ["Related department: Emergency Medicine"]
         },
         {
           "id": "",
@@ -5443,9 +5309,7 @@
         {
           "id": "team",
           "heading": "Meet Our Anaesthesiologists in Kochi",
-          "doctors": [
-            "Anaesthesiology"
-          ]
+          "doctors": ["Anaesthesiology"]
         },
         {
           "id": "faq",
@@ -5531,9 +5395,7 @@
     {
       "slug": "ayurveda",
       "name": "Ayurveda",
-      "departments": [
-        "Ayurveda"
-      ],
+      "departments": ["Ayurveda"],
       "seo": {
         "title": "Ayurveda Doctor in Kochi | Back Pain, Postnatal Care and Traditional Therapies at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi",
         "description": "The Department of Ayurveda at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi provides traditional Kerala Ayurvedic consultation, medicines and doctor-supervised therapies within a multi-specialty hospital. Care covers persistent back pain, neck and joint stiffness, stress and poor sl"
@@ -5597,9 +5459,7 @@
             "Questions about Ayurvedic medicines or ongoing therapies, or a need for a second opinion."
           ],
           "note": "Urgent care: Ayurvedic therapies are not meant for emergencies. Seek immediate medical care for sudden severe pain, chest pain, trouble breathing, sudden weakness or a serious injury. For life-threatening emergencies, call 112.",
-          "after": [
-            "Related department: Emergency Medicine"
-          ]
+          "after": ["Related department: Emergency Medicine"]
         },
         {
           "id": "",
@@ -5711,9 +5571,7 @@
         {
           "id": "team",
           "heading": "Meet Our Ayurveda Doctor in Kochi",
-          "doctors": [
-            "Ayurveda"
-          ]
+          "doctors": ["Ayurveda"]
         },
         {
           "id": "faq",
@@ -5787,9 +5645,7 @@
     {
       "slug": "oncology",
       "name": "Oncology",
-      "departments": [
-        "Oncology"
-      ],
+      "departments": ["Oncology"],
       "seo": {
         "title": "Cancer Care and Oncologists in Kochi | Medical, Surgical and Paediatric Oncology at IGCH Kochi",
         "description": "The Department of Oncology at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi provides multidisciplinary cancer care for adults, children and adolescents, covering cancer assessment, treatment planning, medical oncology, surgical oncology and supportive care."
@@ -5853,9 +5709,7 @@
           "paragraphs": [
             "Our oncology specialists provide assessment, treatment planning and cancer management across medical, surgical and paediatric oncology."
           ],
-          "doctors": [
-            "Oncology"
-          ]
+          "doctors": ["Oncology"]
         },
         {
           "id": "",
@@ -6131,9 +5985,7 @@
     {
       "slug": "nephrology",
       "name": "Nephrology",
-      "departments": [
-        "Nephrology"
-      ],
+      "departments": ["Nephrology"],
       "seo": {
         "title": "Nephrologist in Kochi | Kidney Care and Dialysis at IGCH Kochi",
         "description": "The Department of Nephrology at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi diagnoses and treats conditions that affect the kidneys – from early kidney disease to kidney failure and dialysis. The department works closely with the hospital's Dialysis Unit, which has completed more "
@@ -6267,9 +6119,7 @@
         {
           "id": "team",
           "heading": "Meet Our Nephrologist",
-          "doctors": [
-            "Nephrology"
-          ]
+          "doctors": ["Nephrology"]
         },
         {
           "id": "faq",
@@ -6301,9 +6151,7 @@
             },
             {
               "question": "How can I book a nephrology appointment at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi?",
-              "answer": [
-                "Book online through the Book an Appointment page, or call 0484 294 1600."
-              ]
+              "answer": ["Book online through the Book an Appointment page, or call 0484 294 1600."]
             }
           ]
         }
@@ -6319,9 +6167,7 @@
     {
       "slug": "general-surgery",
       "name": "General & Laparoscopic Surgery",
-      "departments": [
-        "General & Laparoscopic Surgery"
-      ],
+      "departments": ["General & Laparoscopic Surgery"],
       "seo": {
         "title": "General & Laparoscopic Surgeon in Kochi | Hernia, Keyhole and GI Surgery at IGCH Kochi",
         "description": "The Department of General and Laparoscopic Surgery at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi treats a wide range of conditions that need surgery – from hernias and piles to gastrointestinal and breast surgery. Wherever it is suitable, our surgeons use laparoscopic (keyhole) s"
@@ -6396,18 +6242,14 @@
           "cards": [
             {
               "title": "Laparoscopic (keyhole) surgery",
-              "paragraphs": [
-                "Minimal access surgery for suitable abdominal conditions."
-              ],
+              "paragraphs": ["Minimal access surgery for suitable abdominal conditions."],
               "items": [],
               "after": [],
               "ctas": []
             },
             {
               "title": "Hernia surgery",
-              "paragraphs": [
-                "Repair of inguinal, umbilical, incisional and complex hernias."
-              ],
+              "paragraphs": ["Repair of inguinal, umbilical, incisional and complex hernias."],
               "items": [],
               "after": [],
               "ctas": []
@@ -6423,9 +6265,7 @@
             },
             {
               "title": "Proctology",
-              "paragraphs": [
-                "Treatment for piles, fissure, fistula and pilonidal sinus."
-              ],
+              "paragraphs": ["Treatment for piles, fissure, fistula and pilonidal sinus."],
               "items": [],
               "after": [],
               "ctas": []
@@ -6450,36 +6290,28 @@
             },
             {
               "title": "Diabetic foot and limb care",
-              "paragraphs": [
-                "Surgical care to treat diabetic foot wounds and save the limb."
-              ],
+              "paragraphs": ["Surgical care to treat diabetic foot wounds and save the limb."],
               "items": [],
               "after": [],
               "ctas": []
             },
             {
               "title": "Varicose vein surgery",
-              "paragraphs": [
-                "Surgery for swollen, painful leg veins."
-              ],
+              "paragraphs": ["Surgery for swollen, painful leg veins."],
               "items": [],
               "after": [],
               "ctas": []
             },
             {
               "title": "Skin and soft tissue surgery",
-              "paragraphs": [
-                "Removal of lumps, cysts and other skin and soft tissue problems."
-              ],
+              "paragraphs": ["Removal of lumps, cysts and other skin and soft tissue problems."],
               "items": [],
               "after": [],
               "ctas": []
             },
             {
               "title": "Paediatric surgery",
-              "paragraphs": [
-                "Surgery for babies and children, by paediatric surgeons."
-              ],
+              "paragraphs": ["Surgery for babies and children, by paediatric surgeons."],
               "items": [],
               "after": [],
               "ctas": []
@@ -6506,9 +6338,7 @@
         {
           "id": "team",
           "heading": "Meet Our General Surgeons",
-          "doctors": [
-            "General & Laparoscopic Surgery"
-          ]
+          "doctors": ["General & Laparoscopic Surgery"]
         },
         {
           "id": "faq",
@@ -6540,9 +6370,7 @@
             },
             {
               "question": "How can I book an appointment with a surgeon at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi?",
-              "answer": [
-                "Book online through the Book an Appointment page, or call 0484 294 1600."
-              ]
+              "answer": ["Book online through the Book an Appointment page, or call 0484 294 1600."]
             }
           ]
         }
@@ -6558,9 +6386,7 @@
     {
       "slug": "psychiatry",
       "name": "Psychiatry",
-      "departments": [
-        "Psychiatry"
-      ],
+      "departments": ["Psychiatry"],
       "seo": {
         "title": "Psychiatrist in Kochi | Mental Health Care at IGCH Kochi",
         "description": "The Department of Psychiatry at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi offers assessment and treatment for mental health concerns in adults, adolescents and children. Care is private, respectful and planned around each person. The team includes psychiatrists with training in "
@@ -6672,9 +6498,7 @@
             },
             {
               "title": "Medicines and follow-up",
-              "paragraphs": [
-                "Where needed, medicines are prescribed and reviewed regularly."
-              ],
+              "paragraphs": ["Where needed, medicines are prescribed and reviewed regularly."],
               "items": [],
               "after": [],
               "ctas": []
@@ -6700,9 +6524,7 @@
         {
           "id": "team",
           "heading": "Meet Our Psychiatrists",
-          "doctors": [
-            "Psychiatry"
-          ]
+          "doctors": ["Psychiatry"]
         },
         {
           "id": "faq",
@@ -6716,9 +6538,7 @@
             },
             {
               "question": "Is my consultation confidential?",
-              "answer": [
-                "Yes. What you discuss with the psychiatrist is kept private."
-              ]
+              "answer": ["Yes. What you discuss with the psychiatrist is kept private."]
             },
             {
               "question": "Will I need to take medicines?",
@@ -6728,15 +6548,11 @@
             },
             {
               "question": "Do you see children and teenagers?",
-              "answer": [
-                "Yes. The department offers child and adolescent psychiatry."
-              ]
+              "answer": ["Yes. The department offers child and adolescent psychiatry."]
             },
             {
               "question": "How can I book a psychiatry appointment at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi?",
-              "answer": [
-                "Book online through the Book an Appointment page, or call 0484 294 1600."
-              ]
+              "answer": ["Book online through the Book an Appointment page, or call 0484 294 1600."]
             }
           ]
         }

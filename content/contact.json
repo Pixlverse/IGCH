@@ -97,7 +97,8 @@
       },
       {
         "label": "OPD",
-        "value": "Monday – Saturday, 7:30 AM – 7:00 PM (timings vary by doctor). No OPD on Sundays."
+        "value": "Monday – Saturday, 7:30 AM – 7:00 PM",
+        "note": "Timings vary by doctor. No OPD on Sundays."
       },
       {
         "label": "Visiting hours",
@@ -109,7 +110,8 @@
       },
       {
         "label": "Email",
-        "value": "igchhospitalcochin@yahoo.com"
+        "value": "igchhospitalcochin@yahoo.com",
+        "href": "mailto:igchhospitalcochin@yahoo.com"
       }
     ]
   },
@@ -156,9 +158,7 @@
           ]
         }
       ],
-      "after": [
-        "Distances are approximate. Travel time depends on traffic."
-      ]
+      "after": ["Distances are approximate. Travel time depends on traffic."]
     }
   ]
 }

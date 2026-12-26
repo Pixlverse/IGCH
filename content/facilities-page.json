@@ -195,9 +195,7 @@
       }
     ],
     "partnersLabel": "Empanelled insurers & TPAs",
-    "partners": [
-      "Ericson Insurance TPA"
-    ],
+    "partners": ["Ericson Insurance TPA"],
     "partnersLink": {
       "label": "See the full list",
       "href": "/facilities/insurance#partners"
@@ -213,16 +211,30 @@
   },
   "canteen": {
     "tag": "Canteen",
-    "heading": "Meals, snacks and refreshments on the Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi campus.",
-    "body": "The hospital canteen serves meals, snacks and refreshments for patients' families, bystanders, visitors and hospital staff, maintaining high standards of cleanliness, food handling and preparation.",
-    "timings": {
-      "eyebrow": "Timings",
-      "title": "[General hours — Breakfast / Lunch / Evening facility]",
-      "note": "Location: [To be provided]"
-    },
-    "link": {
-      "label": "Canteen timings & information →",
-      "href": "/facilities/canteen"
+    "heading": "IGCH Canteen",
+    "body": "The canteen serves meals, snacks and refreshments throughout the day. It is open to patients’ families, bystanders, visitors and hospital staff. The team keeps the canteen clean and follows hygiene standards when handling and preparing food.",
+    "details": {
+      "label": "Canteen timings & information",
+      "locationLabel": "Location",
+      "location": [
+        "Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi",
+        "The canteen is just behind the parking area, in front of the hospital building."
+      ],
+      "timingsLabel": "Timings",
+      "timings": [
+        {
+          "label": "Breakfast",
+          "value": "[To be provided]"
+        },
+        {
+          "label": "Lunch",
+          "value": "[To be provided]"
+        },
+        {
+          "label": "Evening snacks and refreshments",
+          "value": "[To be provided]"
+        }
+      ]
     }
   },
   "cta": {
@@ -356,41 +368,56 @@
       ],
       "cards": [
         {
-          "title": "Patient Waiting Areas",
+          "title": "KOKO Valet Parking",
           "paragraphs": [
-            "Waiting spaces for patients' families and visitors."
-          ]
+            "Time: 8:00 AM–6:00 PM | ₹100 per vehicle",
+            "Use the KOKO app to track your vehicle, see where it’s parked, request its return, choose a delivery location and pay in advance."
+          ],
+          "more": {
+            "label": "More details",
+            "paragraphs": [
+              "Return time: Normally 10 to 20 minutes after requesting your vehicle (may take longer during heavy traffic, bad weather or VIP visits)."
+            ],
+            "itemsLabel": "Important guidelines",
+            "items": [
+              "Remove valuables before handing over your vehicle, or inform KOKO staff.",
+              "Inform staff of any existing scratches, dents, clutch or brake issues before handover.",
+              "Make sure the photo of the staff member, the valuables inside and any existing damage are properly recorded in the KOKO app, and accept the app's terms and conditions to enable insurance protection.",
+              "Do not pay any amount to staff if the payment is not shown in the KOKO app."
+            ],
+            "facts": [
+              {
+                "label": "Regional Manager",
+                "value": "85900 37195",
+                "href": "tel:+918590037195"
+              },
+              {
+                "label": "Marketing Manager",
+                "value": "88480 03251",
+                "href": "tel:+918848003251"
+              }
+            ],
+            "after": [
+              "Contact them immediately if your vehicle is delayed by more than 30 minutes or if you have any service concern."
+            ]
+          }
         },
         {
-          "title": "Parking",
+          "title": "Patient Waiting Areas",
           "paragraphs": [
-            "Valet parking is available for patients and visitors through KOKO Valet Parking.",
-            "Charges: ₹100",
-            "Timings: 8:00 AM – 6:00 PM",
-            "How it works: Track your vehicle's movement and parking location, request your car return and set your delivery location through the KOKO app. You can also pay online in advance through the app.",
-            "Return time: Normally 10 to 20 minutes after requesting your vehicle (may take longer during heavy traffic, bad weather or VIP visits).",
-            "Important guidelines:"
-          ],
-          "items": [
-            "Remove valuables before handing over your vehicle, or inform KOKO staff.",
-            "Inform staff of any existing scratches, dents, clutch or brake issues before handover.",
-            "Make sure the photo of the staff member, the valuables inside and any existing damage are properly recorded in the KOKO app, and accept the app's terms and conditions to enable insurance protection.",
-            "Do not pay any amount to staff if the payment is not shown in the KOKO app."
-          ],
-          "after": [
-            "Support contacts: Regional Manager: 85900 37195 · Marketing Manager: 88480 03251 (contact them immediately if your vehicle is delayed by more than 30 minutes or if you have any service concern)."
+            "IGCH provides comfortable waiting areas for patients’ families and visitors. Drinking water is available nearby. Washrooms are also close to the waiting areas."
           ]
         },
         {
           "title": "Help Desk & Admission Support",
           "paragraphs": [
-            "Assistance with hospital enquiries, department directions and admission procedures."
+            "The help desk is at the hospital’s front office and is open 24 hours. Our team can answer general enquiries and help you find the right department. They can also guide you through the admission process."
           ]
         },
         {
           "title": "Billing & Payment Assistance",
           "paragraphs": [
-            "Guidance on billing, payment procedures and related enquiries."
+            "The billing team can explain the charges on your bill. They can also guide you through the payment process. You can pay in cash, by card or via UPI."
           ]
         }
       ]

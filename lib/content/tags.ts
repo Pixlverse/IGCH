@@ -25,7 +25,6 @@ export const CONTENT_TAGS = [
   'heartCare',
   'dialysis',
   'insurance',
-  'canteen',
   'nursingCollege',
   'departmentPages',
   'booking',

@@ -55,9 +55,7 @@
           "label": "ICU, emergency care and blood storage on the same campus"
         }
       ],
-      "after": [
-        "For dialysis enquiries, contact our team."
-      ]
+      "after": ["For dialysis enquiries, contact our team."]
     },
     {
       "id": "treatments",
@@ -98,9 +96,7 @@
       "paragraphs": [
         "Dialysis care involves more than the treatment itself. At IGCH, our nephrologist, Dr. Bibin Johny (MBBS, MD General Medicine, DM Nephrology), works alongside a team of dialysis nurses, renal dietitians and social workers. Together, they provide medical care, dietary guidance and practical support throughout your treatment."
       ],
-      "doctors": [
-        "Nephrology"
-      ],
+      "doctors": ["Nephrology"],
       "after": [
         "To consult a kidney specialist in Kochi, contact our team for appointment details."
       ]

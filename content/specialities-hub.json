@@ -15,11 +15,11 @@
       }
     ],
     "title": {
-      "before": "Departments and",
-      "accent": "specialities",
-      "after": " at Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi"
+      "before": "Our",
+      "accent": "Specialities",
+      "after": ""
     },
-    "lead": "30+ departments under one roof at our multi-speciality hospital at Kadavanthra. From heart and cancer care to children's health and emergency medicine.",
+    "lead": "Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi, brings together over 30 departments and medical specialities under one roof. From preventive healthcare and routine consultations to advanced treatments and emergency care, our multidisciplinary teams provide comprehensive medical care across all age groups.",
     "search": {
       "label": "What do you need help with?",
       "placeholder": "A condition, treatment or doctor's name",
@@ -52,7 +52,10 @@
         "href": "/doctors?speciality=Psychiatry"
       }
     ],
-    "countLabel": "departments under one roof."
+    "countLabel": "departments under one roof.",
+    "leadMore": [
+      "Our specialities cover cardiac care, cancer care, paediatrics, orthopaedics, neurology, general medicine and more, supporting patients through diagnosis, treatment, recovery and follow-up care."
+    ]
   },
   "steps": [],
   "departments": {
@@ -143,15 +146,7 @@
     "namePlaceholder": "Search by name",
     "dayLabel": "Day",
     "anyDay": "Any day",
-    "days": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday",
-      "Saturday",
-      "Sunday"
-    ],
+    "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
     "buttonLabel": "Find a doctor",
     "resultsLabel": "Doctors found: {count}",
     "emptyText": "No doctors match those filters yet. Try another speciality or call us."

@@ -59,10 +59,8 @@ export function DoctorProfileCard({
       {/* seven fixed rows (empty when unknown) so cards line up across a grid row */}
       <div className="doc-card__body">
         <p className="doc-card__tags">
+          {/* the "featured" flag is for the admin only: it is not shown on the website */}
           <span className="doc-card__dept">{doctor.department}</span>
-          {doctor.highlight && labels.featured && (
-            <span className="doc-card__featured">{labels.featured}</span>
-          )}
         </p>
         <h3>
           {hasProfile ? <SmartLink href={doctor.href}>{doctor.name}</SmartLink> : doctor.name}

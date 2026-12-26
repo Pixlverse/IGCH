@@ -21,6 +21,10 @@ type PageHeroProps = {
   crumbs: Link[]
   title: AccentTitleContent
   lead?: string
+  /** further intro paragraphs, styled like the lead */
+  leadMore?: string[]
+  /** `side`: the lead sits in a column beside the title (short titles, long intros) */
+  leadPlacement?: 'below' | 'side'
   tag?: string
   /** right-hand column (illustration, count card…); omitted = full-width card */
   aside?: ReactNode
@@ -36,24 +40,44 @@ export function PageHero({
   crumbs,
   title,
   lead,
+  leadMore = [],
+  leadPlacement = 'below',
   tag,
   aside,
   layout = 'split',
   side,
   children,
 }: PageHeroProps) {
+  const intro = [lead, ...leadMore].filter(Boolean)
+  const introSide = leadPlacement === 'side' && intro.length > 0
+  const introBlock = intro.length > 0 && (
+    <div className={clsx('page-hero__intro', introSide && 'page-hero__intro--side')}>
+      {intro.map((text) => (
+        <p key={text} className="page-hero__lead">
+          {text}
+        </p>
+      ))}
+    </div>
+  )
   return (
     <section className={clsx('page-hero', aside ? `page-hero--${layout}` : 'page-hero--full')}>
-      <div className={clsx('page-hero__main', side && 'page-hero__main--side')}>
+      <div
+        className={clsx(
+          'page-hero__main',
+          side && 'page-hero__main--side',
+          introSide && 'page-hero__main--intro-side',
+        )}
+      >
         <div className="page-hero__body">
           <Breadcrumbs crumbs={crumbs} />
           {tag && <span className="tag page-hero__tag">{tag}</span>}
           <h1 className="page-hero__title">
             <AccentTitle title={title} />
           </h1>
-          {lead && <p className="page-hero__lead">{lead}</p>}
+          {!introSide && introBlock}
           {children}
         </div>
+        {introSide && introBlock}
         {side}
       </div>
       {aside}

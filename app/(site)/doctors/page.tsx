@@ -41,6 +41,7 @@ export default async function DoctorsPage() {
         crumbs={hero.crumbs}
         title={hero.title}
         lead={hero.lead}
+        leadPlacement={hero.image ? 'below' : 'side'}
         aside={hero.image && <HeroPhoto image={hero.image} />}
       />
       <DoctorDirectory

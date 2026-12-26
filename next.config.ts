@@ -99,6 +99,8 @@ const nextConfig: NextConfig = {
         destination: '/specialities',
         permanent: true,
       })),
+      // the canteen page became a box on the Facilities page
+      { source: '/facilities/canteen', destination: '/facilities#canteen', permanent: true },
       {
         source: '/specialities/pulmonology',
         destination: '/specialities/pulmonary-medicine',

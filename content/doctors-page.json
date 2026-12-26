@@ -19,7 +19,7 @@
       "accent": "count on",
       "after": ""
     },
-    "lead": "Our doctors work across {{departments}} medical and surgical specialities, with one shared commitment: every patient gets the same attention, clear guidance and good care."
+    "lead": "Our doctors work across {{departments}} medical and surgical specialities, with one shared commitment: every patient gets the same attention, clear guidance and good care. We take the time to listen to your concerns and explain your options in simple terms. From your first consultation to your follow-up visits, we are here to support you at every step."
   },
   "directory": {
     "heading": "Find a specialist. Plan your consultation.",
@@ -66,15 +66,7 @@
     "availabilityLabel": "Consultation availability",
     "anyDay": "Any day",
     "todayOption": "Available today",
-    "days": [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday",
-      "Saturday",
-      "Sunday"
-    ],
+    "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
     "resetLabel": "Clear filters",
     "opdNote": "",
     "resultsLabel": "{count} doctors found",

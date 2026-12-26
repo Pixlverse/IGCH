@@ -225,8 +225,8 @@ export const RESOURCES: Resource[] = [
       {
         type: 'checkbox',
         name: 'highlight',
-        label: 'Featured label',
-        help: 'Shows a "Featured" label on the doctor card and profile. Give these doctors a lower order number so they come first in their department.',
+        label: 'Featured label (admin only)',
+        help: 'Marks key doctors for the team. It is not shown on the website. Give these doctors a lower order number so they come first in their department.',
       },
       {
         type: 'checkboxes',

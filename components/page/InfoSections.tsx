@@ -307,6 +307,32 @@ export function InfoSections({
                       )}
                       <Paragraphs items={card.after} />
                       <Facts facts={card.facts} site={site} className="info-card__facts" />
+                      {card.more.label && (
+                        <details className="info-card__more">
+                          <summary>{card.more.label}</summary>
+                          <div className="info-card__more-body">
+                            <Paragraphs items={card.more.paragraphs} />
+                            {card.more.items.length > 0 && (
+                              <>
+                                {card.more.itemsLabel && (
+                                  <h4 className="info-card__more-label">{card.more.itemsLabel}</h4>
+                                )}
+                                <ul className="info-card__list">
+                                  {card.more.items.map((item) => (
+                                    <li key={item}>{item}</li>
+                                  ))}
+                                </ul>
+                              </>
+                            )}
+                            <Facts
+                              facts={card.more.facts}
+                              site={site}
+                              className="info-card__facts info-card__facts--row"
+                            />
+                            <Paragraphs items={card.more.after} />
+                          </div>
+                        </details>
+                      )}
                       <Ctas ctas={card.ctas} site={site} dark={false} />
                     </article>
                   ))}

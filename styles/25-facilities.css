@@ -94,9 +94,9 @@ a.critical__card:hover .critical__link svg { transform: translateX(4px); }
 .tpa-partners .tpa-partners__badge { display: inline-flex; align-items: center; gap: 8px; background: var(--green-soft); color: var(--green); font-weight: 700; }
 
 .fac-canteen {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
   gap: 32px;
   padding: 48px 56px;
   border-radius: var(--radius-lg);
@@ -104,10 +104,22 @@ a.critical__card:hover .critical__link svg { transform: translateX(4px); }
 }
 .fac-canteen .h2 { margin: 16px 0 14px; max-width: 16ch; }
 .fac-canteen p { max-width: 620px; color: var(--ink-2); }
-.fac-canteen__timings { display: grid; gap: 4px; min-width: 280px; padding: 22px 28px; border-radius: var(--radius); background: var(--white); }
-.fac-canteen__timings small { font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #6d4b05; }
-.fac-canteen__timings strong { font-size: 17px; }
-.fac-canteen__timings span { font-size: 13.5px; color: var(--muted); }
+.fac-canteen__details { border-radius: var(--radius); background: var(--white); }
+.fac-canteen__details summary {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  padding: 20px 24px; font-size: 17px; font-weight: 700; cursor: pointer; list-style: none;
+}
+.fac-canteen__details summary::-webkit-details-marker { display: none; }
+.fac-canteen__details summary svg { width: 18px; height: 18px; flex: none; color: #6d4b05; transition: transform .2s; }
+.fac-canteen__details[open] summary svg { transform: rotate(90deg); }
+.fac-canteen__details summary:focus-visible { outline: 3px solid var(--green); outline-offset: 2px; border-radius: var(--radius); }
+.fac-canteen__info { display: grid; gap: 18px; padding: 0 24px 22px; border-top: 1px solid #f1e6c4; padding-top: 18px; }
+.fac-canteen__info h3 { margin-bottom: 6px; font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #6d4b05; }
+.fac-canteen__info p { font-size: 15px; }
+.fac-canteen__info dl { display: grid; gap: 8px; }
+.fac-canteen__info dl > div { display: flex; justify-content: space-between; gap: 16px; font-size: 15px; }
+.fac-canteen__info dt { color: var(--ink-2); }
+.fac-canteen__info dd { font-weight: 600; text-align: right; }
 
 /* PDF content additions */
 .fac-ambulance .fac-ambulance__sub { font-size: 18px; font-weight: 700; color: var(--accent); }
@@ -125,14 +137,12 @@ a.critical__card:hover .critical__link svg { transform: translateX(4px); }
   .fac-ambulance, .fac-dialysis { grid-template-columns: 1fr; }
   .fac-ambulance__art, .fac-dialysis__art { min-height: 240px; }
   .critical, .tpa-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .fac-canteen { flex-direction: column; align-items: flex-start; }
+  .fac-canteen { grid-template-columns: 1fr; }
 }
 @media (max-width: 640px) {
   .critical, .tpa-steps { grid-template-columns: 1fr; }
   .fac-ambulance__body, .fac-dialysis__body, .fac-canteen { padding: 32px 24px; }
-  .fac-canteen__timings { min-width: 0; width: 100%; }
 }
-.fac-canteen__link { margin-top: 18px; }
 
 /* insurance desk phone box */
 .tpa-desk { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 18px; margin-top: var(--gap); padding: 22px 26px; border-radius: var(--radius); background: var(--deep); color: var(--white); }

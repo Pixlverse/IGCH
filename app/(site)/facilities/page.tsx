@@ -227,22 +227,41 @@ export default async function FacilitiesPage() {
       {canteen.heading && (
         <section className="section section--tight" id="canteen">
           <div className="fac-canteen" data-reveal="">
-            <div>
+            <div className="fac-canteen__intro">
               {canteen.tag && <span className="tag tag--white">{canteen.tag}</span>}
               <h2 className="h2 h2--sm">{canteen.heading}</h2>
               <p>{canteen.body}</p>
-              {canteen.link.label && (
-                <Button href={canteen.link.href} variant="dark" className="fac-canteen__link">
-                  {canteen.link.label}
-                </Button>
-              )}
             </div>
-            {canteen.timings.title && (
-              <div className="fac-canteen__timings">
-                <small>{canteen.timings.eyebrow}</small>
-                <strong>{canteen.timings.title}</strong>
-                <span>{canteen.timings.note}</span>
-              </div>
+            {canteen.details.label && (
+              <details className="fac-canteen__details">
+                <summary>
+                  {canteen.details.label}
+                  <Icon name="arrow" />
+                </summary>
+                <div className="fac-canteen__info">
+                  {canteen.details.location.length > 0 && (
+                    <div>
+                      <h3>{canteen.details.locationLabel}</h3>
+                      {canteen.details.location.map((line) => (
+                        <p key={line}>{line}</p>
+                      ))}
+                    </div>
+                  )}
+                  {canteen.details.timings.length > 0 && (
+                    <div>
+                      <h3>{canteen.details.timingsLabel}</h3>
+                      <dl>
+                        {canteen.details.timings.map((row) => (
+                          <div key={row.label}>
+                            <dt>{row.label}</dt>
+                            <dd>{row.value}</dd>
+                          </div>
+                        ))}
+                      </dl>
+                    </div>
+                  )}
+                </div>
+              </details>
             )}
           </div>
         </section>

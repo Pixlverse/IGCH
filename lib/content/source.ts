@@ -2,7 +2,6 @@ import 'server-only'
 
 import about from '@/content/about.json'
 import booking from '@/content/booking.json'
-import canteen from '@/content/canteen.json'
 import careers from '@/content/careers.json'
 import centres from '@/content/centres.json'
 import contact from '@/content/contact.json'
@@ -68,7 +67,6 @@ const COPY_DOCUMENTS = {
   heartCare,
   dialysis,
   insurance,
-  canteen,
   nursingCollege,
   departmentPages,
   booking,

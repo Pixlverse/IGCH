@@ -78,7 +78,7 @@
         },
         {
           "label": "Canteen",
-          "href": "/facilities/canteen"
+          "href": "/facilities#canteen"
         }
       ]
     },
@@ -185,7 +185,7 @@
         },
         {
           "label": "Canteen",
-          "href": "/facilities/canteen"
+          "href": "/facilities#canteen"
         }
       ]
     },

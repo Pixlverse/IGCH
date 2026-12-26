@@ -584,6 +584,15 @@ export const InfoSectionSchema = z.object({
       after: list(z.string()),
       facts: facts(),
       ctas: ctas(),
+      /** extra detail behind a "More details" toggle */
+      more: obj({
+        label: str(),
+        paragraphs: list(z.string()),
+        itemsLabel: str(),
+        items: list(z.string()),
+        facts: facts(),
+        after: list(z.string()),
+      }),
     }),
   ),
   /** doctor cards for these departments (matched against the doctor's speciality) */
@@ -599,7 +608,7 @@ const infoSections = () => list(InfoSectionSchema)
 
 /**
  * A standalone service page (Centre for Advanced Heart Care, Dialysis, Insurance,
- * Canteen, College of Nursing): hero, then text sections, then a closing band.
+ * College of Nursing): hero, then text sections, then a closing band.
  */
 const servicePageShape = () => ({
   seo: seo(),
@@ -684,7 +693,8 @@ export const ContactPageSchema = obj({
     mapQuery: str(),
     directionsLabel: str(),
     hoursTitle: str(),
-    hours: list(z.object({ label: str(), value: str() })),
+    /** `note`: smaller line under the value; `href`: makes the value a link (email) */
+    hours: list(z.object({ label: str(), value: str(), note: str(), href: str() })),
   }),
   /** text sections between the map and the form (how to reach us, parking) */
   sections: infoSections(),
@@ -822,6 +832,8 @@ export const SpecialitiesHubSchema = obj({
     crumbs: crumbs(),
     title: accentTitle(),
     lead: str(),
+    /** further intro paragraphs after the lead */
+    leadMore: list(z.string()),
     search: obj({ label: str(), placeholder: str(), buttonLabel: str(), emptyText: str() }),
     chips: list(LinkSchema),
     countLabel: str(),
@@ -957,8 +969,14 @@ export const FacilitiesPageSchema = obj({
     tag: str(),
     heading: str(),
     body: str(),
-    timings: obj({ eyebrow: str(), title: str(), note: str() }),
-    link: link(),
+    /** "Canteen timings & information": opens to show the location and timings */
+    details: obj({
+      label: str(),
+      locationLabel: str(),
+      location: list(z.string()),
+      timingsLabel: str(),
+      timings: list(z.object({ label: str(), value: str() })),
+    }),
   }),
   /** text sections after the canteen */
   more: infoSections(),

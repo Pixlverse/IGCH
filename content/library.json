@@ -208,9 +208,7 @@
       "tone": "dark",
       "eyebrow": "Notice",
       "heading": "Free breast cancer screening every Thursday at IGCH.",
-      "paragraphs": [
-        "[Who can attend, times, how to register.]"
-      ],
+      "paragraphs": ["[Who can attend, times, how to register.]"],
       "ctas": [
         {
           "label": "Learn about free screening",
@@ -228,21 +226,15 @@
       "cards": [
         {
           "title": "Dermatology",
-          "paragraphs": [
-            "Consult a dermatologist in Kochi for skin, hair and nail conditions."
-          ]
+          "paragraphs": ["Consult a dermatologist in Kochi for skin, hair and nail conditions."]
         },
         {
           "title": "Psychiatry",
-          "paragraphs": [
-            "Find psychiatric care and support for mental health concerns."
-          ]
+          "paragraphs": ["Find psychiatric care and support for mental health concerns."]
         },
         {
           "title": "Centre for Advanced Heart Care",
-          "paragraphs": [
-            "Explore cardiology services and specialist consultations."
-          ],
+          "paragraphs": ["Explore cardiology services and specialist consultations."],
           "ctas": [
             {
               "label": "Centre for Advanced Heart Care",
@@ -253,15 +245,11 @@
         },
         {
           "title": "Obstetrics & Gynaecology",
-          "paragraphs": [
-            "Find gynaecology care and women's health services."
-          ]
+          "paragraphs": ["Find gynaecology care and women's health services."]
         },
         {
           "title": "Oncology",
-          "paragraphs": [
-            "Learn about cancer diagnosis and treatment options."
-          ],
+          "paragraphs": ["Learn about cancer diagnosis and treatment options."],
           "ctas": [
             {
               "label": "Oncology",
@@ -278,21 +266,15 @@
         },
         {
           "title": "Dialysis Unit",
-          "paragraphs": [
-            "Learn about dialysis services at our dialysis centre in Kochi."
-          ]
+          "paragraphs": ["Learn about dialysis services at our dialysis centre in Kochi."]
         },
         {
           "title": "Nephrology",
-          "paragraphs": [
-            "Explore kidney care and consultations with a kidney specialist in Kochi."
-          ]
+          "paragraphs": ["Explore kidney care and consultations with a kidney specialist in Kochi."]
         },
         {
           "title": "Paediatrics",
-          "paragraphs": [
-            "Consult a paediatrician in Kochi for your child's healthcare needs."
-          ]
+          "paragraphs": ["Consult a paediatrician in Kochi for your child's healthcare needs."]
         }
       ],
       "ctas": [

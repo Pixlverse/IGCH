@@ -83,7 +83,26 @@ export default async function ContactPage() {
                   {visit.hours.map((row) => (
                     <div key={row.label}>
                       <dt>{row.label}</dt>
-                      <dd>{row.value}</dd>
+                      <dd>
+                        {row.href ? (
+                          <a href={row.href}>
+                            {/* a long email may wrap only after the @ */}
+                            {row.value.split('@').map((part, i) => (
+                              <span key={i}>
+                                {i > 0 && (
+                                  <>
+                                    @<wbr />
+                                  </>
+                                )}
+                                {part}
+                              </span>
+                            ))}
+                          </a>
+                        ) : (
+                          row.value
+                        )}
+                        {row.note && <small>{row.note}</small>}
+                      </dd>
                     </div>
                   ))}
                 </dl>

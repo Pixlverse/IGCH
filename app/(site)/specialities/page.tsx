@@ -35,6 +35,7 @@ export default async function SpecialitiesPage() {
         crumbs={hero.crumbs}
         title={hero.title}
         lead={hero.lead}
+        leadMore={hero.leadMore}
         aside={
           hero.image && (
             <HeroPhoto image={hero.image}>

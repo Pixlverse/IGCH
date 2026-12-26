@@ -28,7 +28,10 @@ export function Story({ story }: { story: AboutPage['story'] }) {
           <ol className="timeline">
             {story.timeline.map((step) => (
               <li key={step.title}>
-                {step.year && <span className="timeline__year">{step.year}</span>}
+                {/* the year column stays even when empty, so the text never shifts into it */}
+                <span className="timeline__year" aria-hidden={step.year ? undefined : true}>
+                  {step.year}
+                </span>
                 <div>
                   <h3>{step.title}</h3>
                   <p>{step.body}</p>

@@ -63,7 +63,6 @@ const COPY_SCHEMAS = {
   heartCare: ServicePageSchema,
   dialysis: ServicePageSchema,
   insurance: ServicePageSchema,
-  canteen: ServicePageSchema,
   nursingCollege: ServicePageSchema,
   departmentPages: DepartmentPagesSchema,
   booking: BookingPageSchema,
@@ -131,7 +130,6 @@ export const SERVICE_PAGES = {
   heartCare: '/specialities/advanced-heart-care',
   dialysis: '/facilities/dialysis',
   insurance: '/facilities/insurance',
-  canteen: '/facilities/canteen',
   nursingCollege: '/college-of-nursing',
 } as const
 export type ServicePageKey = keyof typeof SERVICE_PAGES
