@@ -5,7 +5,7 @@
   },
   "hero": {
     "image": {
-      "src": "/images/dialysis.jpg",
+      "src": "/images/dialysis.webp",
       "alt": "Dialysis machine beside a treatment chair",
       "width": 1000,
       "height": 1500
@@ -47,7 +47,7 @@
           "label": "haemodialysis sessions completed"
         },
         {
-          "value": "{{free-dialysis.number}}",
+          "value": "{{free-dialysis}}",
           "label": "sessions provided free"
         },
         {

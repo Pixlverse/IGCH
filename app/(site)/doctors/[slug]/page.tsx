@@ -14,6 +14,7 @@ import { Initials } from '@/components/ui/Initials'
 import { getDoctor, getDoctorsPage, getLibrary, getSiteSettings } from '@/lib/content'
 import { searchKey } from '@/lib/content/format'
 import { buildPageMetadata } from '@/lib/seo'
+import { authorHref } from '@/lib/content/library'
 
 type Props = { params: Promise<{ slug: string }> }
 
@@ -99,7 +100,7 @@ async function Profile({ params }: Props) {
                 <dd>{fact.value}</dd>
               </div>
             ))}
-            {card.opd && (
+            {card.opd && !doctor.hideOpd && (
               <div className="profile-hero__opd">
                 <dt>{card.opd}</dt>
                 <dd>{hasOpd ? <OpdSchedule doctor={doctor} /> : card.opdFallback}</dd>
@@ -115,11 +116,7 @@ async function Profile({ params }: Props) {
             {/* only when the doctor has articles here or a blog of their own */}
             {profile.blogsLabel && (blogCount > 0 || doctor.blogUrl) && (
               <Button
-                href={
-                  blogCount > 0
-                    ? `/wellness-library?doctor=${encodeURIComponent(doctor.name)}`
-                    : doctor.blogUrl
-                }
+                href={blogCount > 0 ? authorHref(doctor.name) : doctor.blogUrl}
                 variant="dark"
               >
                 {profile.blogsLabel}

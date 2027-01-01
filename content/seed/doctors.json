@@ -12,7 +12,7 @@
     "order": 1,
     "published": true,
     "image": {
-      "src": "/images/gangadharan.jpg",
+      "src": "/images/gangadharan.webp",
       "alt": "Portrait of Dr. V.P. Gangadharan",
       "width": 660,
       "height": 570
@@ -64,7 +64,7 @@
     "order": 2,
     "published": true,
     "image": {
-      "src": "/images/doctors/anupama.png",
+      "src": "/images/doctors/anupama.webp",
       "alt": "Portrait of Dr. Anupama Gopalakrishna Bhakthan",
       "width": 650,
       "height": 570
@@ -143,7 +143,7 @@
     "order": 4,
     "published": true,
     "image": {
-      "src": "/images/jojo.jpg",
+      "src": "/images/jojo.webp",
       "alt": "Portrait of Dr. Jojo V. Joseph",
       "width": 660,
       "height": 570
@@ -228,7 +228,7 @@
     "order": 6,
     "published": true,
     "image": {
-      "src": "/images/nigil.jpg",
+      "src": "/images/nigil.webp",
       "alt": "Portrait of Dr. Nigil Cletus",
       "width": 660,
       "height": 570
@@ -320,7 +320,7 @@
     "order": 8,
     "published": true,
     "image": {
-      "src": "/images/george.jpg",
+      "src": "/images/george.webp",
       "alt": "Portrait of Dr. George J. Valooran",
       "width": 660,
       "height": 570
@@ -385,7 +385,14 @@
     "approach": [],
     "community": [],
     "beyond": [],
-    "timings": ""
+    "timings": "",
+    "hideOpd": true,
+    "image": {
+      "src": "/images/doctors/geo-paul-c.webp",
+      "alt": "Portrait of Dr. Geo Paul C.",
+      "width": 818,
+      "height": 900
+    }
   },
   {
     "name": "Dr. Abhirami S. Kumar",
@@ -480,7 +487,7 @@
     "order": 12,
     "published": true,
     "image": {
-      "src": "/images/doctors/john.png",
+      "src": "/images/doctors/john.webp",
       "alt": "Portrait of Dr. John K. Alexander",
       "width": 660,
       "height": 570
@@ -550,7 +557,7 @@
     "order": 14,
     "published": true,
     "image": {
-      "src": "/images/doctors/baiju.png",
+      "src": "/images/doctors/baiju.webp",
       "alt": "Portrait of Dr. Baiju V.",
       "width": 660,
       "height": 570
@@ -597,7 +604,7 @@
     "order": 15,
     "published": true,
     "image": {
-      "src": "/images/doctors/mary-george.jpg",
+      "src": "/images/doctors/mary-george.webp",
       "alt": "Portrait of Dr. Mary George",
       "width": 413,
       "height": 531
@@ -645,7 +652,7 @@
     "order": 16,
     "published": true,
     "image": {
-      "src": "/images/doctors/ebin.png",
+      "src": "/images/doctors/ebin.webp",
       "alt": "Portrait of Dr. Ebin Thomas",
       "width": 660,
       "height": 570
@@ -699,7 +706,7 @@
     "order": 17,
     "published": true,
     "image": {
-      "src": "/images/doctors/bibin.png",
+      "src": "/images/doctors/bibin.webp",
       "alt": "Portrait of Dr. Bibin Johny",
       "width": 660,
       "height": 570
@@ -745,7 +752,7 @@
     "order": 18,
     "published": true,
     "image": {
-      "src": "/images/doctors/ic-benjamin.jpg",
+      "src": "/images/doctors/ic-benjamin.webp",
       "alt": "Portrait of Dr. I.C. Benjamin",
       "width": 660,
       "height": 990
@@ -795,7 +802,7 @@
     "order": 19,
     "published": true,
     "image": {
-      "src": "/images/doctors/biren.png",
+      "src": "/images/doctors/biren.webp",
       "alt": "Portrait of Dr. Biren J. Thoompunkal",
       "width": 660,
       "height": 570
@@ -975,7 +982,7 @@
     "order": 23,
     "published": true,
     "image": {
-      "src": "/images/doctors/megha.png",
+      "src": "/images/doctors/megha.webp",
       "alt": "Portrait of Dr. Megha Isac",
       "width": 660,
       "height": 570
@@ -1024,7 +1031,7 @@
     "order": 24,
     "published": true,
     "image": {
-      "src": "/images/doctors/narayanan.png",
+      "src": "/images/doctors/narayanan.webp",
       "alt": "Portrait of Dr. N. Hari Mohan",
       "width": 660,
       "height": 570
@@ -1074,7 +1081,7 @@
     "order": 25,
     "published": true,
     "image": {
-      "src": "/images/doctors/sachidanandan.png",
+      "src": "/images/doctors/sachidanandan.webp",
       "alt": "Portrait of Dr. S. Sachidananda Kamath",
       "width": 660,
       "height": 570
@@ -1124,7 +1131,7 @@
     "order": 26,
     "published": true,
     "image": {
-      "src": "/images/doctors/antony.png",
+      "src": "/images/doctors/antony.webp",
       "alt": "Portrait of Dr. Antony Clement",
       "width": 660,
       "height": 570
@@ -1203,7 +1210,7 @@
     "community": [],
     "beyond": [],
     "image": {
-      "src": "/images/doctors/ashrin.jpg",
+      "src": "/images/doctors/ashrin.webp",
       "alt": "Portrait of Dr. Ashrin A. Naushad",
       "width": 660,
       "height": 880
@@ -1219,7 +1226,7 @@
     "order": 28,
     "published": true,
     "image": {
-      "src": "/images/doctors/abraham.png",
+      "src": "/images/doctors/abraham.webp",
       "alt": "Portrait of Dr. Abraham K. Paul",
       "width": 660,
       "height": 570
@@ -1264,7 +1271,7 @@
     "order": 29,
     "published": true,
     "image": {
-      "src": "/images/doctors/mohan.png",
+      "src": "/images/doctors/mohan.webp",
       "alt": "Portrait of Dr. S.R. Mohan",
       "width": 660,
       "height": 570
@@ -1313,7 +1320,7 @@
     "order": 30,
     "published": true,
     "image": {
-      "src": "/images/doctors/binil.png",
+      "src": "/images/doctors/binil.webp",
       "alt": "Portrait of Dr. Binil Kesavan Babu",
       "width": 660,
       "height": 570
@@ -1362,7 +1369,7 @@
     "order": 31,
     "published": true,
     "image": {
-      "src": "/images/doctors/sivaprakash.png",
+      "src": "/images/doctors/sivaprakash.webp",
       "alt": "Portrait of Dr. Sivaprakash S. Pillai",
       "width": 660,
       "height": 570
@@ -1466,6 +1473,49 @@
     "beyond": []
   },
   {
+    "name": "Dr. George Taliat",
+    "department": "Plastic Surgery",
+    "qualifications": "MBBS, MS, MCh (Plastic Surgery)",
+    "featured": false,
+    "days": [],
+    "href": "#",
+    "order": 34,
+    "published": true,
+    "highlight": false,
+    "slug": "dr-george-taliat",
+    "title": "Consultant, Plastic, Reconstructive & Aesthetic Surgery (On call)",
+    "designation": "",
+    "experience": "8 years",
+    "languages": "Malayalam, English, Hindi",
+    "timings": "On call",
+    "intro": [
+      "Dr. George Taliat is a plastic, reconstructive and aesthetic surgeon available on call at IGCH. He completed his MCh in Plastic Surgery at M.S. Ramaiah Medical College, Bengaluru, and trained in reconstructive microsurgery at Chang Gung Memorial Hospital, Taiwan. His work covers reconstruction after trauma and cancer, breast reconstruction, lymphoedema surgery, hand surgery and aesthetic procedures."
+    ],
+    "overview": [],
+    "education": [
+      "Qualifications\n- MBBS (Father Muller Medical College, Mangaluru, 2014)\n- MS (2015)\n- MCh Plastic Surgery (M.S. Ramaiah Medical College, Bengaluru, 2019–2022)\n- Fellowship and MSc in Reconstructive Microsurgery (Chang Gung Memorial Hospital, Taiwan)",
+      "Training & certifications\n- International training at Chang Gung Memorial Hospital, Taiwan, and Shandong Provincial Hospital, China\n- DOH-qualified Specialist in Plastic, Reconstructive & Aesthetic Surgery"
+    ],
+    "journey": [
+      "- Senior Resident, Father Muller Medical College, Mangaluru (2018–2019)\n- Senior Resident, M.S. Ramaiah Medical College, Bengaluru (2019–2022)\n- Senior Specialist (2022–2024), Associate Consultant (2024–2025) and Consultant (2025 – present), Plastic, Reconstructive & Aesthetic Surgery, Aster Medcity, Kochi"
+    ],
+    "expertise": [],
+    "interests": [
+      "- Free flap reconstruction for head and neck, breast and limb defects\n- Lymphoedema surgery, including supermicrosurgical LVA\n- Hand and finger reconstruction\n- Breast reconstruction (implant and autologous)\n- Acute trauma and complex soft-tissue reconstruction\n- Body contouring\n- Hair restoration, including hair transplant"
+    ],
+    "achievements": [],
+    "research": [
+      "- First-author publications in Plastic and Reconstructive Surgery\n- International presentations"
+    ],
+    "memberships": [],
+    "awards": [
+      "- Co-ordinator, Aster Lymphedema Clinic"
+    ],
+    "approach": [],
+    "community": [],
+    "beyond": []
+  },
+  {
     "name": "Dr. Nitya Cherukavil",
     "department": "Obstetrics & Gynaecology",
     "qualifications": "MBBS, DGO, DNB (Obst. & Gynaec.)",
@@ -1479,10 +1529,10 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 34,
+    "order": 35,
     "published": true,
     "image": {
-      "src": "/images/doctors/nitya.png",
+      "src": "/images/doctors/nitya.webp",
       "alt": "Portrait of Dr. Nitya Cherukavil",
       "width": 660,
       "height": 570
@@ -1530,10 +1580,10 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 35,
+    "order": 36,
     "published": true,
     "image": {
-      "src": "/images/doctors/zubaida.png",
+      "src": "/images/doctors/zubaida.webp",
       "alt": "Portrait of Dr. Zubaida Sayeed",
       "width": 660,
       "height": 570
@@ -1584,7 +1634,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 36,
+    "order": 37,
     "published": true,
     "slug": "dr-ann-george",
     "title": "Consultant Gynaecologist",
@@ -1624,10 +1674,10 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 37,
+    "order": 38,
     "published": true,
     "image": {
-      "src": "/images/doctors/nitheesh.png",
+      "src": "/images/doctors/nitheesh.webp",
       "alt": "Portrait of Dr. M.B. Nitheesh",
       "width": 660,
       "height": 570
@@ -1675,7 +1725,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 38,
+    "order": 39,
     "published": true,
     "slug": "dr-saj-sreejesh",
     "title": "Consultant Orthopaedic Surgeon",
@@ -1719,10 +1769,10 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 39,
+    "order": 40,
     "published": true,
     "image": {
-      "src": "/images/doctors/mammen.png",
+      "src": "/images/doctors/mammen.webp",
       "alt": "Portrait of Dr. Mammen Alexander",
       "width": 660,
       "height": 570
@@ -1760,7 +1810,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 40,
+    "order": 41,
     "published": true,
     "highlight": false,
     "slug": "dr-praveen-kumar-k-s",
@@ -1800,7 +1850,7 @@
       "Thursday"
     ],
     "href": "#",
-    "order": 41,
+    "order": 42,
     "published": true,
     "slug": "dr-sajo-k-g",
     "title": "Senior Consultant, ENT, Head & Neck Surgeon",
@@ -1844,10 +1894,10 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 42,
+    "order": 43,
     "published": true,
     "image": {
-      "src": "/images/doctors/melwin.png",
+      "src": "/images/doctors/melwin.webp",
       "alt": "Portrait of Dr. Melwin Tom",
       "width": 660,
       "height": 570
@@ -1896,10 +1946,10 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 43,
+    "order": 44,
     "published": true,
     "image": {
-      "src": "/images/doctors/sachin.png",
+      "src": "/images/doctors/sachin.webp",
       "alt": "Portrait of Dr. Sachin Suresh",
       "width": 660,
       "height": 570
@@ -1944,10 +1994,10 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 44,
+    "order": 45,
     "published": true,
     "image": {
-      "src": "/images/doctors/aleyamma.png",
+      "src": "/images/doctors/aleyamma.webp",
       "alt": "Portrait of Dr. Aleyamma Thomas",
       "width": 660,
       "height": 570
@@ -1991,10 +2041,10 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 45,
+    "order": 46,
     "published": true,
     "image": {
-      "src": "/images/doctors/elizabeth.png",
+      "src": "/images/doctors/elizabeth.webp",
       "alt": "Portrait of Dr. Elizabeth K. Paul",
       "width": 660,
       "height": 570
@@ -2039,10 +2089,10 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 46,
+    "order": 47,
     "published": true,
     "image": {
-      "src": "/images/doctors/paul.jpeg",
+      "src": "/images/doctors/paul.webp",
       "alt": "Portrait of Prof. Dr. V.I. Paul",
       "width": 660,
       "height": 570
@@ -2089,10 +2139,10 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 47,
+    "order": 48,
     "published": true,
     "image": {
-      "src": "/images/doctors/sageer.png",
+      "src": "/images/doctors/sageer.webp",
       "alt": "Portrait of Dr. Mohamed Sageer",
       "width": 660,
       "height": 570
@@ -2127,17 +2177,41 @@
     "beyond": []
   },
   {
-    "name": "Dr. Shedin Bharathan",
+    "name": "Dr. T. P. Shedin Bharathan",
     "department": "Anaesthesiology",
-    "qualifications": "",
+    "qualifications": "MBBS, DA, M.Med (Family Medicine), Fellowship in Critical Care Medicine",
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 48,
+    "order": 49,
     "published": true,
     "slug": "dr-shedin-bharathan",
     "timings": "",
-    "highlight": true
+    "highlight": true,
+    "hideOpd": true,
+    "title": "Lead Consultant – Anaesthesia & Critical Care",
+    "designation": "",
+    "experience": "14+ years",
+    "languages": "Malayalam, English, Hindi, Tamil, Kannada",
+    "intro": [
+      "Dr. T. P. Shedin Bharathan is the Lead Consultant and In-charge of the Department of Anaesthesia and Critical Care at IGCH. He has over 14 years of clinical experience, including more than 6.5 years in anaesthesia and critical care. His clinical leadership focuses on safe, evidence-based anaesthesia, perioperative care, critical care service development and clinical governance."
+    ],
+    "education": [
+      "Qualifications\n- MBBS (Universal College of Medical Sciences, Tribhuvan University, Nepal, 2011)\n- M.Med Family Medicine (Christian Medical College, Vellore, 2015)\n- Diploma in Anaesthesiology (DA) (Kasturba Medical College, MAHE, Mangalore, 2020)\n- Fellowship Level Program in Critical Care Medicine (Aster Health Academy, in association with Sri Ramachandra Medical Centre, 2026)",
+      "Certifications\n- Advanced Cardiovascular Life Support (ACLS)\n- Immediate Trauma Life Support (ITLS)"
+    ],
+    "journey": [
+      "- Junior Doctor – Medicine; Resident Medical Officer; Junior Doctor – Neurology and Family Medicine, Christian Fellowship Hospital, St. Martin De Porres Hospital, V.S.M. Hospital and Believers Church Medical College Hospital (Nov 2012 – Apr 2018)\n- Junior Resident – Anaesthesiology, Kasturba Medical College, Mangalore (May 2018 – May 2020)\n- Specialist Medical Officer – Anaesthesia & Critical Care, PVS Government COVID Apex Centre, Ernakulam (Sep 2020 – 2022)\n- Lead – Anaesthesia & Critical Care, Kinder Hospitals, Kochi (2022 – 2025)\n- Lead Consultant – Anaesthesia & Critical Care, Indira Gandhi Co-operative Hospital (IGCH), Kochi (2024 – present)\n- Locum Consultant – Anaesthesia and Critical Care, Sree Sudheendra Medical Mission Hospital, Ernakulam (present)"
+    ],
+    "interests": [
+      "- Advanced vascular access (CVAD: CICC, FICC, PICC; PVAD: SPC, LPC, Midline)\n- Obstetric anaesthesia and labour analgesia\n- Difficult airway management\n- High-risk anaesthesia\n- Thoracic anaesthesia and regional blocks\n- Mechanical ventilation\n- Perioperative optimisation\n- ICU quality improvement and infection prevention"
+    ],
+    "achievements": [
+      "- At IGCH, implemented an Infusion Management Team, standardised infusion protocols and advanced vascular access pathways, including ultrasound- and fluoroscopy-guided catheter placement\n- Executive Director – Innovation and Technology, and Core Member since inception, Hopebridge Anaesthesia & Critical Care Services, a multi-hospital anaesthesia and critical care service provider in Kochi\n- Led development of structured anaesthesia and critical care services across partner hospitals; contributed to clinical protocols, standardised documentation, quality improvement and cost-analysis frameworks\n- At Kinder Hospitals, introduced labour epidural protocols associated with a reported 300% increase in labour epidural uptake, and introduced walking epidural services\n- Contributed to Smart ICU concepts, tele-critical care models, NABH quality processes, ICU and anaesthesia manuals, and clinical governance initiatives\n- Clinical experience includes complex and high-risk anaesthesia, obstetric emergencies, thoracic anaesthesia, difficult airway management and critical care of ventilated patients\n- Faculty / trainer in mechanical ventilation, cardiac resuscitation, critical care and anaesthesia technician education\n- Completed the Fellowship Level Program in Critical Care Medicine through Aster Health Academy (17 June 2026; 34.6 CPD hours)"
+    ],
+    "memberships": [
+      "- Indian Medical Association (IMA), Life Member"
+    ]
   },
   {
     "name": "Dr. Gayathri V. Menon",
@@ -2146,7 +2220,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 49,
+    "order": 50,
     "published": true,
     "highlight": false,
     "slug": "dr-gayathri-v-menon",
@@ -2172,7 +2246,8 @@
     "awards": [],
     "approach": [],
     "community": [],
-    "beyond": []
+    "beyond": [],
+    "hideOpd": true
   },
   {
     "name": "Dr. Naveena S.S.",
@@ -2181,7 +2256,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 50,
+    "order": 51,
     "published": true,
     "highlight": false,
     "slug": "dr-naveena-s-s",
@@ -2209,7 +2284,8 @@
     "awards": [],
     "approach": [],
     "community": [],
-    "beyond": []
+    "beyond": [],
+    "hideOpd": true
   },
   {
     "name": "Dr. Aleena Paul",
@@ -2218,7 +2294,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 51,
+    "order": 52,
     "published": true,
     "highlight": false,
     "slug": "dr-aleena-paul",
@@ -2244,7 +2320,8 @@
     "awards": [],
     "approach": [],
     "community": [],
-    "beyond": []
+    "beyond": [],
+    "hideOpd": true
   },
   {
     "name": "Dr. Dona Jose",
@@ -2253,7 +2330,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 52,
+    "order": 53,
     "published": true,
     "highlight": false,
     "slug": "dr-dona-jose",
@@ -2279,7 +2356,8 @@
     "awards": [],
     "approach": [],
     "community": [],
-    "beyond": []
+    "beyond": [],
+    "hideOpd": true
   },
   {
     "name": "Dr. Rajeev Anand",
@@ -2288,7 +2366,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 53,
+    "order": 54,
     "published": true,
     "slug": "dr-rajeev-anand",
     "highlight": true,
@@ -2331,7 +2409,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 54,
+    "order": 55,
     "published": true,
     "slug": "dr-sheen-maria-james",
     "highlight": true,
@@ -2375,7 +2453,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 55,
+    "order": 56,
     "published": true,
     "slug": "dr-archana-ramachandran",
     "highlight": true,
@@ -2410,7 +2488,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 56,
+    "order": 57,
     "published": true,
     "slug": "dr-vignesh-s",
     "highlight": true,
@@ -2456,10 +2534,10 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 57,
+    "order": 58,
     "published": true,
     "image": {
-      "src": "/images/doctors/nithinkailash.png",
+      "src": "/images/doctors/nithinkailash.webp",
       "alt": "Portrait of Dr. Nithin Kailash",
       "width": 660,
       "height": 570
@@ -2503,11 +2581,17 @@
       "Friday"
     ],
     "href": "#",
-    "order": 58,
+    "order": 59,
     "published": true,
     "slug": "dr-ajay-shanker",
     "timings": "Mon–Fri, 4:00 PM – 7:00 PM",
-    "highlight": false
+    "highlight": false,
+    "image": {
+      "src": "/images/doctors/ajay-shanker.webp",
+      "alt": "Portrait of Dr. Ajay Shanker",
+      "width": 900,
+      "height": 900
+    }
   },
   {
     "name": "Dr. Miriyam Joseph",
@@ -2522,10 +2606,10 @@
       "Friday"
     ],
     "href": "#",
-    "order": 59,
+    "order": 60,
     "published": true,
     "image": {
-      "src": "/images/doctors/miriyam-joseph.jpg",
+      "src": "/images/doctors/miriyam-joseph.webp",
       "alt": "Portrait of Dr. Miriyam Joseph",
       "width": 660,
       "height": 746
@@ -2570,10 +2654,10 @@
       "Thursday"
     ],
     "href": "#",
-    "order": 60,
+    "order": 61,
     "published": true,
     "image": {
-      "src": "/images/doctors/bavij.png",
+      "src": "/images/doctors/bavij.webp",
       "alt": "Portrait of Dr. Bhavij Balan",
       "width": 660,
       "height": 570
@@ -2619,7 +2703,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 61,
+    "order": 62,
     "published": true,
     "slug": "dr-beena-k-t",
     "timings": "Mon–Sat, 11:00 AM – 1:00 PM and 2:00 PM – 4:00 PM (no OPD on Sunday)",
@@ -2637,7 +2721,13 @@
     ],
     "journey": [
       "- Department of Ayurveda, Indira Gandhi Co-operative Hospital, Kochi (since 2008)\n- The Arya Vaidya Pharmacy (Coimbatore), Ernakulam Branch (2006 – 2008)\n- The Arya Vaidya Chikitsalayam and Research Institute, Coimbatore (2004 – 2006)"
-    ]
+    ],
+    "image": {
+      "src": "/images/doctors/beena-k-t.webp",
+      "alt": "Portrait of Dr. Beena K. T.",
+      "width": 360,
+      "height": 360
+    }
   },
   {
     "name": "Dr. Asha Mathew",
@@ -2646,10 +2736,10 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 62,
+    "order": 63,
     "published": true,
     "image": {
-      "src": "/images/doctors/asha.png",
+      "src": "/images/doctors/asha.webp",
       "alt": "Portrait of Dr. Asha Mathew",
       "width": 660,
       "height": 570
@@ -2688,7 +2778,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 63,
+    "order": 64,
     "published": true,
     "slug": "dr-haseena-muhammed",
     "title": "Director Board Member · In charge, Emergency Department",
@@ -2718,7 +2808,7 @@
     "community": [],
     "beyond": [],
     "image": {
-      "src": "/images/doctors/haseena.jpg",
+      "src": "/images/doctors/haseena.webp",
       "alt": "Portrait of Dr. Haseena Muhammed",
       "width": 413,
       "height": 520
@@ -2731,7 +2821,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 64,
+    "order": 65,
     "published": true,
     "slug": "dr-megha-sajeendran",
     "title": "Consultant, Emergency Medicine",
@@ -2767,7 +2857,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 65,
+    "order": 66,
     "published": true,
     "slug": "dr-ajin-m-b",
     "title": "Consultant, Emergency Medicine",
@@ -2801,7 +2891,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 66,
+    "order": 67,
     "published": true,
     "slug": "dr-jincy-george",
     "highlight": false,
@@ -2839,7 +2929,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 67,
+    "order": 68,
     "published": true,
     "slug": "dr-smrithi-shashikumar",
     "highlight": false,
@@ -2879,7 +2969,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 68,
+    "order": 69,
     "published": true,
     "slug": "dr-vishaka-suvarna-john",
     "title": "CMO, Emergency Medicine",
@@ -2914,7 +3004,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 69,
+    "order": 70,
     "published": true,
     "slug": "dr-thomas-peter",
     "title": "Casualty Medical Officer, Emergency Department",
@@ -2944,7 +3034,7 @@
     "community": [],
     "beyond": [],
     "image": {
-      "src": "/images/doctors/thomas-peter.jpg",
+      "src": "/images/doctors/thomas-peter.webp",
       "alt": "Portrait of Dr. Thomas Peter",
       "width": 354,
       "height": 472
@@ -2957,7 +3047,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 70,
+    "order": 71,
     "published": true,
     "slug": "dr-gopikrishnan-g",
     "title": "MRCEM Resident / CMO, Emergency Department",
@@ -2993,7 +3083,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 71,
+    "order": 72,
     "published": true,
     "slug": "dr-john-b-mattappillil",
     "title": "CMO, Emergency Medicine",
@@ -3019,7 +3109,13 @@
     "awards": [],
     "approach": [],
     "community": [],
-    "beyond": []
+    "beyond": [],
+    "image": {
+      "src": "/images/doctors/john-b-mattappillil.webp",
+      "alt": "Portrait of Dr. John B. Mattappillil",
+      "width": 818,
+      "height": 900
+    }
   },
   {
     "name": "Dr. Sanju Saji",
@@ -3028,7 +3124,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 72,
+    "order": 73,
     "published": true,
     "slug": "dr-sanju-saji",
     "title": "Medical Officer, Emergency",
@@ -3057,6 +3153,42 @@
     "beyond": []
   },
   {
+    "name": "Dr. Bhavana Mariam Thomas",
+    "department": "Emergency Medicine",
+    "qualifications": "MBBS",
+    "featured": false,
+    "days": [],
+    "href": "#",
+    "order": 74,
+    "published": true,
+    "highlight": false,
+    "slug": "dr-bhavana-mariam-thomas",
+    "title": "RMO – MRCEM Resident",
+    "designation": "",
+    "experience": "",
+    "languages": "Malayalam, English, Hindi",
+    "timings": "Emergency Department",
+    "intro": [
+      "Dr. Bhavana Mariam Thomas is a resident medical officer in the Emergency Department at IGCH and an MRCEM resident. She completed her MBBS at Believers Church Medical College."
+    ],
+    "overview": [],
+    "education": [
+      "Qualifications\n- MBBS (Believers Church Medical College, 2019–2025)"
+    ],
+    "journey": [
+      "- Intern, Makunda General Hospital (2023)\n- Intern, Herbertpur Christian Hospital (2025)\n- Intern, Believers Church Hospital, Konni (2025)"
+    ],
+    "expertise": [],
+    "interests": [],
+    "achievements": [],
+    "research": [],
+    "memberships": [],
+    "awards": [],
+    "approach": [],
+    "community": [],
+    "beyond": []
+  },
+  {
     "name": "Mrs. Maya B. Nair",
     "department": "Clinical Psychology",
     "qualifications": "BSc, MSc in Psychiatric Medicine, MSc in Clinical Psychology, MPhil in Clinical Psychology",
@@ -3066,10 +3198,10 @@
       "Wednesday"
     ],
     "href": "#",
-    "order": 73,
+    "order": 75,
     "published": true,
     "image": {
-      "src": "/images/doctors/maya.png",
+      "src": "/images/doctors/maya.webp",
       "alt": "Portrait of Mrs. Maya B. Nair",
       "width": 660,
       "height": 570
@@ -3101,7 +3233,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 74,
+    "order": 76,
     "published": true,
     "highlight": false,
     "title": "Counsellor",
@@ -3120,7 +3252,13 @@
     "community": [],
     "beyond": [],
     "experience": "",
-    "slug": "mrs-k-p-sajina"
+    "slug": "mrs-k-p-sajina",
+    "image": {
+      "src": "/images/doctors/k-p-sajina.webp",
+      "alt": "Portrait of Mrs. K.P. Sajina",
+      "width": 360,
+      "height": 360
+    }
   },
   {
     "name": "Mr. Anoob Jacob John",
@@ -3129,7 +3267,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 75,
+    "order": 77,
     "published": true,
     "highlight": false,
     "title": "Physiotherapist",
@@ -3148,7 +3286,13 @@
     "community": [],
     "beyond": [],
     "experience": "",
-    "slug": "mr-anoob-jacob-john"
+    "slug": "mr-anoob-jacob-john",
+    "image": {
+      "src": "/images/doctors/anoob-jacob-john.webp",
+      "alt": "Portrait of Mr. Anoob Jacob John",
+      "width": 360,
+      "height": 360
+    }
   },
   {
     "name": "Mrs. Alphonsa Prabha Soloman",
@@ -3157,10 +3301,10 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 76,
+    "order": 78,
     "published": true,
     "image": {
-      "src": "/images/doctors/alphonsa.jpeg",
+      "src": "/images/doctors/alphonsa.webp",
       "alt": "Portrait of Mrs. Alphonsa Prabha Soloman",
       "width": 660,
       "height": 570
@@ -3191,7 +3335,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 77,
+    "order": 79,
     "published": true,
     "highlight": false,
     "title": "Dietitian",
@@ -3210,6 +3354,12 @@
     "community": [],
     "beyond": [],
     "experience": "",
-    "slug": "mrs-susan-roby"
+    "slug": "mrs-susan-roby",
+    "image": {
+      "src": "/images/doctors/susan-roby.webp",
+      "alt": "Portrait of Mrs. Susan Roby",
+      "width": 818,
+      "height": 900
+    }
   }
 ]

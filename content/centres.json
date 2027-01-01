@@ -1,7 +1,7 @@
 {
   "feature": {
     "image": {
-      "src": "/images/cardiology.jpg",
+      "src": "/images/cardiology.webp",
       "alt": "Patient resting beside a cardiac monitor showing heart rhythm and blood pressure",
       "width": 1400,
       "height": 1050
@@ -15,7 +15,7 @@
     {
       "variant": "purple",
       "image": {
-        "src": "/images/gangadharan.jpg",
+        "src": "/images/gangadharan.webp",
         "alt": "Dr. V.P. Gangadharan, oncologist",
         "width": 660,
         "height": 570
@@ -28,7 +28,7 @@
     {
       "variant": "cream",
       "image": {
-        "src": "/images/news-ctvs.jpg",
+        "src": "/images/news-ctvs.webp",
         "alt": "Surgical team operating in the theatre",
         "width": 800,
         "height": 521

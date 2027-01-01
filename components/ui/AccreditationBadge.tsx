@@ -2,9 +2,9 @@ import NextImage from 'next/image'
 
 /** Quality / empanelment marks in public/images, matched by name in a label. */
 const LOGOS = [
-  { key: 'nabh', src: '/images/nabh.png', alt: 'NABH', width: 130, height: 91 },
-  { key: 'cghs', src: '/images/cghs.png', alt: 'CGHS', width: 796, height: 1018 },
-  { key: 'echs', src: '/images/echs.png', alt: 'ECHS', width: 962, height: 1142 },
+  { key: 'nabh', src: '/images/nabh.webp', alt: 'NABH', width: 130, height: 91 },
+  { key: 'cghs', src: '/images/cghs.webp', alt: 'CGHS', width: 796, height: 1018 },
+  { key: 'echs', src: '/images/echs.webp', alt: 'ECHS', width: 962, height: 1142 },
 ] as const
 
 /** Logos for every mark named in the label ("CGHS & ECHS Empanelled" → both). */

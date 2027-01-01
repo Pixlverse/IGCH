@@ -111,7 +111,7 @@ export function Footer({ site, nav }: { site: SiteSettings; nav: Navigation }) {
             <span>Developed by</span>
             <a href="https://betweenglobal.com/" target="_blank" rel="noopener noreferrer">
               <NextImage
-                src="/images/between-global-logo.png"
+                src="/images/between-global-logo.webp"
                 alt="Between Global"
                 width={119}
                 height={28}

@@ -5,7 +5,11 @@ import { SmartLink } from '@/components/ui/SmartLink'
 import { Tag } from '@/components/ui/Tag'
 import type { ArticleCardData } from '@/lib/content/library'
 
-/** Card for library articles and news items; the photo area shows only with a photo. */
+/**
+ * Card for library articles and news items; the photo area shows only with a
+ * photo. The title link covers the whole card, so the author line can be a
+ * link of its own (links cannot be nested).
+ */
 export function ArticleCard({
   article,
   size = 'md',
@@ -17,8 +21,7 @@ export function ArticleCard({
 }) {
   const Heading = headingLevel === 2 ? 'h2' : 'h3'
   return (
-    <SmartLink
-      href={article.href}
+    <article
       className={clsx(
         'article-card',
         `article-card--${size}`,
@@ -36,9 +39,18 @@ export function ArticleCard({
       )}
       <span className="article-card__body">
         {article.tag && <Tag {...article.tag} />}
-        <Heading>{article.title}</Heading>
+        <Heading>
+          <SmartLink href={article.href} className="article-card__link">
+            {article.title}
+          </SmartLink>
+        </Heading>
+        {article.author && (
+          <SmartLink href={article.author.href} className="article-card__author">
+            {article.author.label}
+          </SmartLink>
+        )}
         {article.meta && <span className="article-card__meta">{article.meta}</span>}
       </span>
-    </SmartLink>
+    </article>
   )
 }

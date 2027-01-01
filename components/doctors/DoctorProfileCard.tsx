@@ -1,10 +1,12 @@
 import { OpdSchedule } from '@/components/doctors/OpdSchedule'
+import { formatOpd } from '@/lib/content/format'
 import { Icon } from '@/components/icons/Icon'
 import { Button } from '@/components/ui/Button'
 import { ContentImage } from '@/components/ui/ContentImage'
 import { Initials } from '@/components/ui/Initials'
 import { SmartLink } from '@/components/ui/SmartLink'
 import type { Doctor, DoctorsPage } from '@/lib/content/schemas'
+import { authorHref } from '@/lib/content/library'
 
 const SIZES = '(max-width: 640px) 100vw, (max-width: 1100px) 50vw, 400px'
 
@@ -14,9 +16,11 @@ const shortDay = (day: string) => day.slice(0, 3)
 /** OPD days and timings, or the fallback when neither is on record. */
 export function opdText(doctor: Doctor, fallback: string) {
   // timings that already name their days ("Mon–Sat, 10 AM – 2 PM") stand alone
-  if (/\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun)\b/.test(doctor.timings)) return doctor.timings
+  if (doctor.hideOpd) return fallback
+  if (/\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun)\b/.test(formatOpd(doctor.timings)))
+    return formatOpd(doctor.timings)
   const days = doctor.days.map(shortDay).join(', ')
-  return [days, doctor.timings].filter(Boolean).join(' · ') || fallback
+  return [days, formatOpd(doctor.timings)].filter(Boolean).join(', ') || fallback
 }
 
 /**
@@ -95,7 +99,7 @@ export function DoctorProfileCard({
               <OpdSchedule doctor={doctor} />
             </div>
           </div>
-        ) : labels.opdFallback ? (
+        ) : labels.opdFallback && !doctor.hideOpd ? (
           <div className="doc-card__opd doc-card__opd--call">
             <Icon name="phone" />
             <div>
@@ -124,11 +128,7 @@ export function DoctorProfileCard({
           )}
           {(blogCount > 0 || doctor.blogUrl) && labels.blogs && (
             <Button
-              href={
-                blogCount > 0
-                  ? `/wellness-library?doctor=${encodeURIComponent(doctor.name)}`
-                  : doctor.blogUrl
-              }
+              href={blogCount > 0 ? authorHref(doctor.name) : doctor.blogUrl}
               variant="light"
               aria-label={`${labels.blogs}: ${doctor.name}`}
             >

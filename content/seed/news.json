@@ -25,7 +25,7 @@
     },
     "readTime": "3 min read",
     "image": {
-      "src": "/images/smallest-pacemaker.jpg",
+      "src": "/images/smallest-pacemaker.webp",
       "alt": "Illustration of a leadless pacemaker placed inside the heart's right ventricle",
       "width": 750,
       "height": 400
@@ -64,7 +64,7 @@
     },
     "readTime": "2 min read",
     "image": {
-      "src": "/images/ambulance.jpg",
+      "src": "/images/ambulance.webp",
       "alt": "IGCH 5G Smart Ambulance on the road",
       "width": 1200,
       "height": 1800
@@ -93,7 +93,7 @@
     },
     "readTime": "2 min read",
     "image": {
-      "src": "/images/news-ctvs.jpg",
+      "src": "/images/news-ctvs.webp",
       "alt": "Cardiothoracic surgeons operating",
       "width": 800,
       "height": 521

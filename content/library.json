@@ -302,5 +302,12 @@
         "The health information published in the Wellness Library is intended to help patients and families understand common health conditions, symptoms and treatments. It does not replace professional medical advice, diagnosis or treatment. Always consult a qualified healthcare professional about your individual health concerns."
       ]
     }
-  ]
+  ],
+  "author": {
+    "byline": "By {doctor}",
+    "reviewedBy": "Reviewed by {doctor}",
+    "lead": "Health articles written by {doctor} for the Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi Wellness Library.",
+    "profileLabel": "View full profile",
+    "backLabel": "Back to the Wellness Library"
+  }
 }

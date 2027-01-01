@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs'
+
 import { expect, test, type Page } from '@playwright/test'
 
 /*
@@ -8,7 +10,9 @@ import { expect, test, type Page } from '@playwright/test'
 
 const ADMIN = { email: 'admin@igch.test', password: 'correct-horse-battery' }
 const EDITOR = { email: 'editor@igch.test', password: 'another-long-password' }
-const SEED = { doctors: 77, departments: 28 }
+const seedCount = (name: string) =>
+  (JSON.parse(readFileSync(`content/seed/${name}.json`, 'utf8')) as unknown[]).length
+const SEED = { doctors: seedCount('doctors'), departments: seedCount('departments') }
 
 /** Confirms the open confirmation modal and waits for it to close. */
 async function confirmModal(page: Page, label: string) {
@@ -63,8 +67,10 @@ test('adding a doctor shows them on the website straight away', async ({ page })
   await page.getByLabel('Name *').fill('Dr. Test Physician')
   await page.getByLabel('Speciality', { exact: true }).fill('Cardiology')
   await page.getByLabel('Featured doctor').check()
-  await page.getByLabel('Upload image').setInputFiles('public/images/nigil.jpg')
-  await expect(page.locator('.admin-upload__status')).toContainText('New image selected: nigil.jpg')
+  await page.getByLabel('Upload image').setInputFiles('public/images/nigil.webp')
+  await expect(page.locator('.admin-upload__status')).toContainText(
+    'New image selected: nigil.webp',
+  )
   await page.getByLabel('Image description (alt text)').fill('Portrait of Dr. Test Physician')
   await page.getByRole('button', { name: 'Add doctor' }).click()
   // the list opens on the page with the new doctor, highlighted

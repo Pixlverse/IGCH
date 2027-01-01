@@ -1,3 +1,4 @@
+import { Suspense } from 'react'
 import { RevealOnScroll } from '@/components/motion/RevealOnScroll'
 import { Blogs } from '@/components/sections/Blogs'
 import { Centres } from '@/components/sections/Centres'
@@ -23,6 +24,7 @@ import {
 } from '@/lib/content'
 import { searchEntries } from '@/lib/content/search'
 import { buildHomeMetadata, buildJsonLd } from '@/lib/seo'
+import { Testimonials } from '@/components/sections/Testimonials'
 
 export const generateMetadata = buildHomeMetadata
 
@@ -60,6 +62,9 @@ export default async function HomePage() {
       <Guide head={home.guide.head} guide={guide} walkthrough={home.walkthrough} />
       <Facilities copy={home.facilities} facilities={facilities} site={site} />
       <Coop coop={home.coop} />
+      <Suspense fallback={null}>
+        <Testimonials copy={home.testimonials} />
+      </Suspense>
       <NewsCards copy={home.news} news={news} notices={notices} />
       <Blogs head={home.blogs.head} blogs={blogs} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: jsonLd }} />

@@ -207,8 +207,14 @@ export const RESOURCES: Resource[] = [
         type: 'text',
         name: 'timings',
         label: 'OPD timings',
-        placeholder: 'Mon, Wed, Fri · 9 am - 1 pm',
-        help: 'Shown on the doctor card with the OPD days.',
+        placeholder: 'Mon–Sat, 9:00 AM – 1:00 PM and 4:30 PM – 6:00 PM',
+        help: 'Days, a comma, then times, e.g. "Mon–Fri, 9:00 AM – 1:00 PM · Sat, 9:00 AM – 12:00 PM" (· starts a new line). Times are tidied into this format automatically.',
+      },
+      {
+        type: 'checkbox',
+        name: 'hideOpd',
+        label: 'Hide the OPD row',
+        help: 'For doctors without an OPD (e.g. anaesthesiologists): the card and profile show no OPD timings or "call to check" line.',
       },
       {
         type: 'image',
@@ -288,6 +294,7 @@ export const RESOURCES: Resource[] = [
       ...Object.fromEntries(PROFILE_SECTIONS.map((key) => [key, z.array(text(5000)).default([])])),
       featured: z.boolean(),
       highlight: z.boolean().default(false),
+      hideOpd: z.boolean().default(false),
       days: z.array(z.string()),
       href: link(),
       ...listMeta,
@@ -577,7 +584,7 @@ export const RESOURCES: Resource[] = [
         label: 'Written by (doctor)',
         placeholder: 'Dr. V.P. Gangadharan',
         suggest: 'doctors',
-        help: 'Optional. The name exactly as under Doctors; the article then appears under "View blogs" on their profile.',
+        help: 'The author, exactly as under Doctors. The article shows "By …" linking to a page of all their articles, appears under "View blogs" on their profile, and the doctor is shown as the medical reviewer.',
       },
       { type: 'text', name: 'readTime', half: true, label: 'Read time', placeholder: '5 min read' },
       {
@@ -586,6 +593,7 @@ export const RESOURCES: Resource[] = [
         half: true,
         label: 'Medical review line',
         placeholder: 'Reviewed by Dr. …, Cardiology',
+        help: 'Only used when no author is chosen above.',
       },
       { type: 'date', name: 'date', half: true, label: 'Published on' },
       {

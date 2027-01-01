@@ -279,6 +279,15 @@ export const HomePageSchema = obj({
     }),
   }),
   blogs: obj({ head: sectionHead() }),
+  /** Google reviews (lib/content/reviews.ts); hidden until the Place ID is set */
+  testimonials: obj({
+    head: sectionHead(),
+    /** `{count}` is replaced with the total number of Google reviews */
+    countLabel: str(),
+    seeAllLabel: str(),
+    writeLabel: str(),
+    attribution: str(),
+  }),
   faq: obj({
     tag: str(),
     heading: str(),
@@ -392,8 +401,10 @@ export const DoctorsSchema = obj({
       languages: str(),
       /** the doctor's own blog elsewhere; "View blogs" opens it */
       blogUrl: str(),
-      /** OPD timings as free text, e.g. "Mon, Wed, Fri · 9 am - 1 pm" */
+      /** OPD timings as free text, shown as "Mon–Sat, 9:00 AM – 1:00 PM" (see formatOpd) */
       timings: str(),
+      /** no OPD row at all (e.g. anaesthesiologists, who see patients in theatre) */
+      hideOpd: bool(),
       /** the opening introduction on the profile page */
       intro: list(z.string()),
       ...profileSections(),
@@ -860,7 +871,6 @@ export const SpecialitiesHubSchema = obj({
     resultsLabel: str(),
     emptyText: str(),
   }),
-  quickCheck: quickCheck(),
   emergency: obj({ tag: str(), heading: str() }),
 })
 
@@ -890,6 +900,14 @@ export const LibrarySchema = obj({
   doctorHeading: str(),
   doctorEmpty: str(),
   doctorClear: str(),
+  /** author line on cards and articles ("By {doctor}") and the author page */
+  author: obj({
+    byline: str(),
+    reviewedBy: str(),
+    lead: str(),
+    profileLabel: str(),
+    backLabel: str(),
+  }),
   pageSize: z.number().int().positive().catch(9),
   articles: list(ArticleItemSchema),
   quickCheck: quickCheck(),
@@ -969,7 +987,7 @@ export const FacilitiesPageSchema = obj({
     tag: str(),
     heading: str(),
     body: str(),
-    /** "Canteen timings & information": opens to show the location and timings */
+    /** timings and location, shown beside the text (`label` unused) */
     details: obj({
       label: str(),
       locationLabel: str(),

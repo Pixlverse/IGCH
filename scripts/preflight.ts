@@ -87,6 +87,12 @@ function checkEnv() {
   else if (!site.startsWith('https://')) fail('NEXT_PUBLIC_SITE_URL must start with https://')
   else ok(`NEXT_PUBLIC_SITE_URL is ${site}`)
 
+  if (!env.GOOGLE_PLACES_API_KEY || !env.GOOGLE_PLACE_ID)
+    warn(
+      'GOOGLE_PLACES_API_KEY / GOOGLE_PLACE_ID not set: the Google reviews section on the homepage stays hidden',
+    )
+  else ok('Google reviews are configured')
+
   if (env.ADMIN_PASSWORD)
     warn(
       'ADMIN_PASSWORD is still in the environment: remove it once the first administrator exists',

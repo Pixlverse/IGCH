@@ -3,7 +3,6 @@ import { RevealOnScroll } from '@/components/motion/RevealOnScroll'
 import { EmergencyCard } from '@/components/page/EmergencyCard'
 import { HeroPhoto } from '@/components/page/HeroPhoto'
 import { PageHero } from '@/components/page/PageHero'
-import { QuickCheck } from '@/components/page/QuickCheck'
 import { DoctorFinder } from '@/components/specialities/DoctorFinder'
 import { AllDepartments, CentreCards, HubSteps } from '@/components/specialities/HubSections'
 import { SpecialitySearch } from '@/components/specialities/SpecialitySearch'
@@ -67,9 +66,13 @@ export default async function SpecialitiesPage() {
       <CentreCards centres={hub.centres} />
       <DoctorFinder copy={hub.finder} doctors={doctors.items} specialities={departmentNames} />
       <section className="section">
-        <div className="help-row" data-reveal="">
-          <QuickCheck content={hub.quickCheck} name="hub-faq" />
-          <EmergencyCard site={site} tag={hub.emergency.tag} heading={hub.emergency.heading} />
+        <div data-reveal="">
+          <EmergencyCard
+            site={site}
+            tag={hub.emergency.tag}
+            heading={hub.emergency.heading}
+            layout="row"
+          />
         </div>
       </section>
       <RevealOnScroll />

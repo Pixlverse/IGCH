@@ -5,7 +5,7 @@
   },
   "hero": {
     "image": {
-      "src": "/images/reception.jpg",
+      "src": "/images/reception.webp",
       "alt": "Hospital reception desk",
       "width": 1200,
       "height": 817
@@ -59,7 +59,7 @@
   },
   "ambulance": {
     "image": {
-      "src": "/images/ambulance.jpg",
+      "src": "/images/ambulance.webp",
       "alt": "Ambulance on a city road",
       "width": 1200,
       "height": 1800
@@ -149,7 +149,7 @@
   },
   "dialysis": {
     "image": {
-      "src": "/images/dialysis.jpg",
+      "src": "/images/dialysis.webp",
       "alt": "Dialysis machine beside a treatment chair",
       "width": 1000,
       "height": 1500
@@ -195,7 +195,7 @@
       }
     ],
     "partnersLabel": "Empanelled insurers & TPAs",
-    "partners": ["Ericson Insurance TPA"],
+    "partners": [],
     "partnersLink": {
       "label": "See the full list",
       "href": "/facilities/insurance#partners"
@@ -214,7 +214,7 @@
     "heading": "IGCH Canteen",
     "body": "The canteen serves meals, snacks and refreshments throughout the day. It is open to patients’ families, bystanders, visitors and hospital staff. The team keeps the canteen clean and follows hygiene standards when handling and preparing food.",
     "details": {
-      "label": "Canteen timings & information",
+      "label": "",
       "locationLabel": "Location",
       "location": [
         "Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi",
@@ -223,16 +223,8 @@
       "timingsLabel": "Timings",
       "timings": [
         {
-          "label": "Breakfast",
-          "value": "[To be provided]"
-        },
-        {
-          "label": "Lunch",
-          "value": "[To be provided]"
-        },
-        {
-          "label": "Evening snacks and refreshments",
-          "value": "[To be provided]"
+          "label": "",
+          "value": "6:00 AM – 10:00 PM"
         }
       ]
     }
@@ -370,7 +362,7 @@
         {
           "title": "KOKO Valet Parking",
           "paragraphs": [
-            "Time: 8:00 AM–6:00 PM | ₹100 per vehicle",
+            "Time: 8:00 AM – 6:00 PM | ₹100 per vehicle",
             "Use the KOKO app to track your vehicle, see where it’s parked, request its return, choose a delivery location and pay in advance."
           ],
           "more": {

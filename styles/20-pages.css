@@ -305,6 +305,7 @@ a.dept-card:hover .dept-card__link svg { transform: translateX(4px); }
 .article-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--gap); }
 .article-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .article-card {
+  position: relative;
   display: flex;
   flex-direction: column;
   border-radius: var(--radius);
@@ -323,6 +324,13 @@ a.dept-card:hover .dept-card__link svg { transform: translateX(4px); }
 .article-card__meta { margin-top: auto; font-size: 13px; color: var(--muted); }
 .article-card:hover h2,
 .article-card:hover h3 { color: var(--green); }
+/* the title link covers the card; the author link sits above it */
+.article-card__link { color: inherit; }
+.article-card__link::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.article-card__link:focus-visible { outline: none; }
+.article-card:has(.article-card__link:focus-visible) { outline: 3px solid var(--green); outline-offset: 3px; }
+.article-card__author { position: relative; z-index: 1; font-size: 13.5px; font-weight: 700; color: var(--green); }
+.article-card__author:hover { text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---------- Pagination ---------- */
 
@@ -421,6 +429,9 @@ a.dept-card:hover .dept-card__link svg { transform: translateX(4px); }
 .story-page__head .news-meta { margin: 24px 0 14px; }
 .story-page h1 { font-size: clamp(32px, 3.6vw, 54px); line-height: 1.05; font-weight: 800; letter-spacing: -0.045em; }
 .story-page__summary { margin-top: 16px; font-size: 19px; line-height: 1.55; color: var(--ink-2); }
+.story-page__byline { margin-top: 14px; font-size: 15px; font-weight: 700; }
+.story-page__byline a { color: var(--green); }
+.story-page__byline a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .story-page__art { height: clamp(220px, 32vw, 440px); margin: 36px 0; border-radius: var(--radius); overflow: hidden; }
 .story-page__body { display: grid; gap: 18px; max-width: 720px; font-size: 17.5px; line-height: 1.7; color: var(--ink-2); }
 .story-page__footnote { padding-top: 16px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
@@ -675,3 +686,31 @@ a.dept-card:hover .dept-card__link svg { transform: translateX(4px); }
   .feature-hero { padding: 32px 22px 24px; }
   .feature-hero__highlights { grid-template-columns: 1fr; }
 }
+
+/* Wellness Library author page */
+.author-hero__main { display: flex; align-items: center; gap: clamp(20px, 4vw, 44px); }
+.author-hero__photo { flex: none; width: clamp(96px, 12vw, 160px); aspect-ratio: 1; overflow: hidden; border-radius: 50%; background: var(--sky); }
+.author-hero__role { margin: -4px 0 12px; font-size: 16px; font-weight: 700; color: var(--green); }
+.author-back { margin-top: 28px; }
+@media (max-width: 640px) {
+  .author-hero__main { flex-direction: column; align-items: flex-start; }
+}
+
+/* Google reviews (homepage) */
+.reviews { display: grid; grid-template-columns: minmax(240px, .7fr) minmax(0, 2fr); gap: var(--gap); align-items: start; }
+.reviews__summary { display: grid; gap: 8px; justify-items: start; padding: 32px; border-radius: var(--radius-lg); background: var(--white); }
+.reviews__score { font-size: 56px; line-height: 1; font-weight: 800; letter-spacing: -0.04em; }
+.reviews__summary p { color: var(--ink-2); }
+.reviews__actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.reviews__attribution { margin-top: 6px; font-size: 12.5px; color: var(--muted); }
+.stars { display: inline-flex; gap: 2px; font-size: 18px; color: #d9d4c7; }
+.stars .stars__on { color: #f4b400; }
+.reviews__list { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: var(--gap); }
+.review { display: grid; gap: 10px; align-content: start; padding: 24px; border-radius: var(--radius); background: var(--white); }
+.review__head { display: flex; align-items: center; gap: 12px; }
+.review__head small { display: block; font-size: 13px; color: var(--muted); }
+.review__avatar { display: grid; place-items: center; flex: none; width: 40px; height: 40px; border-radius: 50%; background: var(--green-soft); color: var(--green); font-weight: 800; font-size: 14px; }
+.review__author { font-weight: 700; color: var(--ink); }
+a.review__author:hover { text-decoration: underline; }
+.review__text { font-size: 15px; line-height: 1.6; color: var(--ink-2); white-space: pre-line; display: -webkit-box; -webkit-line-clamp: 8; -webkit-box-orient: vertical; overflow: hidden; }
+@media (max-width: 960px) { .reviews { grid-template-columns: 1fr; } }

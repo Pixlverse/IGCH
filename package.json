@@ -13,6 +13,7 @@
     "seed": "tsx --env-file-if-exists=.env.local scripts/seed.ts",
     "admin:user": "tsx --env-file-if-exists=.env.local scripts/admin-user.ts",
     "preflight": "tsx --env-file-if-exists=.env.local scripts/preflight.ts",
+    "images:webp": "tsx --env-file-if-exists=.env.local scripts/images-webp.ts",
     "db:dev": "node scripts/dev-db.mjs",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",

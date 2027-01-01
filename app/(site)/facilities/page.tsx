@@ -232,13 +232,20 @@ export default async function FacilitiesPage() {
               <h2 className="h2 h2--sm">{canteen.heading}</h2>
               <p>{canteen.body}</p>
             </div>
-            {canteen.details.label && (
-              <details className="fac-canteen__details">
-                <summary>
-                  {canteen.details.label}
-                  <Icon name="arrow" />
-                </summary>
+            {(canteen.details.location.length > 0 || canteen.details.timings.length > 0) && (
+              <div className="fac-canteen__details">
                 <div className="fac-canteen__info">
+                  {canteen.details.timings.length > 0 && (
+                    <div>
+                      <h3>{canteen.details.timingsLabel}</h3>
+                      {canteen.details.timings.map((row) => (
+                        <p key={row.label || row.value} className="fac-canteen__time">
+                          {row.label && <span>{row.label}: </span>}
+                          {row.value}
+                        </p>
+                      ))}
+                    </div>
+                  )}
                   {canteen.details.location.length > 0 && (
                     <div>
                       <h3>{canteen.details.locationLabel}</h3>
@@ -247,21 +254,8 @@ export default async function FacilitiesPage() {
                       ))}
                     </div>
                   )}
-                  {canteen.details.timings.length > 0 && (
-                    <div>
-                      <h3>{canteen.details.timingsLabel}</h3>
-                      <dl>
-                        {canteen.details.timings.map((row) => (
-                          <div key={row.label}>
-                            <dt>{row.label}</dt>
-                            <dd>{row.value}</dd>
-                          </div>
-                        ))}
-                      </dl>
-                    </div>
-                  )}
                 </div>
-              </details>
+              </div>
             )}
           </div>
         </section>

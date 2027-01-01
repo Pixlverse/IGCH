@@ -4429,7 +4429,7 @@
             "style": "primary"
           },
           {
-            "label": "Meet Our Gynaecologist",
+            "label": "Meet Our Gynaecologists",
             "href": "#team",
             "style": "light"
           },
@@ -4581,7 +4581,7 @@
         },
         {
           "id": "team",
-          "heading": "Meet Our Obstetrician and Gynaecologist in Kochi",
+          "heading": "Meet Our Obstetricians and Gynaecologists in Kochi",
           "doctors": ["Obstetrics & Gynaecology"]
         },
         {

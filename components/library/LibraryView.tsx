@@ -125,7 +125,11 @@ export function LibraryView({ library }: { library: Library }) {
             </span>
             <h2>{featured.title}</h2>
             {featured.summary && <p>{featured.summary}</p>}
-            {featured.reviewedBy && <small>{featured.reviewedBy}</small>}
+            {featured.doctor ? (
+              <small>{fill(library.author.byline, { doctor: featured.doctor })}</small>
+            ) : (
+              featured.reviewedBy && <small>{featured.reviewedBy}</small>
+            )}
             <span className="library-feature__link">{library.featuredLinkLabel}</span>
           </span>
         </SmartLink>

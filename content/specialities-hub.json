@@ -87,7 +87,7 @@
           "tone": "red"
         },
         "image": {
-          "src": "/images/cardiology.jpg",
+          "src": "/images/cardiology.webp",
           "alt": "Patient resting beside a cardiac monitor showing heart rhythm and blood pressure",
           "width": 1400,
           "height": 1050
@@ -105,7 +105,7 @@
           "tone": "purple"
         },
         "image": {
-          "src": "/images/gangadharan.jpg",
+          "src": "/images/gangadharan.webp",
           "alt": "Dr. V.P. Gangadharan, oncologist",
           "width": 660,
           "height": 570
@@ -123,7 +123,7 @@
           "tone": "yellow"
         },
         "image": {
-          "src": "/images/news-ctvs.jpg",
+          "src": "/images/news-ctvs.webp",
           "alt": "Surgical team operating in the theatre",
           "width": 800,
           "height": 521
@@ -150,33 +150,6 @@
     "buttonLabel": "Find a doctor",
     "resultsLabel": "Doctors found: {count}",
     "emptyText": "No doctors match those filters yet. Try another speciality or call us."
-  },
-  "quickCheck": {
-    "eyebrow": "Quick check",
-    "heading": "Not sure which department?",
-    "items": [
-      {
-        "question": "I have chest pain. Where do I go?",
-        "answer": [
-          "Go straight to Emergency, open 24 hours. For a planned check-up, book an appointment at the Centre for Advanced Heart Care. [Medical review pending]"
-        ],
-        "open": true
-      },
-      {
-        "question": "Can I see a doctor without a referral?",
-        "answer": [
-          "Yes. You can book an appointment with any department directly, without a referral. If you are using a CGHS card for planned treatment, bring the referral letter from your CGHS wellness centre."
-        ],
-        "open": false
-      },
-      {
-        "question": "Do you treat children with cancer?",
-        "answer": [
-          "Yes. IGCH offers paediatric cancer care in Kochi. Dr. Anupama Gopalakrishna Bhakthan, a paediatric oncologist with an MD in Paediatrics and a DM in Medical Oncology, treats children with cancer. Paediatrics and neonatology, a 24-hour ICU, operation theatre and blood storage are in the same hospital, with counselling and nutrition support for children and parents."
-        ],
-        "open": false
-      }
-    ]
   },
   "emergency": {
     "tag": "Emergency · 24 × 7",
