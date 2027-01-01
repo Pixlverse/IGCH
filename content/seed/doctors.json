@@ -28,7 +28,7 @@
     ],
     "overview": [],
     "education": [
-      "Qualifications\n- MBBS\n- MD (Radiotherapy)\n- MD (Internal Medicine)\n- DM (Medical Oncology, Cancer Institute, Adyar, Chennai)",
+      "Qualifications\n- MBBS (Govt. Medical College, Kottayam, Kerala University, 1979)\n- MD (Radiotherapy)\n- MD (Internal Medicine)\n- DM (Medical Oncology, Cancer Institute, Adyar, Chennai)",
       "Training & certifications\n- Bone marrow transplantation at Georgetown University Hospital, USA (1995), and The Royal Marsden Hospital, UK (1997)\n- Fellowships from the National Cancer Institute (USA) and WHO"
     ],
     "journey": [
@@ -54,7 +54,7 @@
   {
     "name": "Dr. Anupama Gopalakrishna Bhakthan",
     "department": "Oncology",
-    "qualifications": "MD (Pediatrics), DM (Medical Oncology)",
+    "qualifications": "MD (Paediatrics), DM (Medical Oncology)",
     "featured": false,
     "days": [
       "Wednesday",
@@ -591,7 +591,7 @@
   {
     "name": "Dr. Mary George",
     "department": "Gastroenterology",
-    "qualifications": "MBBS, MD (Pediatrics), DNB (Gastroenterology)",
+    "qualifications": "MBBS, MD (Paediatrics), DNB (Gastroenterology)",
     "featured": false,
     "days": [
       "Monday",
@@ -1493,7 +1493,7 @@
     ],
     "overview": [],
     "education": [
-      "Qualifications\n- MBBS (Father Muller Medical College, Mangaluru, 2014)\n- MS (2015)\n- MCh Plastic Surgery (M.S. Ramaiah Medical College, Bengaluru, 2019–2022)\n- Fellowship and MSc in Reconstructive Microsurgery (Chang Gung Memorial Hospital, Taiwan)",
+      "Qualifications\n- MBBS (Father Muller Medical College, Mangaluru, 2014)\n- MS (Father Muller Medical College, Mangaluru)\n- MCh Plastic Surgery (M.S. Ramaiah Medical College, Bengaluru, 2019–2022)\n- Fellowship and MSc in Reconstructive Microsurgery (Chang Gung Memorial Hospital, Taiwan)",
       "Training & certifications\n- International training at Chang Gung Memorial Hospital, Taiwan, and Shandong Provincial Hospital, China\n- DOH-qualified Specialist in Plastic, Reconstructive & Aesthetic Surgery"
     ],
     "journey": [
@@ -1878,7 +1878,13 @@
     "awards": [],
     "approach": [],
     "community": [],
-    "beyond": []
+    "beyond": [],
+    "image": {
+      "src": "/images/doctors/sajo-k-g.webp",
+      "alt": "Portrait of Dr. Sajo K.G.",
+      "width": 666,
+      "height": 782
+    }
   },
   {
     "name": "Dr. Melwin Tom",
