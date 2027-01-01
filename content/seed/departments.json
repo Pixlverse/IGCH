@@ -78,6 +78,19 @@
     "fullName": ""
   },
   {
+    "name": "Plastic Surgery",
+    "shortName": "",
+    "description": "Reconstructive and cosmetic surgery to restore form and function after injury, illness or surgery.",
+    "badge": {
+      "label": "",
+      "tone": "green"
+    },
+    "href": "/specialities/plastic-surgery",
+    "order": 7,
+    "published": true,
+    "fullName": ""
+  },
+  {
     "name": "Pulmonary Medicine",
     "shortName": "",
     "description": "Diagnosis and treatment of conditions affecting the lungs and respiratory system, including asthma and other breathing disorders.",
@@ -86,7 +99,7 @@
       "tone": "green"
     },
     "href": "/specialities/pulmonary-medicine",
-    "order": 7,
+    "order": 8,
     "published": true,
     "fullName": ""
   },
@@ -99,7 +112,7 @@
       "tone": "green"
     },
     "href": "/specialities/paediatrics",
-    "order": 8,
+    "order": 9,
     "published": true,
     "fullName": ""
   },
@@ -112,7 +125,7 @@
       "tone": "green"
     },
     "href": "/specialities/obstetrics-gynaecology",
-    "order": 9,
+    "order": 10,
     "published": true,
     "fullName": ""
   },
@@ -125,7 +138,7 @@
       "tone": "green"
     },
     "href": "/specialities/orthopaedics",
-    "order": 10,
+    "order": 11,
     "published": true,
     "fullName": ""
   },
@@ -138,7 +151,7 @@
       "tone": "green"
     },
     "href": "/specialities/urology",
-    "order": 11,
+    "order": 12,
     "published": true,
     "fullName": ""
   },
@@ -151,7 +164,7 @@
       "tone": "green"
     },
     "href": "/specialities/general-medicine",
-    "order": 12,
+    "order": 13,
     "published": true,
     "fullName": ""
   },
@@ -164,7 +177,7 @@
       "tone": "green"
     },
     "href": "/specialities/diabetology",
-    "order": 13,
+    "order": 14,
     "published": true,
     "fullName": ""
   },
@@ -177,7 +190,7 @@
       "tone": "emergency"
     },
     "href": "/specialities/emergency-medicine",
-    "order": 14,
+    "order": 15,
     "published": true,
     "tone": "red",
     "fullName": ""
@@ -191,7 +204,7 @@
       "tone": "green"
     },
     "href": "/specialities/anaesthesiology",
-    "order": 15,
+    "order": 16,
     "published": true,
     "tone": "purple",
     "fullName": ""
@@ -205,7 +218,7 @@
       "tone": "green"
     },
     "href": "/specialities/ent",
-    "order": 16,
+    "order": 17,
     "published": true,
     "fullName": ""
   },
@@ -218,7 +231,7 @@
       "tone": "green"
     },
     "href": "/specialities/dental",
-    "order": 17,
+    "order": 18,
     "published": true,
     "fullName": ""
   },
@@ -231,7 +244,7 @@
       "tone": "green"
     },
     "href": "/specialities/ophthalmology",
-    "order": 18,
+    "order": 19,
     "published": true,
     "fullName": ""
   },
@@ -244,7 +257,7 @@
       "tone": "green"
     },
     "href": "/specialities/dermatology",
-    "order": 19,
+    "order": 20,
     "published": true,
     "fullName": ""
   },
@@ -257,7 +270,7 @@
       "tone": "green"
     },
     "href": "/specialities/microbiology",
-    "order": 20,
+    "order": 21,
     "published": true,
     "tone": "green",
     "fullName": ""
@@ -271,7 +284,7 @@
       "tone": "green"
     },
     "href": "/specialities/psychiatry",
-    "order": 21,
+    "order": 22,
     "published": true,
     "fullName": ""
   },
@@ -284,7 +297,7 @@
       "tone": "lime"
     },
     "href": "/specialities/pain-and-palliative-care",
-    "order": 22,
+    "order": 23,
     "published": true,
     "fullName": ""
   },
@@ -297,7 +310,7 @@
       "tone": "lime"
     },
     "href": "/specialities/ayurveda",
-    "order": 23,
+    "order": 24,
     "published": true,
     "fullName": ""
   },
@@ -310,7 +323,7 @@
       "tone": "green"
     },
     "href": "/specialities/radiology",
-    "order": 24,
+    "order": 25,
     "published": true,
     "tone": "blue",
     "fullName": ""
@@ -324,7 +337,7 @@
       "tone": "green"
     },
     "href": "/specialities/clinical-psychology",
-    "order": 25,
+    "order": 26,
     "published": true,
     "fullName": ""
   },
@@ -337,7 +350,7 @@
       "tone": "green"
     },
     "href": "/specialities/dietetics",
-    "order": 26,
+    "order": 27,
     "published": true,
     "tone": "purple",
     "fullName": ""
@@ -351,22 +364,9 @@
       "tone": "green"
     },
     "href": "/specialities/physiotherapy",
-    "order": 27,
+    "order": 28,
     "published": true,
     "tone": "red",
-    "fullName": ""
-  },
-  {
-    "name": "Plastic Surgery",
-    "shortName": "",
-    "description": "Reconstructive and cosmetic surgery to restore form and function after injury, illness or surgery.",
-    "badge": {
-      "label": "",
-      "tone": "green"
-    },
-    "href": "/specialities/plastic-surgery",
-    "order": 28,
-    "published": false,
     "fullName": ""
   }
 ]

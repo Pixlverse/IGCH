@@ -1,3 +1,5 @@
+import type { ReactNode } from 'react'
+
 import { ContentImage } from '@/components/ui/ContentImage'
 import { Tag } from '@/components/ui/Tag'
 import { TextLink } from '@/components/ui/TextLink'
@@ -13,6 +15,7 @@ export function StoryPage({
   tag,
   meta,
   summary,
+  byline,
   image,
   body,
   footnote,
@@ -23,6 +26,8 @@ export function StoryPage({
   tag?: { label: string; tone: TagTone }
   meta: string[]
   summary?: string
+  /** author line under the summary (e.g. a link to the doctor's articles) */
+  byline?: ReactNode
   image?: Image
   body: string[]
   footnote?: string
@@ -38,6 +43,7 @@ export function StoryPage({
         </p>
         <h1>{title}</h1>
         {summary && <p className="story-page__summary">{summary}</p>}
+        {byline && <p className="story-page__byline">{byline}</p>}
       </header>
       {image && (
         <div className="story-page__art">

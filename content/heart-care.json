@@ -5,7 +5,7 @@
   },
   "hero": {
     "image": {
-      "src": "/images/cardiology.jpg",
+      "src": "/images/cardiology.webp",
       "alt": "Patient resting beside a cardiac monitor showing heart rhythm and blood pressure",
       "width": 1400,
       "height": 1050

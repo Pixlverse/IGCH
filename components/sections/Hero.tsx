@@ -29,7 +29,8 @@ export function Hero({
           {title.line1}
           <br />
           <span className="nowrap">
-            <span className="accent">{title.accent}</span> {title.rest}
+            <span className="accent">{title.accent}</span>
+            {title.rest && ` ${title.rest}`}
           </span>
         </h1>
         <p className="hero__lead">{hero.lead}</p>

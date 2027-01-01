@@ -108,7 +108,7 @@
         {
           "name": "Aditya Birla Health Insurance",
           "image": {
-            "src": "/images/insurance/aditya-birla-health.jpg",
+            "src": "/images/insurance/aditya-birla-health.webp",
             "alt": "Aditya Birla Health Insurance logo",
             "width": 241,
             "height": 240
@@ -117,7 +117,7 @@
         {
           "name": "Star Health and Allied Insurance",
           "image": {
-            "src": "/images/insurance/star-health.jpg",
+            "src": "/images/insurance/star-health.webp",
             "alt": "Star Health and Allied Insurance logo",
             "width": 480,
             "height": 234
@@ -126,7 +126,7 @@
         {
           "name": "Cochin Shipyard",
           "image": {
-            "src": "/images/insurance/cochin-shipyard.jpg",
+            "src": "/images/insurance/cochin-shipyard.webp",
             "alt": "Cochin Shipyard logo",
             "width": 240,
             "height": 240
@@ -135,7 +135,7 @@
         {
           "name": "Care Health Insurance",
           "image": {
-            "src": "/images/insurance/care-health.jpg",
+            "src": "/images/insurance/care-health.webp",
             "alt": "Care Health Insurance logo",
             "width": 226,
             "height": 147
@@ -144,7 +144,7 @@
         {
           "name": "Liberty General Insurance",
           "image": {
-            "src": "/images/insurance/liberty-general.jpg",
+            "src": "/images/insurance/liberty-general.webp",
             "alt": "Liberty General Insurance logo",
             "width": 480,
             "height": 194
@@ -153,7 +153,7 @@
         {
           "name": "Future Generali (Generali Central) Insurance",
           "image": {
-            "src": "/images/insurance/future-generali.jpg",
+            "src": "/images/insurance/future-generali.webp",
             "alt": "Generali Central Insurance logo",
             "width": 427,
             "height": 240
@@ -162,7 +162,7 @@
         {
           "name": "SBI General Insurance",
           "image": {
-            "src": "/images/insurance/sbi-general.jpg",
+            "src": "/images/insurance/sbi-general.webp",
             "alt": "SBI General Insurance logo",
             "width": 301,
             "height": 240
@@ -171,7 +171,7 @@
         {
           "name": "Go Digit General Insurance",
           "image": {
-            "src": "/images/insurance/go-digit.jpg",
+            "src": "/images/insurance/go-digit.webp",
             "alt": "Go Digit General Insurance logo",
             "width": 216,
             "height": 109
@@ -180,7 +180,7 @@
         {
           "name": "Navi General Insurance",
           "image": {
-            "src": "/images/insurance/navi-general.jpg",
+            "src": "/images/insurance/navi-general.webp",
             "alt": "Navi General Insurance logo",
             "width": 427,
             "height": 57
@@ -189,7 +189,7 @@
         {
           "name": "HDFC Insurance",
           "image": {
-            "src": "/images/insurance/hdfc.jpg",
+            "src": "/images/insurance/hdfc.webp",
             "alt": "HDFC Insurance logo",
             "width": 480,
             "height": 214
@@ -198,7 +198,7 @@
         {
           "name": "Reliance General Insurance",
           "image": {
-            "src": "/images/insurance/reliance-general.jpg",
+            "src": "/images/insurance/reliance-general.webp",
             "alt": "Reliance General Insurance logo",
             "width": 480,
             "height": 133
@@ -207,7 +207,7 @@
         {
           "name": "Link-K Insurance TPA",
           "image": {
-            "src": "/images/insurance/link-k.jpg",
+            "src": "/images/insurance/link-k.webp",
             "alt": "Link-K Insurance TPA logo",
             "width": 129,
             "height": 82
@@ -216,7 +216,7 @@
         {
           "name": "Tata AIG Insurance",
           "image": {
-            "src": "/images/insurance/tata-aig.jpg",
+            "src": "/images/insurance/tata-aig.webp",
             "alt": "Tata AIG Insurance logo",
             "width": 287,
             "height": 240
@@ -225,7 +225,7 @@
         {
           "name": "IFFCO-Tokio General Insurance",
           "image": {
-            "src": "/images/insurance/iffco-tokio.jpg",
+            "src": "/images/insurance/iffco-tokio.webp",
             "alt": "IFFCO-Tokio General Insurance logo",
             "width": 429,
             "height": 240
@@ -234,7 +234,7 @@
         {
           "name": "ManipalCigna Health Insurance",
           "image": {
-            "src": "/images/insurance/manipal-cigna.jpg",
+            "src": "/images/insurance/manipal-cigna.webp",
             "alt": "ManipalCigna Health Insurance logo",
             "width": 259,
             "height": 53
@@ -243,7 +243,7 @@
         {
           "name": "Magma HDI General Insurance",
           "image": {
-            "src": "/images/insurance/magma-hdi.jpg",
+            "src": "/images/insurance/magma-hdi.webp",
             "alt": "Magma HDI General Insurance logo",
             "width": 349,
             "height": 78
@@ -252,7 +252,7 @@
         {
           "name": "The New India Assurance Company",
           "image": {
-            "src": "/images/insurance/new-india-assurance.jpg",
+            "src": "/images/insurance/new-india-assurance.webp",
             "alt": "The New India Assurance Company logo",
             "width": 234,
             "height": 240
@@ -261,7 +261,7 @@
         {
           "name": "National Insurance Company",
           "image": {
-            "src": "/images/insurance/national-insurance.jpg",
+            "src": "/images/insurance/national-insurance.webp",
             "alt": "National Insurance Company logo",
             "width": 419,
             "height": 240
@@ -270,7 +270,7 @@
         {
           "name": "The Oriental Insurance Company",
           "image": {
-            "src": "/images/insurance/oriental-insurance.jpg",
+            "src": "/images/insurance/oriental-insurance.webp",
             "alt": "The Oriental Insurance Company logo",
             "width": 480,
             "height": 178
@@ -279,7 +279,7 @@
         {
           "name": "United India Insurance Company",
           "image": {
-            "src": "/images/insurance/united-india.jpg",
+            "src": "/images/insurance/united-india.webp",
             "alt": "United India Insurance Company logo",
             "width": 480,
             "height": 114
@@ -288,7 +288,7 @@
         {
           "name": "Chola MS General Insurance",
           "image": {
-            "src": "/images/insurance/chola-ms.jpg",
+            "src": "/images/insurance/chola-ms.webp",
             "alt": "Chola MS General Insurance logo",
             "width": 378,
             "height": 89
@@ -307,7 +307,7 @@
         {
           "name": "Health Insurance TPA of India (HITPA)",
           "image": {
-            "src": "/images/tpa/hitpa.jpg",
+            "src": "/images/tpa/hitpa.webp",
             "alt": "Health Insurance TPA of India (HITPA) logo",
             "width": 480,
             "height": 76
@@ -316,7 +316,7 @@
         {
           "name": "Health India Insurance TPA",
           "image": {
-            "src": "/images/tpa/health-india.jpg",
+            "src": "/images/tpa/health-india.webp",
             "alt": "Health India Insurance TPA logo",
             "width": 196,
             "height": 46
@@ -325,7 +325,7 @@
         {
           "name": "Heritage Health Insurance TPA",
           "image": {
-            "src": "/images/tpa/heritage-health.jpg",
+            "src": "/images/tpa/heritage-health.webp",
             "alt": "Heritage Health Insurance TPA logo",
             "width": 389,
             "height": 219
@@ -334,7 +334,7 @@
         {
           "name": "Vidal Health Insurance TPA",
           "image": {
-            "src": "/images/tpa/vidal-health.jpg",
+            "src": "/images/tpa/vidal-health.webp",
             "alt": "Vidal Health Insurance TPA logo",
             "width": 444,
             "height": 240
@@ -343,7 +343,7 @@
         {
           "name": "Family Health Plan Insurance TPA (FHPL)",
           "image": {
-            "src": "/images/tpa/fhpl.jpg",
+            "src": "/images/tpa/fhpl.webp",
             "alt": "Family Health Plan Insurance TPA (FHPL) logo",
             "width": 426,
             "height": 240
@@ -355,7 +355,7 @@
         {
           "name": "Medi Assist Insurance TPA",
           "image": {
-            "src": "/images/tpa/medi-assist.jpg",
+            "src": "/images/tpa/medi-assist.webp",
             "alt": "Medi Assist Insurance TPA logo",
             "width": 457,
             "height": 110
@@ -364,7 +364,7 @@
         {
           "name": "Safeway Insurance TPA",
           "image": {
-            "src": "/images/tpa/safeway.jpg",
+            "src": "/images/tpa/safeway.webp",
             "alt": "Safeway Insurance TPA logo",
             "width": 228,
             "height": 240
@@ -373,7 +373,7 @@
         {
           "name": "MD India Health Insurance TPA",
           "image": {
-            "src": "/images/tpa/md-india.jpg",
+            "src": "/images/tpa/md-india.webp",
             "alt": "MD India Health Insurance TPA logo",
             "width": 312,
             "height": 240
@@ -382,7 +382,7 @@
         {
           "name": "MEDISEP",
           "image": {
-            "src": "/images/tpa/medisep.jpg",
+            "src": "/images/tpa/medisep.webp",
             "alt": "MEDISEP logo",
             "width": 284,
             "height": 240

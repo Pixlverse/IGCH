@@ -99,3 +99,62 @@ export function deptLabel(department: { name: string; fullName?: string }) {
 export function deptOptions(departments: { name: string; fullName?: string }[]) {
   return departments.map((d) => ({ value: d.name, label: deptLabel(d) }))
 }
+
+const DAY_NAMES: Record<string, string> = {
+  monday: 'Mon',
+  tuesday: 'Tue',
+  wednesday: 'Wed',
+  thursday: 'Thu',
+  friday: 'Fri',
+  saturday: 'Sat',
+  sunday: 'Sun',
+  mon: 'Mon',
+  tue: 'Tue',
+  tues: 'Tue',
+  wed: 'Wed',
+  thu: 'Thu',
+  thur: 'Thu',
+  thurs: 'Thu',
+  fri: 'Fri',
+  sat: 'Sat',
+  sun: 'Sun',
+}
+const DAY_WORD =
+  '(monday|tuesday|wednesday|thursday|friday|saturday|sunday|mon|tues|tue|wed|thurs|thur|thu|fri|sat|sun)'
+const TIME = '(\\d{1,2}:\\d{2} [AP]M)'
+
+/**
+ * The hospital's OPD style, whatever was typed in the admin:
+ * "Mon–Sat, 11:00 AM – 1:00 PM and 4:30 PM – 6:00 PM". Three-letter days, a day
+ * range joined by an en dash without spaces, 12-hour times with uppercase AM/PM,
+ * and a spaced en dash between times. Text it does not recognise is kept.
+ */
+export function formatOpd(text: string): string {
+  return (
+    text
+      // full or short day names → three letters
+      .replace(
+        new RegExp(`\\b${DAY_WORD}\\b\\.?`, 'gi'),
+        (word) => DAY_NAMES[word.replace('.', '').toLowerCase()] ?? word,
+      )
+      // "Mon - Sat" / "Mon to Sat" → "Mon–Sat"
+      .replace(
+        /\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun)\s*(?:-|–|—|to)\s*(Mon|Tue|Wed|Thu|Fri|Sat|Sun)\b/g,
+        '$1–$2',
+      )
+      // "12 noon" → "12:00 PM"
+      .replace(/\b12\s*noon\b/gi, '12:00 PM')
+      // "9am", "9.30 a.m.", "4:30 pm" → "9:00 AM", "9:30 AM", "4:30 PM"
+      .replace(
+        /\b(\d{1,2})(?:[:.](\d{2}))?\s*([ap])\.?\s*m\b\.?/gi,
+        (_, hour: string, minutes: string | undefined, half: string) =>
+          `${Number(hour)}:${minutes ?? '00'} ${half.toUpperCase()}M`,
+      )
+      // "9:00 AM-1:00 PM" / "9:00 AM to 1:00 PM" → "9:00 AM – 1:00 PM"
+      .replace(new RegExp(`${TIME}\\s*(?:-|–|—|to)\\s*${TIME}`, 'g'), '$1 – $2')
+      // sessions: "&" between times → "and"
+      .replace(new RegExp(`${TIME}\\s*&\\s*(?=\\d)`, 'g'), '$1 and ')
+      .replace(/\s{2,}/g, ' ')
+      .trim()
+  )
+}

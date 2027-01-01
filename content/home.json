@@ -4,11 +4,11 @@
     "description": "Cardiology, cancer care for adults and children, dialysis and 24/7 emergency in Kadavanthra, Kochi - a co-operative hospital serving Kochi for 50+ years."
   },
   "hero": {
-    "tag": "Kochi's Very Own Hospital. {{years}} Years.",
+    "tag": "Built by Kochi. Here for Kochi.",
     "title": {
-      "line1": "Advanced care.",
-      "accent": "Co-operative",
-      "rest": "at heart."
+      "line1": "Specialist care.",
+      "accent": "Co-operative values.",
+      "rest": ""
     },
     "lead": "For over 50 years, IGCH has provided specialist healthcare with a people-first approach, guided by its co-operative values. We believe everyone deserves equal respect and care that responds to their individual needs. From heart and cancer care to dialysis and 24/7 emergency services, we strive to make quality healthcare accessible to individuals and families from all walks of life.",
     "secondaryCta": {
@@ -48,7 +48,7 @@
       }
     ],
     "image": {
-      "src": "/images/igch-building.jpg",
+      "src": "/images/igch-building.webp",
       "alt": "Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi building in Kadavanthra, with the 24x7 Emergency entrance",
       "width": 1024,
       "height": 1536
@@ -170,7 +170,7 @@
     },
     "playLabel": "Start the walk-through",
     "image": {
-      "src": "/images/reception.jpg",
+      "src": "/images/reception.webp",
       "alt": "Hospital reception and front desk",
       "width": 1200,
       "height": 817
@@ -194,7 +194,7 @@
       "heading": "Kerala's first 5G Smart Ambulance - care begins before you reach us.",
       "callLabel": "Call {phone}",
       "image": {
-        "src": "/images/ambulance.jpg",
+        "src": "/images/ambulance.webp",
         "alt": "Ambulance on the road with lights on",
         "width": 1200,
         "height": 1800
@@ -219,7 +219,7 @@
       "tone": "glass"
     },
     "heading": {
-      "main": "{{free-dialysis.number}} free dialysis sessions",
+      "main": "{{free-dialysis}} free dialysis sessions",
       "emphasis": "for those in need."
     },
     "body": "We believe everyone deserves access to essential healthcare, regardless of their financial circumstances. As a co-operative hospital in Kochi, IGCH works to make healthcare more accessible through community care initiatives, including free dialysis services and subsidised specialist consultations. Through this model, we aim to reduce the financial burden of medical treatment and help more patients and families access the care they need.",
@@ -245,11 +245,27 @@
       }
     ],
     "image": {
-      "src": "/images/dialysis.jpg",
+      "src": "/images/dialysis.webp",
       "alt": "Dialysis machine beside a patient bed",
       "width": 1000,
       "height": 1500
     }
+  },
+  "testimonials": {
+    "head": {
+      "eyebrow": "Patient reviews",
+      "heading": "What patients say about IGCH on Google",
+      "wide": false,
+      "lead": "",
+      "link": {
+        "label": "",
+        "href": "#"
+      }
+    },
+    "countLabel": "Based on {count} Google reviews",
+    "seeAllLabel": "See all reviews on Google",
+    "writeLabel": "Write a review",
+    "attribution": "Reviews from Google"
   },
   "news": {
     "head": {
@@ -330,7 +346,7 @@
       "href": "/college-of-nursing"
     },
     "image": {
-      "src": "/images/nursing.jpg",
+      "src": "/images/nursing.webp",
       "alt": "Healthcare trainees in blue scrubs practising with a stethoscope",
       "width": 1200,
       "height": 800

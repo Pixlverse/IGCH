@@ -5,7 +5,7 @@
   },
   "hero": {
     "image": {
-      "src": "/images/igch-building.jpg",
+      "src": "/images/igch-building.webp",
       "alt": "Indira Gandhi Co-operative Hospital (IGCH), Kadavanthra, Kochi building in Kadavanthra, Kochi",
       "width": 1024,
       "height": 1536
@@ -179,7 +179,7 @@
         "name": "M O John",
         "role": "President, Indira Gandhi Co-operative Hospital (IGCH)",
         "image": {
-          "src": "/images/m-o-john.jpg",
+          "src": "/images/m-o-john.webp",
           "alt": "Portrait of M O John, President of IGCH",
           "width": 640,
           "height": 960
@@ -201,7 +201,7 @@
         "name": "Ajay Tharayil",
         "role": "Secretary, Indira Gandhi Co-operative Hospital (IGCH)",
         "image": {
-          "src": "/images/doctors/ajay-tharayil.jpg",
+          "src": "/images/doctors/ajay-tharayil.webp",
           "alt": "Portrait of Ajay Tharayil, Secretary of IGCH",
           "width": 448,
           "height": 446
@@ -254,7 +254,7 @@
     },
     "first": {
       "image": {
-        "src": "/images/ambulance.jpg",
+        "src": "/images/ambulance.webp",
         "alt": "Ambulance on a city road",
         "width": 1200,
         "height": 1800
@@ -265,7 +265,7 @@
     },
     "pacemaker": {
       "image": {
-        "src": "/images/smallest-pacemaker.jpg",
+        "src": "/images/smallest-pacemaker.webp",
         "alt": "Leadless pacemaker placed inside the heart's right ventricle",
         "width": 750,
         "height": 400
@@ -296,7 +296,7 @@
   },
   "nursing": {
     "image": {
-      "src": "/images/nursing.jpg",
+      "src": "/images/nursing.webp",
       "alt": "Healthcare trainees in blue scrubs practising with a stethoscope",
       "width": 1200,
       "height": 800

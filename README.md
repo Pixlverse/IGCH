@@ -26,18 +26,19 @@ pnpm seed                      # loads the seed data and creates the first admin
 pnpm dev                       # sign in at http://localhost:3000/admin
 ```
 
-| Script                                         | What it does                                                                        |
-| ---------------------------------------------- | ----------------------------------------------------------------------------------- |
-| `pnpm dev`                                     | Dev server (Turbopack)                                                              |
-| `pnpm build` / `pnpm start`                    | Production build / serve                                                            |
-| `pnpm seed`                                    | Seeds MongoDB: fills **empty** collections, creates the first admin. Safe to re-run |
-| `pnpm seed --reset`                            | Replaces all content collections with the seed data (users are kept)                |
-| `pnpm db:dev`                                  | Local MongoDB with data in `.data/mongo`                                            |
-| `pnpm lint` / `pnpm typecheck` / `pnpm format` | ESLint, `tsc --noEmit`, Prettier                                                    |
-| `pnpm legacy`                                  | Serves the original site from `legacy/` on :4100                                    |
-| `pnpm test`                                    | Site tests without a database (needs `pnpm build` first)                            |
-| `pnpm test:admin`                              | Admin end-to-end tests: throwaway MongoDB, seed, build and run (≈1 min)             |
-| `pnpm test:visual` / `pnpm test:interactions`  | Parity with the original / behaviour, a11y, SEO, content and seed-data checks       |
+| Script                                         | What it does                                                                          |
+| ---------------------------------------------- | ------------------------------------------------------------------------------------- |
+| `pnpm dev`                                     | Dev server (Turbopack)                                                                |
+| `pnpm build` / `pnpm start`                    | Production build / serve                                                              |
+| `pnpm seed`                                    | Seeds MongoDB: fills **empty** collections, creates the first admin. Safe to re-run   |
+| `pnpm seed --reset`                            | Replaces all content collections with the seed data (users are kept)                  |
+| `pnpm images:webp [--apply]`                   | Points image paths in MongoDB at the WebP images, keeping admin edits (dry run first) |
+| `pnpm db:dev`                                  | Local MongoDB with data in `.data/mongo`                                              |
+| `pnpm lint` / `pnpm typecheck` / `pnpm format` | ESLint, `tsc --noEmit`, Prettier                                                      |
+| `pnpm legacy`                                  | Serves the original site from `legacy/` on :4100                                      |
+| `pnpm test`                                    | Site tests without a database (needs `pnpm build` first)                              |
+| `pnpm test:admin`                              | Admin end-to-end tests: throwaway MongoDB, seed, build and run (≈1 min)               |
+| `pnpm test:visual` / `pnpm test:interactions`  | Parity with the original / behaviour, a11y, SEO, content and seed-data checks         |
 
 First-time Playwright setup: `pnpm exec playwright install chromium`.
 
@@ -51,6 +52,7 @@ First-time Playwright setup: `pnpm exec playwright install chromium`.
 | `ADMIN_EMAIL` / `ADMIN_PASSWORD` / `ADMIN_NAME` | for `pnpm seed`    | First admin account, created only when there are no users.                                                             |
 | `REVALIDATE_SECRET`                             | yes (prod)         | Shared secret for `POST /api/revalidate` (`openssl rand -hex 32`).                                                     |
 | `NEXT_PUBLIC_SITE_URL`                          | no                 | Overrides the canonical / OG / sitemap base URL (default `https://igchkochi.com`).                                     |
+| `GOOGLE_PLACES_API_KEY` / `GOOGLE_PLACE_ID`     | no                 | Google reviews on the homepage (Places API, up to 5 reviews chosen by Google). Hidden until both are set.              |
 
 ## Admin panel (`/admin`)
 
@@ -155,6 +157,7 @@ Use a separate database for Preview deployments so testing never edits the live 
    ✗ lines must be fixed. ! lines are reminders, such as content still awaiting details from the hospital.
 5. Sign in at `/admin` and add the other staff as **Editors**. Give the administrator role to one or two people only.
 6. In Atlas, enable backups and keep **Network Access** as narrow as your plan allows.
-7. Lost or compromised account: `MONGODB_URI=… ADMIN_EMAIL=… ADMIN_PASSWORD=… pnpm admin:user` resets the password, restores administrator rights and signs out every session of that account.
+7. Site images are WebP. A database seeded before that still lists the old `.jpg` / `.png` paths: after deploying, run `MONGODB_URI=… pnpm images:webp` to see the changes, then again with `--apply`. The old files stay in `public/images` until then, so nothing breaks in between; delete them afterwards.
+8. Lost or compromised account: `MONGODB_URI=… ADMIN_EMAIL=… ADMIN_PASSWORD=… pnpm admin:user` resets the password, restores administrator rights and signs out every session of that account.
 
 On first start, the server also logs `[config] …` errors in the Vercel logs if a required setting is missing.
