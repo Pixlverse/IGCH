@@ -301,7 +301,13 @@
     "awards": [],
     "approach": [],
     "community": [],
-    "beyond": []
+    "beyond": [],
+    "image": {
+      "src": "/images/doctors/sobin-s-joseph.webp",
+      "alt": "Portrait of Dr. Sobin S. Joseph",
+      "width": 660,
+      "height": 570
+    }
   },
   {
     "name": "Dr. George J. Valooran",
@@ -320,7 +326,7 @@
     "order": 8,
     "published": true,
     "image": {
-      "src": "/images/george.webp",
+      "src": "/images/doctors/george-j-valooran.webp",
       "alt": "Portrait of Dr. George J. Valooran",
       "width": 660,
       "height": 570
@@ -390,8 +396,8 @@
     "image": {
       "src": "/images/doctors/geo-paul-c.webp",
       "alt": "Portrait of Dr. Geo Paul C.",
-      "width": 818,
-      "height": 900
+      "width": 660,
+      "height": 570
     }
   },
   {
@@ -472,6 +478,52 @@
     "timings": "Mon–Fri, by appointment"
   },
   {
+    "name": "Dr. Mridula Manikandan",
+    "department": "Cardiology",
+    "qualifications": "MBBS, DNB (Cardiothoracic & Vascular Surgery)",
+    "featured": false,
+    "days": [],
+    "href": "#",
+    "order": 12,
+    "published": true,
+    "highlight": false,
+    "slug": "dr-mridula-manikandan",
+    "title": "Junior Consultant, Cardiothoracic & Vascular Surgery",
+    "designation": "",
+    "experience": "",
+    "languages": "English, Malayalam, Hindi",
+    "timings": "By appointment",
+    "image": {
+      "src": "/images/doctors/mridula-manikandan.webp",
+      "alt": "Portrait of Dr. Mridula Manikandan",
+      "width": 660,
+      "height": 570
+    },
+    "expertise": [],
+    "interests": [
+      "- Preoperative assessment and surgical planning\n- Conduit harvesting (saphenous vein and internal mammary artery)\n- Postoperative recovery and follow-up care\n- Thoracic trauma"
+    ],
+    "achievements": [],
+    "research": [
+      "- Combined approach for a left pneumonectomy and carinal reconstruction. Indian Journal of Thoracic and Cardiovascular Surgery, August 2022."
+    ],
+    "memberships": [],
+    "awards": [],
+    "approach": [],
+    "community": [],
+    "beyond": [],
+    "overview": [],
+    "intro": [
+      "Dr. Mridula Manikandan is a junior consultant in cardiothoracic and vascular surgery at IGCH. She completed her DNB in Cardiothoracic and Vascular Surgery at MIOT International Hospitals, Chennai, where she worked as a senior resident, and was previously a junior consultant at Dhanalakshmi Srinivasan Medical College and Hospital, Trichy."
+    ],
+    "education": [
+      "Qualifications\n- MBBS (Dr. Somervell Memorial C.S.I. Medical College)\n- DNB, Cardiothoracic & Vascular Surgery (MIOT International Hospitals, Chennai, 2026)"
+    ],
+    "journey": [
+      "- Senior Resident, Cardiothoracic & Vascular Surgery, MIOT International Hospitals, Chennai (2023–2025)\n- Junior Consultant, Dhanalakshmi Srinivasan Medical College and Hospital, Trichy (2025)\n- Junior Consultant, Cardiothoracic & Vascular Surgery, IGCH"
+    ]
+  },
+  {
     "name": "Dr. John K. Alexander",
     "department": "Neurology",
     "qualifications": "MBBS, MD (General Medicine), DM (Neurology)",
@@ -484,7 +536,7 @@
       "Friday"
     ],
     "href": "#",
-    "order": 12,
+    "order": 13,
     "published": true,
     "image": {
       "src": "/images/doctors/john.webp",
@@ -534,7 +586,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 13,
+    "order": 14,
     "published": true,
     "slug": "dr-anagha-rajiv",
     "timings": "Mon–Sat, 10:00 AM – 1:00 PM and 4:30 PM – 6:00 PM",
@@ -554,7 +606,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 14,
+    "order": 15,
     "published": true,
     "image": {
       "src": "/images/doctors/baiju.webp",
@@ -601,13 +653,13 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 15,
+    "order": 16,
     "published": true,
     "image": {
       "src": "/images/doctors/mary-george.webp",
       "alt": "Portrait of Dr. Mary George",
-      "width": 413,
-      "height": 531
+      "width": 660,
+      "height": 570
     },
     "timings": "Mon–Thu, Sat, 9:00 AM – 1:00 PM",
     "slug": "dr-mary-george",
@@ -649,10 +701,10 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 16,
+    "order": 17,
     "published": true,
     "image": {
-      "src": "/images/doctors/ebin.webp",
+      "src": "/images/doctors/ebin-thomas.webp",
       "alt": "Portrait of Dr. Ebin Thomas",
       "width": 660,
       "height": 570
@@ -703,7 +755,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 17,
+    "order": 18,
     "published": true,
     "image": {
       "src": "/images/doctors/bibin.webp",
@@ -749,13 +801,13 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 18,
+    "order": 19,
     "published": true,
     "image": {
       "src": "/images/doctors/ic-benjamin.webp",
       "alt": "Portrait of Dr. I.C. Benjamin",
       "width": 660,
-      "height": 990
+      "height": 570
     },
     "slug": "dr-i-c-benjamin",
     "title": "Senior Consultant, Urology",
@@ -799,7 +851,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 19,
+    "order": 20,
     "published": true,
     "image": {
       "src": "/images/doctors/biren.webp",
@@ -847,7 +899,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 20,
+    "order": 21,
     "published": true,
     "slug": "dr-abraham-kurian",
     "title": "Senior Consultant Physician, Internal Medicine",
@@ -891,7 +943,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 21,
+    "order": 22,
     "published": true,
     "slug": "dr-anila-jose",
     "title": "Consultant Physician, General Medicine",
@@ -935,7 +987,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 22,
+    "order": 23,
     "published": true,
     "slug": "dr-rashi-kurup",
     "title": "Consultant Physician, Family Medicine & Diabetology",
@@ -979,7 +1031,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 23,
+    "order": 24,
     "published": true,
     "image": {
       "src": "/images/doctors/megha.webp",
@@ -1028,7 +1080,7 @@
       "Friday"
     ],
     "href": "#",
-    "order": 24,
+    "order": 25,
     "published": true,
     "image": {
       "src": "/images/doctors/narayanan.webp",
@@ -1078,7 +1130,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 25,
+    "order": 26,
     "published": true,
     "image": {
       "src": "/images/doctors/sachidanandan.webp",
@@ -1128,7 +1180,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 26,
+    "order": 27,
     "published": true,
     "image": {
       "src": "/images/doctors/antony.webp",
@@ -1176,7 +1228,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 27,
+    "order": 28,
     "published": true,
     "slug": "dr-ashrin-a-naushad",
     "title": "Consultant, Paediatrics & Neonatology",
@@ -1213,7 +1265,7 @@
       "src": "/images/doctors/ashrin.webp",
       "alt": "Portrait of Dr. Ashrin A. Naushad",
       "width": 660,
-      "height": 880
+      "height": 570
     }
   },
   {
@@ -1223,7 +1275,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 28,
+    "order": 29,
     "published": true,
     "image": {
       "src": "/images/doctors/abraham.webp",
@@ -1268,7 +1320,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 29,
+    "order": 30,
     "published": true,
     "image": {
       "src": "/images/doctors/mohan.webp",
@@ -1317,7 +1369,7 @@
       "Friday"
     ],
     "href": "#",
-    "order": 30,
+    "order": 31,
     "published": true,
     "image": {
       "src": "/images/doctors/binil.webp",
@@ -1366,7 +1418,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 31,
+    "order": 32,
     "published": true,
     "image": {
       "src": "/images/doctors/sivaprakash.webp",
@@ -1413,7 +1465,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 32,
+    "order": 33,
     "published": true,
     "slug": "dr-balachandran-chanayil",
     "title": "Paediatric & General Surgeon",
@@ -1446,7 +1498,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 33,
+    "order": 34,
     "published": true,
     "highlight": false,
     "slug": "dr-reju-joseph-thomas",
@@ -1479,7 +1531,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 34,
+    "order": 35,
     "published": true,
     "highlight": false,
     "slug": "dr-george-taliat",
@@ -1529,7 +1581,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 35,
+    "order": 36,
     "published": true,
     "image": {
       "src": "/images/doctors/nitya.webp",
@@ -1580,7 +1632,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 36,
+    "order": 37,
     "published": true,
     "image": {
       "src": "/images/doctors/zubaida.webp",
@@ -1634,7 +1686,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 37,
+    "order": 38,
     "published": true,
     "slug": "dr-ann-george",
     "title": "Consultant Gynaecologist",
@@ -1674,7 +1726,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 38,
+    "order": 39,
     "published": true,
     "image": {
       "src": "/images/doctors/nitheesh.webp",
@@ -1725,7 +1777,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 39,
+    "order": 40,
     "published": true,
     "slug": "dr-saj-sreejesh",
     "title": "Consultant Orthopaedic Surgeon",
@@ -1753,7 +1805,13 @@
     "awards": [],
     "approach": [],
     "community": [],
-    "beyond": []
+    "beyond": [],
+    "image": {
+      "src": "/images/doctors/saj-sreejesh.webp",
+      "alt": "Portrait of Dr. Saj Sreejesh",
+      "width": 660,
+      "height": 570
+    }
   },
   {
     "name": "Dr. Mammen Alexander",
@@ -1769,7 +1827,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 40,
+    "order": 41,
     "published": true,
     "image": {
       "src": "/images/doctors/mammen.webp",
@@ -1810,7 +1868,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 41,
+    "order": 42,
     "published": true,
     "highlight": false,
     "slug": "dr-praveen-kumar-k-s",
@@ -1850,7 +1908,7 @@
       "Thursday"
     ],
     "href": "#",
-    "order": 42,
+    "order": 43,
     "published": true,
     "slug": "dr-sajo-k-g",
     "title": "Senior Consultant, ENT, Head & Neck Surgeon",
@@ -1882,8 +1940,8 @@
     "image": {
       "src": "/images/doctors/sajo-k-g.webp",
       "alt": "Portrait of Dr. Sajo K.G.",
-      "width": 666,
-      "height": 782
+      "width": 660,
+      "height": 570
     }
   },
   {
@@ -1900,7 +1958,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 43,
+    "order": 44,
     "published": true,
     "image": {
       "src": "/images/doctors/melwin.webp",
@@ -1952,7 +2010,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 44,
+    "order": 45,
     "published": true,
     "image": {
       "src": "/images/doctors/sachin.webp",
@@ -2000,7 +2058,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 45,
+    "order": 46,
     "published": true,
     "image": {
       "src": "/images/doctors/aleyamma.webp",
@@ -2047,7 +2105,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 46,
+    "order": 47,
     "published": true,
     "image": {
       "src": "/images/doctors/elizabeth.webp",
@@ -2095,10 +2153,10 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 47,
+    "order": 48,
     "published": true,
     "image": {
-      "src": "/images/doctors/paul.webp",
+      "src": "/images/doctors/v-i-paul.webp",
       "alt": "Portrait of Prof. Dr. V.I. Paul",
       "width": 660,
       "height": 570
@@ -2145,7 +2203,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 48,
+    "order": 49,
     "published": true,
     "image": {
       "src": "/images/doctors/sageer.webp",
@@ -2189,7 +2247,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 49,
+    "order": 50,
     "published": true,
     "slug": "dr-shedin-bharathan",
     "timings": "",
@@ -2217,7 +2275,13 @@
     ],
     "memberships": [
       "- Indian Medical Association (IMA), Life Member"
-    ]
+    ],
+    "image": {
+      "src": "/images/doctors/shedin-bharathan.webp",
+      "alt": "Portrait of Dr. T. P. Shedin Bharathan",
+      "width": 660,
+      "height": 570
+    }
   },
   {
     "name": "Dr. Gayathri V. Menon",
@@ -2226,7 +2290,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 50,
+    "order": 51,
     "published": true,
     "highlight": false,
     "slug": "dr-gayathri-v-menon",
@@ -2262,7 +2326,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 51,
+    "order": 52,
     "published": true,
     "highlight": false,
     "slug": "dr-naveena-s-s",
@@ -2300,7 +2364,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 52,
+    "order": 53,
     "published": true,
     "highlight": false,
     "slug": "dr-aleena-paul",
@@ -2336,7 +2400,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 53,
+    "order": 54,
     "published": true,
     "highlight": false,
     "slug": "dr-dona-jose",
@@ -2372,7 +2436,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 54,
+    "order": 55,
     "published": true,
     "slug": "dr-rajeev-anand",
     "highlight": true,
@@ -2399,7 +2463,13 @@
     "approach": [],
     "community": [],
     "beyond": [],
-    "timings": ""
+    "timings": "",
+    "image": {
+      "src": "/images/doctors/rajeev-anand.webp",
+      "alt": "Portrait of Dr. Rajeev Anand",
+      "width": 660,
+      "height": 570
+    }
   },
   {
     "name": "Dr. Sheen Maria James",
@@ -2415,7 +2485,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 55,
+    "order": 56,
     "published": true,
     "slug": "dr-sheen-maria-james",
     "highlight": true,
@@ -2459,7 +2529,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 56,
+    "order": 57,
     "published": true,
     "slug": "dr-archana-ramachandran",
     "highlight": true,
@@ -2494,7 +2564,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 57,
+    "order": 58,
     "published": true,
     "slug": "dr-vignesh-s",
     "highlight": true,
@@ -2524,7 +2594,13 @@
     "approach": [],
     "community": [],
     "beyond": [],
-    "timings": ""
+    "timings": "",
+    "image": {
+      "src": "/images/doctors/vignesh-s.webp",
+      "alt": "Portrait of Dr. Vignesh S.",
+      "width": 660,
+      "height": 570
+    }
   },
   {
     "name": "Dr. Nithin Kailash",
@@ -2540,7 +2616,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 58,
+    "order": 59,
     "published": true,
     "image": {
       "src": "/images/doctors/nithinkailash.webp",
@@ -2587,7 +2663,7 @@
       "Friday"
     ],
     "href": "#",
-    "order": 59,
+    "order": 60,
     "published": true,
     "slug": "dr-ajay-shanker",
     "timings": "Mon–Fri, 4:00 PM – 7:00 PM",
@@ -2595,8 +2671,8 @@
     "image": {
       "src": "/images/doctors/ajay-shanker.webp",
       "alt": "Portrait of Dr. Ajay Shanker",
-      "width": 900,
-      "height": 900
+      "width": 660,
+      "height": 570
     }
   },
   {
@@ -2612,13 +2688,13 @@
       "Friday"
     ],
     "href": "#",
-    "order": 60,
+    "order": 61,
     "published": true,
     "image": {
       "src": "/images/doctors/miriyam-joseph.webp",
       "alt": "Portrait of Dr. Miriyam Joseph",
       "width": 660,
-      "height": 746
+      "height": 570
     },
     "timings": "Mon–Fri, 10:00 AM – 2:00 PM",
     "slug": "dr-miriyam-joseph",
@@ -2660,7 +2736,7 @@
       "Thursday"
     ],
     "href": "#",
-    "order": 61,
+    "order": 62,
     "published": true,
     "image": {
       "src": "/images/doctors/bavij.webp",
@@ -2709,7 +2785,7 @@
       "Saturday"
     ],
     "href": "#",
-    "order": 62,
+    "order": 63,
     "published": true,
     "slug": "dr-beena-k-t",
     "timings": "Mon–Sat, 11:00 AM – 1:00 PM and 2:00 PM – 4:00 PM (no OPD on Sunday)",
@@ -2731,8 +2807,8 @@
     "image": {
       "src": "/images/doctors/beena-k-t.webp",
       "alt": "Portrait of Dr. Beena K. T.",
-      "width": 360,
-      "height": 360
+      "width": 660,
+      "height": 570
     }
   },
   {
@@ -2742,7 +2818,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 63,
+    "order": 64,
     "published": true,
     "image": {
       "src": "/images/doctors/asha.webp",
@@ -2784,7 +2860,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 64,
+    "order": 65,
     "published": true,
     "slug": "dr-haseena-muhammed",
     "title": "Director Board Member · In charge, Emergency Department",
@@ -2816,8 +2892,8 @@
     "image": {
       "src": "/images/doctors/haseena.webp",
       "alt": "Portrait of Dr. Haseena Muhammed",
-      "width": 413,
-      "height": 520
+      "width": 660,
+      "height": 570
     }
   },
   {
@@ -2827,7 +2903,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 65,
+    "order": 66,
     "published": true,
     "slug": "dr-megha-sajeendran",
     "title": "Consultant, Emergency Medicine",
@@ -2863,7 +2939,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 66,
+    "order": 67,
     "published": true,
     "slug": "dr-ajin-m-b",
     "title": "Consultant, Emergency Medicine",
@@ -2888,7 +2964,13 @@
     "awards": [],
     "approach": [],
     "community": [],
-    "beyond": []
+    "beyond": [],
+    "image": {
+      "src": "/images/doctors/ajin-m-b.webp",
+      "alt": "Portrait of Dr. Ajin M.B.",
+      "width": 660,
+      "height": 570
+    }
   },
   {
     "name": "Dr. Jincy George",
@@ -2897,7 +2979,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 67,
+    "order": 68,
     "published": true,
     "slug": "dr-jincy-george",
     "highlight": false,
@@ -2935,7 +3017,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 68,
+    "order": 69,
     "published": true,
     "slug": "dr-smrithi-shashikumar",
     "highlight": false,
@@ -2975,7 +3057,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 69,
+    "order": 70,
     "published": true,
     "slug": "dr-vishaka-suvarna-john",
     "title": "CMO, Emergency Medicine",
@@ -3010,7 +3092,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 70,
+    "order": 71,
     "published": true,
     "slug": "dr-thomas-peter",
     "title": "Casualty Medical Officer, Emergency Department",
@@ -3042,8 +3124,8 @@
     "image": {
       "src": "/images/doctors/thomas-peter.webp",
       "alt": "Portrait of Dr. Thomas Peter",
-      "width": 354,
-      "height": 472
+      "width": 660,
+      "height": 570
     }
   },
   {
@@ -3053,7 +3135,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 71,
+    "order": 72,
     "published": true,
     "slug": "dr-gopikrishnan-g",
     "title": "MRCEM Resident / CMO, Emergency Department",
@@ -3089,7 +3171,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 72,
+    "order": 73,
     "published": true,
     "slug": "dr-john-b-mattappillil",
     "title": "CMO, Emergency Medicine",
@@ -3119,8 +3201,8 @@
     "image": {
       "src": "/images/doctors/john-b-mattappillil.webp",
       "alt": "Portrait of Dr. John B. Mattappillil",
-      "width": 818,
-      "height": 900
+      "width": 660,
+      "height": 570
     }
   },
   {
@@ -3130,7 +3212,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 73,
+    "order": 74,
     "published": true,
     "slug": "dr-sanju-saji",
     "title": "Medical Officer, Emergency",
@@ -3165,7 +3247,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 74,
+    "order": 75,
     "published": true,
     "highlight": false,
     "slug": "dr-bhavana-mariam-thomas",
@@ -3195,6 +3277,92 @@
     "beyond": []
   },
   {
+    "name": "Dr. Akansha Prakash",
+    "department": "Emergency Medicine",
+    "qualifications": "MBBS",
+    "featured": false,
+    "days": [],
+    "href": "#",
+    "order": 76,
+    "published": true,
+    "highlight": false,
+    "slug": "dr-akansha-prakash",
+    "title": "Medical Officer, Emergency",
+    "designation": "",
+    "experience": "",
+    "languages": "English, Malayalam, Hindi",
+    "timings": "Emergency Department",
+    "image": {
+      "src": "/images/doctors/akansha-prakash.webp",
+      "alt": "Portrait of Dr. Akansha Prakash",
+      "width": 660,
+      "height": 570
+    },
+    "expertise": [
+      "- Initial evaluation of incoming patients and history taking\n- ECG and X-ray interpretation\n- Wound dressing, bandaging and splint application\n- Minor OPD and surgical procedures\n- Procedures including ABG sampling, paracentesis, thoracentesis, catheterisation and venepuncture"
+    ],
+    "interests": [],
+    "achievements": [],
+    "research": [],
+    "memberships": [],
+    "awards": [],
+    "approach": [],
+    "community": [],
+    "beyond": [],
+    "overview": [],
+    "intro": [
+      "Dr. Akansha Prakash is a medical officer in the Emergency Department at IGCH. She completed her MBBS and residential internship at Sree Narayana Institute of Medical Sciences and then worked as a general practitioner in several clinics."
+    ],
+    "education": [
+      "Qualifications\n- MBBS (Sree Narayana Institute of Medical Sciences, 2019–2024)"
+    ],
+    "journey": [
+      "- Residential Internship, Sree Narayana Institute of Medical Sciences (2024–2025)\n- General Practitioner, several clinics (2025)\n- Medical Officer, Emergency Department, IGCH"
+    ]
+  },
+  {
+    "name": "Dr. Shijina P.A.",
+    "department": "Emergency Medicine",
+    "qualifications": "MBBS",
+    "featured": false,
+    "days": [],
+    "href": "#",
+    "order": 77,
+    "published": true,
+    "highlight": false,
+    "slug": "dr-shijina-p-a",
+    "title": "Medical Officer, Emergency",
+    "designation": "",
+    "experience": "",
+    "languages": "English, Malayalam, Hindi",
+    "timings": "Emergency Department",
+    "image": {
+      "src": "/images/doctors/shijina-p-a.webp",
+      "alt": "Portrait of Dr. Shijina P.A.",
+      "width": 660,
+      "height": 570
+    },
+    "expertise": [],
+    "interests": [],
+    "achievements": [],
+    "research": [],
+    "memberships": [],
+    "awards": [],
+    "approach": [],
+    "community": [],
+    "beyond": [],
+    "overview": [],
+    "intro": [
+      "Dr. Shijina P.A. is a medical officer in the Emergency Department at IGCH. She completed her MBBS under Calicut University and has worked at Anwar Hospital, Muvattupuzha Government Hospital, ESI Perumbavoor and Thaqdees Hospital."
+    ],
+    "education": [
+      "Qualifications\n- MBBS (Calicut University)"
+    ],
+    "journey": [
+      "- Anwar Hospital (2013–2014)\n- Muvattupuzha Government Hospital (2014)\n- ESI Hospital, Perumbavoor (2014–2015)\n- Thaqdees Hospital (2015–2017)\n- Medical Officer, Emergency Department, IGCH"
+    ]
+  },
+  {
     "name": "Mrs. Maya B. Nair",
     "department": "Clinical Psychology",
     "qualifications": "BSc, MSc in Psychiatric Medicine, MSc in Clinical Psychology, MPhil in Clinical Psychology",
@@ -3204,7 +3372,7 @@
       "Wednesday"
     ],
     "href": "#",
-    "order": 75,
+    "order": 78,
     "published": true,
     "image": {
       "src": "/images/doctors/maya.webp",
@@ -3239,7 +3407,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 76,
+    "order": 79,
     "published": true,
     "highlight": false,
     "title": "Counsellor",
@@ -3262,8 +3430,8 @@
     "image": {
       "src": "/images/doctors/k-p-sajina.webp",
       "alt": "Portrait of Mrs. K.P. Sajina",
-      "width": 360,
-      "height": 360
+      "width": 660,
+      "height": 570
     }
   },
   {
@@ -3273,7 +3441,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 77,
+    "order": 80,
     "published": true,
     "highlight": false,
     "title": "Physiotherapist",
@@ -3296,8 +3464,8 @@
     "image": {
       "src": "/images/doctors/anoob-jacob-john.webp",
       "alt": "Portrait of Mr. Anoob Jacob John",
-      "width": 360,
-      "height": 360
+      "width": 660,
+      "height": 570
     }
   },
   {
@@ -3307,7 +3475,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 78,
+    "order": 81,
     "published": true,
     "image": {
       "src": "/images/doctors/alphonsa.webp",
@@ -3341,7 +3509,7 @@
     "featured": false,
     "days": [],
     "href": "#",
-    "order": 79,
+    "order": 82,
     "published": true,
     "highlight": false,
     "title": "Dietitian",
@@ -3364,8 +3532,8 @@
     "image": {
       "src": "/images/doctors/susan-roby.webp",
       "alt": "Portrait of Mrs. Susan Roby",
-      "width": 818,
-      "height": 900
+      "width": 660,
+      "height": 570
     }
   }
 ]
